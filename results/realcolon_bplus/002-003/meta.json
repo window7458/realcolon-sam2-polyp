@@ -1,0 +1,142 @@
+{
+ "video": "002-003",
+ "size": [
+  1350,
+  1080
+ ],
+ "stride": 2,
+ "margin": 30,
+ "chunk": 600,
+ "reprompt_gap": 30,
+ "polyps": {
+  "002-003_1": {
+   "reprompt_frames": [
+    1841,
+    2153
+   ],
+   "tracklets": 5,
+   "reappear": 1,
+   "gt_frames": 806,
+   "n_frames": 465
+  },
+  "002-003_2": {
+   "reprompt_frames": [
+    1836,
+    2144,
+    3172
+   ],
+   "tracklets": 8,
+   "reappear": 2,
+   "gt_frames": 1749,
+   "n_frames": 1059
+  },
+  "002-003_3": {
+   "reprompt_frames": [
+    1830,
+    1982,
+    3178,
+    3742,
+    4042,
+    4330,
+    4478
+   ],
+   "tracklets": 13,
+   "reappear": 6,
+   "gt_frames": 1345,
+   "n_frames": 1617
+  },
+  "002-003_4": {
+   "reprompt_frames": [
+    0,
+    126,
+    544,
+    1198,
+    1616,
+    1964,
+    2160,
+    2300,
+    2362,
+    2786,
+    2876,
+    3158,
+    3658,
+    4038,
+    5544,
+    5794,
+    6450
+   ],
+   "tracklets": 37,
+   "reappear": 16,
+   "gt_frames": 4590,
+   "n_frames": 3266
+  },
+  "002-003_5": {
+   "reprompt_frames": [
+    17928,
+    18766,
+    19358,
+    19462,
+    19882,
+    20508
+   ],
+   "tracklets": 18,
+   "reappear": 5,
+   "gt_frames": 1994,
+   "n_frames": 1594
+  },
+  "002-003_6": {
+   "reprompt_frames": [
+    24387,
+    26153,
+    27663,
+    28123,
+    29219
+   ],
+   "tracklets": 20,
+   "reappear": 4,
+   "gt_frames": 3826,
+   "n_frames": 2469
+  },
+  "002-003_7": {
+   "reprompt_frames": [
+    35304,
+    35406,
+    35946,
+    36144,
+    36588,
+    36684,
+    36762,
+    36942
+   ],
+   "tracklets": 15,
+   "reappear": 7,
+   "gt_frames": 1342,
+   "n_frames": 905
+  },
+  "002-003_8": {
+   "reprompt_frames": [
+    38756,
+    41022,
+    41734
+   ],
+   "tracklets": 10,
+   "reappear": 2,
+   "gt_frames": 2883,
+   "n_frames": 1543
+  },
+  "002-003_9": {
+   "reprompt_frames": [
+    44458,
+    44744,
+    45088,
+    45330,
+    46028,
+    46208
+   ],
+   "tracklets": 13,
+   "reappear": 5,
+   "gt_frames": 984,
+   "n_frames": 1000
+  }
+ }
+}

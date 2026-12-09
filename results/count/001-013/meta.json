@@ -1,0 +1,12 @@
+{
+ "video": "001-013",
+ "size": [
+  1352,
+  1080
+ ],
+ "stride": 2,
+ "margin": 30,
+ "chunk": 600,
+ "reprompt_gap": 30,
+ "polyps": {}
+}

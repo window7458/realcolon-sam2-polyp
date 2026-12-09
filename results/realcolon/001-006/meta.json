@@ -1,0 +1,100 @@
+{
+ "video": "001-006",
+ "size": [
+  1352,
+  1080
+ ],
+ "stride": 2,
+ "margin": 30,
+ "chunk": 600,
+ "reprompt_gap": 30,
+ "polyps": {
+  "001-006_1": {
+   "reprompt_frames": [
+    14512,
+    14862,
+    15640,
+    16412
+   ],
+   "tracklets": 13,
+   "reappear": 3,
+   "gt_frames": 2179,
+   "n_frames": 1946
+  },
+  "001-006_2": {
+   "reprompt_frames": [
+    21280,
+    21590,
+    22686,
+    22996,
+    23098,
+    24812
+   ],
+   "tracklets": 10,
+   "reappear": 5,
+   "gt_frames": 2055,
+   "n_frames": 1902
+  },
+  "001-006_3": {
+   "reprompt_frames": [
+    28327,
+    28423,
+    29317,
+    29483,
+    29863
+   ],
+   "tracklets": 17,
+   "reappear": 4,
+   "gt_frames": 1318,
+   "n_frames": 810
+  },
+  "001-006_4": {
+   "reprompt_frames": [
+    33190,
+    33766
+   ],
+   "tracklets": 5,
+   "reappear": 1,
+   "gt_frames": 1685,
+   "n_frames": 892
+  },
+  "001-006_5": {
+   "reprompt_frames": [
+    40926,
+    41232,
+    41730,
+    41832,
+    42520,
+    42748
+   ],
+   "tracklets": 9,
+   "reappear": 5,
+   "gt_frames": 1396,
+   "n_frames": 987
+  },
+  "001-006_6": {
+   "reprompt_frames": [
+    43474,
+    43818,
+    44060,
+    44920
+   ],
+   "tracklets": 11,
+   "reappear": 3,
+   "gt_frames": 1267,
+   "n_frames": 796
+  },
+  "001-006_7": {
+   "reprompt_frames": [
+    43755,
+    45495,
+    46965,
+    47335
+   ],
+   "tracklets": 11,
+   "reappear": 3,
+   "gt_frames": 3240,
+   "n_frames": 1813
+  }
+ }
+}

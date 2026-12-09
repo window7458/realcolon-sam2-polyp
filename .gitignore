@@ -1,0 +1,4 @@
+__pycache__/
+*.pt
+*.npz
+results/log_*.txt

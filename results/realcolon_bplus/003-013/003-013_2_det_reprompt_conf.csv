@@ -1,0 +1,2987 @@
+frame,gt_visible,gt_box,pred_box,iou,conf,prompt
+33249,True,"[1, 177, 61, 262]",null,0.0,0.0,False
+33251,True,"[1, 179, 71, 293]",null,0.0,0.0,False
+33253,True,"[0, 203, 74, 326]",null,0.0,0.0,False
+33255,True,"[0, 253, 46, 367]",null,0.0,0.0,False
+33257,False,null,null,,0.0,False
+33259,True,"[0, 414, 36, 547]",null,0.0,0.0,False
+33261,True,"[0, 410, 166, 637]",null,0.0,0.0,False
+33263,True,"[216, 30, 444, 239]",null,0.0,0.0,False
+33265,False,null,null,,0.0,False
+33267,False,null,null,,0.0,False
+33269,False,null,null,,0.0,False
+33271,False,null,null,,0.0,False
+33273,False,null,null,,0.0,False
+33275,False,null,null,,0.0,False
+33277,False,null,null,,0.0,False
+33279,False,null,null,,0.0,False
+33281,False,null,null,,0.0,False
+33283,True,"[610, 3, 851, 108]",null,0.0,0.0,False
+33285,True,"[674, 62, 892, 178]",null,0.0,0.0,False
+33287,True,"[709, 71, 869, 167]",null,0.0,0.0,False
+33289,True,"[702, 64, 875, 161]",null,0.0,0.0,False
+33291,True,"[580, 23, 785, 143]",null,0.0,0.0,False
+33293,True,"[445, 13, 679, 130]",null,0.0,0.0,False
+33295,True,"[360, 21, 558, 164]",null,0.0,0.0,False
+33297,True,"[362, 82, 564, 222]",null,0.0,0.0,False
+33299,True,"[404, 114, 580, 238]",null,0.0,0.0,False
+33301,True,"[436, 127, 598, 253]",null,0.0,0.0,False
+33303,True,"[438, 156, 608, 285]",null,0.0,0.0,False
+33305,True,"[408, 191, 578, 325]",null,0.0,0.0,False
+33307,True,"[379, 278, 588, 448]",null,0.0,0.0,False
+33309,True,"[373, 336, 613, 538]",null,0.0,0.0,False
+33311,True,"[409, 419, 662, 598]",null,0.0,0.0,False
+33313,True,"[479, 463, 662, 637]",null,0.0,0.0,False
+33315,True,"[468, 505, 677, 670]",null,0.0,0.0,False
+33317,True,"[518, 530, 696, 668]",null,0.0,0.0,False
+33319,True,"[532, 554, 691, 682]",null,0.0,0.0,False
+33321,True,"[526, 567, 683, 693]",null,0.0,0.0,False
+33323,True,"[535, 570, 681, 688]",null,0.0,0.0,False
+33325,True,"[541, 570, 688, 689]",null,0.0,0.0,False
+33327,True,"[547, 592, 694, 706]",null,0.0,0.0,False
+33329,True,"[585, 576, 729, 692]",null,0.0,0.0,False
+33331,True,"[620, 579, 756, 689]",null,0.0,0.0,False
+33333,True,"[650, 549, 786, 673]",null,0.0,0.0,False
+33335,True,"[657, 460, 803, 588]",null,0.0,0.0,False
+33337,True,"[667, 398, 804, 516]",null,0.0,0.0,False
+33339,True,"[674, 403, 807, 511]",null,0.0,0.0,False
+33341,True,"[686, 411, 819, 528]",null,0.0,0.0,False
+33343,True,"[694, 460, 821, 574]",null,0.0,0.0,False
+33345,True,"[718, 498, 850, 610]",null,0.0,0.0,False
+33347,True,"[768, 608, 856, 665]",null,0.0,0.0,False
+33349,True,"[807, 620, 885, 671]",null,0.0,0.0,False
+33351,False,null,null,,0.0,False
+33353,False,null,null,,0.0,False
+33355,False,null,null,,0.0,False
+33357,True,"[762, 601, 834, 649]",null,0.0,0.0,False
+33359,True,"[743, 593, 833, 665]",null,0.0,0.0,False
+33361,True,"[707, 601, 819, 698]",null,0.0,0.0,False
+33363,True,"[684, 633, 801, 743]",null,0.0,0.0,False
+33365,True,"[635, 691, 768, 783]",null,0.0,0.0,False
+33367,True,"[598, 712, 720, 810]",null,0.0,0.0,False
+33369,True,"[565, 715, 693, 821]",null,0.0,0.0,False
+33371,True,"[514, 737, 647, 849]",null,0.0,0.0,False
+33373,True,"[472, 785, 613, 889]",null,0.0,0.0,False
+33375,True,"[459, 808, 604, 916]",null,0.0,0.0,False
+33377,True,"[394, 827, 537, 945]",null,0.0,0.0,False
+33379,True,"[338, 821, 499, 946]",null,0.0,0.0,False
+33381,True,"[287, 841, 452, 952]",null,0.0,0.0,False
+33383,True,"[279, 860, 442, 955]",null,0.0,0.0,False
+33385,True,"[277, 880, 455, 991]",null,0.0,0.0,False
+33387,True,"[342, 884, 526, 1008]",null,0.0,0.0,False
+33389,True,"[415, 828, 625, 957]",null,0.0,0.0,False
+33391,True,"[508, 764, 684, 905]",null,0.0,0.0,False
+33393,True,"[542, 747, 726, 876]",null,0.0,0.0,False
+33395,True,"[525, 735, 724, 876]",null,0.0,0.0,False
+33397,True,"[514, 776, 719, 911]",null,0.0,0.0,False
+33399,True,"[508, 828, 702, 960]",null,0.0,0.0,False
+33401,True,"[506, 821, 740, 962]",null,0.0,0.0,False
+33403,True,"[524, 781, 758, 934]",null,0.0,0.0,False
+33405,True,"[536, 715, 796, 872]",null,0.0,0.0,False
+33407,True,"[600, 646, 841, 807]",null,0.0,0.0,False
+33409,True,"[610, 632, 846, 788]",null,0.0,0.0,False
+33411,True,"[559, 678, 816, 843]",null,0.0,0.0,False
+33413,True,"[508, 741, 773, 910]",null,0.0,0.0,False
+33415,True,"[516, 749, 799, 925]",null,0.0,0.0,False
+33417,True,"[571, 695, 856, 878]",null,0.0,0.0,False
+33419,True,"[641, 623, 909, 803]",null,0.0,0.0,False
+33421,True,"[669, 569, 934, 751]",null,0.0,0.0,False
+33423,True,"[652, 568, 924, 758]",null,0.0,0.0,False
+33425,True,"[632, 589, 923, 792]",null,0.0,0.0,False
+33427,True,"[573, 618, 911, 842]",null,0.0,0.0,False
+33429,True,"[523, 636, 934, 909]",null,0.0,0.0,False
+33431,True,"[530, 620, 985, 908]",null,0.0,0.0,False
+33433,True,"[599, 518, 1040, 812]",null,0.0,0.0,False
+33435,True,"[684, 425, 1097, 702]",null,0.0,0.0,False
+33437,True,"[701, 384, 1103, 660]",null,0.0,0.0,False
+33439,True,"[681, 366, 1102, 649]",null,0.0,0.0,False
+33441,True,"[624, 339, 1096, 646]",null,0.0,0.0,False
+33443,True,"[616, 333, 1106, 655]",null,0.0,0.0,False
+33445,True,"[618, 367, 1100, 675]",null,0.0,0.0,False
+33447,True,"[681, 353, 1097, 626]",null,0.0,0.0,False
+33449,True,"[747, 339, 1068, 534]",null,0.0,0.0,False
+33451,True,"[773, 315, 1043, 474]",null,0.0,0.0,False
+33453,True,"[781, 300, 1032, 435]",null,0.0,0.0,False
+33455,True,"[758, 285, 1009, 411]",null,0.0,0.0,False
+33457,True,"[693, 266, 952, 395]",null,0.0,0.0,False
+33459,True,"[638, 316, 906, 449]",null,0.0,0.0,False
+33461,True,"[608, 363, 877, 492]",null,0.0,0.0,False
+33463,True,"[609, 382, 885, 504]",null,0.0,0.0,False
+33465,True,"[655, 378, 930, 499]",null,0.0,0.0,False
+33467,True,"[664, 368, 940, 486]",null,0.0,0.0,False
+33469,True,"[673, 358, 948, 474]",null,0.0,0.0,False
+33471,True,"[688, 369, 936, 465]",null,0.0,0.0,False
+33473,True,"[663, 371, 916, 464]",null,0.0,0.0,False
+33475,True,"[645, 375, 907, 466]",null,0.0,0.0,False
+33477,True,"[636, 383, 906, 477]",null,0.0,0.0,False
+33479,True,"[611, 385, 883, 478]",null,0.0,0.0,False
+33481,True,"[639, 382, 905, 469]",null,0.0,0.0,False
+33483,True,"[643, 384, 909, 468]",null,0.0,0.0,False
+33485,True,"[647, 379, 914, 459]",null,0.0,0.0,False
+33487,True,"[652, 378, 912, 455]",null,0.0,0.0,False
+33489,True,"[650, 377, 912, 455]",null,0.0,0.0,False
+33491,True,"[639, 381, 908, 457]",null,0.0,0.0,False
+33493,True,"[638, 388, 907, 475]",null,0.0,0.0,False
+33495,True,"[581, 377, 889, 487]",null,0.0,0.0,False
+33497,True,"[579, 290, 910, 385]",null,0.0,0.0,False
+33499,True,"[574, 271, 893, 385]",null,0.0,0.0,False
+33501,True,"[568, 257, 893, 369]",null,0.0,0.0,False
+33503,True,"[565, 245, 891, 362]",null,0.0,0.0,False
+33505,True,"[541, 228, 896, 346]",null,0.0,0.0,False
+33507,True,"[482, 175, 894, 325]",null,0.0,0.0,False
+33509,True,"[440, 120, 917, 289]",null,0.0,0.0,False
+33511,True,"[401, 62, 876, 240]",null,0.0,0.0,False
+33513,True,"[361, 18, 876, 201]",null,0.0,0.0,False
+33515,True,"[374, 12, 894, 180]",null,0.0,0.0,False
+33517,True,"[484, 17, 950, 174]",null,0.0,0.0,False
+33519,True,"[594, 111, 998, 250]",null,0.0,0.0,False
+33521,True,"[712, 168, 1020, 283]",null,0.0,0.0,False
+33523,True,"[744, 171, 1026, 289]",null,0.0,0.0,False
+33525,True,"[756, 184, 992, 267]",null,0.0,0.0,False
+33527,True,"[749, 183, 989, 266]",null,0.0,0.0,False
+33529,True,"[739, 184, 983, 263]",null,0.0,0.0,False
+33531,True,"[741, 185, 981, 264]",null,0.0,0.0,False
+33533,True,"[737, 185, 982, 264]",null,0.0,0.0,False
+33535,True,"[741, 184, 985, 261]",null,0.0,0.0,False
+33537,True,"[744, 184, 985, 260]",null,0.0,0.0,False
+33539,True,"[743, 184, 982, 260]",null,0.0,0.0,False
+33541,True,"[742, 183, 978, 257]",null,0.0,0.0,False
+33543,True,"[709, 184, 947, 255]",null,0.0,0.0,False
+33545,True,"[710, 185, 939, 258]",null,0.0,0.0,False
+33547,True,"[713, 185, 941, 255]",null,0.0,0.0,False
+33549,True,"[690, 166, 926, 254]",null,0.0,0.0,False
+33551,True,"[715, 174, 931, 268]",null,0.0,0.0,False
+33553,True,"[703, 166, 931, 259]",null,0.0,0.0,False
+33555,True,"[705, 169, 922, 263]",null,0.0,0.0,False
+33557,True,"[697, 181, 878, 247]",null,0.0,0.0,False
+33559,True,"[685, 188, 878, 250]",null,0.0,0.0,False
+33561,True,"[671, 191, 837, 251]",null,0.0,0.0,False
+33563,True,"[666, 195, 832, 264]",null,0.0,0.0,False
+33565,True,"[666, 215, 793, 266]",null,0.0,0.0,False
+33567,True,"[679, 228, 762, 262]",null,0.0,0.0,False
+33569,True,"[675, 238, 745, 270]",null,0.0,0.0,False
+33571,False,null,null,,0.0,False
+33573,False,null,null,,0.0,False
+33575,False,null,null,,0.0,False
+33577,True,"[560, 4, 690, 57]",null,0.0,0.0,False
+33579,False,null,null,,0.0,False
+33581,False,null,null,,0.0,False
+33583,False,null,null,,0.0,False
+33585,False,null,null,,0.0,False
+33587,False,null,null,,0.0,False
+33589,False,null,null,,0.0,False
+33591,False,null,null,,0.0,False
+33593,False,null,null,,0.0,False
+33595,False,null,null,,0.0,False
+33597,False,null,null,,0.0,False
+33599,False,null,null,,0.0,False
+33601,False,null,null,,0.0,False
+33603,False,null,null,,0.0,False
+33605,False,null,null,,0.0,False
+33607,False,null,null,,0.0,False
+33609,False,null,null,,0.0,False
+33611,False,null,null,,0.0,False
+33613,False,null,null,,0.0,False
+33615,False,null,null,,0.0,False
+33617,False,null,null,,0.0,False
+33619,False,null,null,,0.0,False
+33621,False,null,null,,0.0,False
+33623,False,null,null,,0.0,False
+33625,False,null,null,,0.0,False
+33627,False,null,null,,0.0,False
+33629,False,null,null,,0.0,False
+33631,False,null,null,,0.0,False
+33633,False,null,null,,0.0,False
+33635,False,null,null,,0.0,False
+33637,False,null,null,,0.0,False
+33639,False,null,null,,0.0,False
+33641,False,null,null,,0.0,False
+33643,False,null,null,,0.0,False
+33645,False,null,null,,0.0,False
+33647,False,null,null,,0.0,False
+33649,False,null,null,,0.0,False
+33651,False,null,null,,0.0,False
+33653,False,null,null,,0.0,False
+33655,False,null,null,,0.0,False
+33657,False,null,null,,0.0,False
+33659,False,null,null,,0.0,False
+33661,False,null,null,,0.0,False
+33663,False,null,null,,0.0,False
+33665,False,null,null,,0.0,False
+33667,False,null,null,,0.0,False
+33669,False,null,null,,0.0,False
+33671,False,null,null,,0.0,False
+33673,False,null,null,,0.0,False
+33675,False,null,null,,0.0,False
+33677,False,null,null,,0.0,False
+33679,False,null,null,,0.0,False
+33681,False,null,null,,0.0,False
+33683,False,null,null,,0.0,False
+33685,False,null,null,,0.0,False
+33687,False,null,null,,0.0,False
+33689,False,null,null,,0.0,False
+33691,False,null,null,,0.0,False
+33693,False,null,null,,0.0,False
+33695,False,null,null,,0.0,False
+33697,False,null,null,,0.0,False
+33699,False,null,null,,0.0,False
+33701,False,null,null,,0.0,False
+33703,False,null,null,,0.0,False
+33705,False,null,null,,0.0,False
+33707,False,null,null,,0.0,False
+33709,False,null,null,,0.0,False
+33711,False,null,null,,0.0,False
+33713,False,null,null,,0.0,False
+33715,False,null,null,,0.0,False
+33717,False,null,null,,0.0,False
+33719,False,null,null,,0.0,False
+33721,False,null,null,,0.0,False
+33723,False,null,null,,0.0,False
+33725,False,null,null,,0.0,False
+33727,False,null,null,,0.0,False
+33729,False,null,null,,0.0,False
+33731,False,null,null,,0.0,False
+33733,False,null,null,,0.0,False
+33735,False,null,null,,0.0,False
+33737,False,null,null,,0.0,False
+33739,False,null,null,,0.0,False
+33741,False,null,null,,0.0,False
+33743,False,null,null,,0.0,False
+33745,False,null,null,,0.0,False
+33747,False,null,null,,0.0,False
+33749,False,null,null,,0.0,False
+33751,False,null,null,,0.0,False
+33753,False,null,null,,0.0,False
+33755,False,null,null,,0.0,False
+33757,False,null,null,,0.0,False
+33759,False,null,null,,0.0,False
+33761,False,null,null,,0.0,False
+33763,False,null,null,,0.0,False
+33765,False,null,null,,0.0,False
+33767,False,null,null,,0.0,False
+33769,False,null,null,,0.0,False
+33771,False,null,null,,0.0,False
+33773,False,null,null,,0.0,False
+33775,True,"[342, 296, 381, 318]",null,0.0,0.0,False
+33777,True,"[355, 275, 426, 319]",null,0.0,0.0,False
+33779,True,"[367, 298, 433, 321]",null,0.0,0.0,False
+33781,True,"[374, 294, 459, 323]",null,0.0,0.0,False
+33783,True,"[406, 282, 506, 325]",null,0.0,0.0,False
+33785,True,"[399, 298, 525, 331]",null,0.0,0.0,False
+33787,True,"[377, 289, 526, 340]",null,0.0,0.0,False
+33789,True,"[365, 302, 499, 351]",null,0.0,0.0,False
+33791,True,"[316, 309, 475, 353]",null,0.0,0.0,False
+33793,True,"[321, 314, 481, 368]",null,0.0,0.0,False
+33795,True,"[321, 321, 475, 375]",null,0.0,0.0,False
+33797,True,"[314, 317, 469, 382]",null,0.0,0.0,False
+33799,True,"[312, 315, 470, 377]",null,0.0,0.0,False
+33801,True,"[301, 303, 467, 359]",null,0.0,0.0,False
+33803,True,"[283, 263, 464, 317]",null,0.0,0.0,False
+33805,True,"[258, 246, 455, 310]",null,0.0,0.0,False
+33807,True,"[244, 208, 460, 285]",null,0.0,0.0,False
+33809,True,"[243, 180, 470, 259]",null,0.0,0.0,False
+33811,True,"[204, 147, 438, 236]",null,0.0,0.0,False
+33813,True,"[142, 76, 486, 202]",null,0.0,0.0,False
+33815,True,"[112, 30, 498, 173]",null,0.0,0.0,False
+33817,True,"[81, 3, 487, 140]",null,0.0,0.0,False
+33819,True,"[90, 3, 407, 122]",null,0.0,0.0,False
+33821,True,"[112, 3, 384, 115]",null,0.0,0.0,False
+33823,True,"[97, 3, 458, 149]",null,0.0,0.0,False
+33825,True,"[170, 93, 574, 246]",null,0.0,0.0,False
+33827,True,"[379, 237, 848, 462]",null,0.0,0.0,False
+33829,True,"[720, 411, 972, 550]",null,0.0,0.0,False
+33831,True,"[771, 302, 1016, 445]",null,0.0,0.0,False
+33833,True,"[833, 306, 1022, 409]",null,0.0,0.0,False
+33835,True,"[828, 274, 1005, 365]",null,0.0,0.0,False
+33837,True,"[801, 237, 985, 326]",null,0.0,0.0,False
+33839,True,"[758, 211, 948, 294]",null,0.0,0.0,False
+33841,True,"[745, 203, 923, 284]",null,0.0,0.0,False
+33843,True,"[735, 191, 914, 289]",null,0.0,0.0,False
+33845,True,"[744, 200, 919, 298]",null,0.0,0.0,False
+33847,True,"[765, 221, 926, 338]",null,0.0,0.0,False
+33849,True,"[768, 244, 950, 360]",null,0.0,0.0,False
+33851,True,"[757, 247, 948, 367]",null,0.0,0.0,False
+33853,True,"[753, 248, 917, 354]",null,0.0,0.0,False
+33855,True,"[706, 226, 880, 335]",null,0.0,0.0,False
+33857,True,"[714, 169, 892, 276]",null,0.0,0.0,False
+33859,True,"[709, 106, 967, 237]",null,0.0,0.0,False
+33861,True,"[665, 67, 939, 203]",null,0.0,0.0,False
+33863,True,"[611, 3, 934, 164]",null,0.0,0.0,False
+33865,True,"[564, 3, 909, 108]",null,0.0,0.0,False
+33867,False,null,null,,0.0,False
+33869,False,null,null,,0.0,False
+33871,False,null,null,,0.0,False
+33873,False,null,null,,0.0,False
+33875,False,null,null,,0.0,False
+33877,False,null,null,,0.0,False
+33879,False,null,null,,0.0,False
+33881,False,null,null,,0.0,False
+33883,False,null,null,,0.0,False
+33885,False,null,null,,0.0,False
+33887,True,"[822, 48, 1136, 276]",null,0.0,0.0,False
+33889,True,"[1026, 397, 1164, 521]",null,0.0,0.0,False
+33891,True,"[1026, 433, 1181, 571]",null,0.0,0.0,False
+33893,True,"[1031, 435, 1170, 554]",null,0.0,0.0,False
+33895,True,"[1026, 367, 1189, 523]",null,0.0,0.0,False
+33897,True,"[1041, 331, 1190, 477]",null,0.0,0.0,False
+33899,True,"[1033, 306, 1202, 462]",null,0.0,0.0,False
+33901,True,"[1031, 289, 1237, 464]",null,0.0,0.0,False
+33903,True,"[994, 238, 1226, 447]",null,0.0,0.0,False
+33905,True,"[945, 179, 1204, 413]",null,0.0,0.0,False
+33907,True,"[923, 157, 1197, 403]",null,0.0,0.0,False
+33909,True,"[945, 169, 1231, 409]",null,0.0,0.0,False
+33911,True,"[1007, 189, 1227, 409]",null,0.0,0.0,False
+33913,True,"[1002, 191, 1236, 415]",null,0.0,0.0,False
+33915,True,"[1009, 213, 1241, 420]",null,0.0,0.0,False
+33917,True,"[980, 157, 1232, 381]",null,0.0,0.0,False
+33919,True,"[858, 19, 1175, 226]",null,0.0,0.0,False
+33921,True,"[788, 3, 1058, 113]",null,0.0,0.0,False
+33923,False,null,null,,0.0,False
+33925,False,null,null,,0.0,False
+33927,False,null,null,,0.0,False
+33929,False,null,null,,0.0,False
+33931,False,null,null,,0.0,False
+33933,False,null,null,,0.0,False
+33935,False,null,null,,0.0,False
+33937,False,null,null,,0.0,False
+33939,True,"[808, 3, 1107, 76]",null,0.0,0.0,False
+33941,True,"[735, 3, 1155, 162]",null,0.0,0.0,False
+33943,True,"[817, 55, 1191, 312]",null,0.0,0.0,False
+33945,True,"[893, 196, 1198, 426]",null,0.0,0.0,False
+33947,True,"[932, 326, 1183, 500]",null,0.0,0.0,False
+33949,True,"[913, 305, 1175, 481]",null,0.0,0.0,False
+33951,True,"[900, 228, 1149, 415]",null,0.0,0.0,False
+33953,True,"[906, 231, 1144, 421]",null,0.0,0.0,False
+33955,True,"[889, 226, 1148, 408]",null,0.0,0.0,False
+33957,True,"[884, 220, 1139, 394]",null,0.0,0.0,False
+33959,True,"[880, 218, 1129, 389]",null,0.0,0.0,False
+33961,True,"[878, 223, 1107, 400]",null,0.0,0.0,False
+33963,True,"[859, 214, 1096, 400]",null,0.0,0.0,False
+33965,True,"[851, 219, 1092, 398]",null,0.0,0.0,False
+33967,True,"[784, 206, 1023, 365]",null,0.0,0.0,False
+33969,True,"[776, 223, 1018, 389]",null,0.0,0.0,False
+33971,True,"[790, 273, 1016, 433]",null,0.0,0.0,False
+33973,True,"[828, 391, 1038, 554]",null,0.0,0.0,False
+33975,True,"[855, 442, 1048, 598]",null,0.0,0.0,False
+33977,True,"[897, 467, 1062, 610]",null,0.0,0.0,False
+33979,True,"[853, 299, 1053, 455]",null,0.0,0.0,False
+33981,True,"[840, 291, 1058, 469]",null,0.0,0.0,False
+33983,True,"[818, 279, 1019, 443]",null,0.0,0.0,False
+33985,True,"[780, 270, 987, 418]",null,0.0,0.0,False
+33987,True,"[772, 411, 960, 559]",null,0.0,0.0,False
+33989,True,"[726, 493, 853, 594]",null,0.0,0.0,False
+33991,False,null,null,,0.0,False
+33993,False,null,null,,0.0,False
+33995,False,null,null,,0.0,False
+33997,False,null,null,,0.0,False
+33999,False,null,null,,0.0,False
+34001,False,null,null,,0.0,False
+34003,True,"[615, 229, 815, 372]",null,0.0,0.0,False
+34005,True,"[732, 276, 917, 416]",null,0.0,0.0,False
+34007,True,"[785, 310, 985, 480]",null,0.0,0.0,False
+34009,True,"[806, 464, 977, 601]",null,0.0,0.0,False
+34011,False,null,null,,0.0,False
+34013,False,null,null,,0.0,False
+34015,False,null,null,,0.0,False
+34017,False,null,null,,0.0,False
+34019,False,null,null,,0.0,False
+34021,False,null,null,,0.0,False
+34023,False,null,null,,0.0,False
+34025,False,null,null,,0.0,False
+34027,False,null,null,,0.0,False
+34029,True,"[823, 532, 904, 606]",null,0.0,0.0,False
+34031,True,"[796, 514, 917, 609]",null,0.0,0.0,False
+34033,True,"[789, 508, 934, 623]",null,0.0,0.0,False
+34035,False,null,null,,0.0,False
+34037,False,null,null,,0.0,False
+34039,False,null,null,,0.0,False
+34041,False,null,null,,0.0,False
+34043,False,null,null,,0.0,False
+34045,False,null,null,,0.0,False
+34047,False,null,null,,0.0,False
+34049,False,null,null,,0.0,False
+34051,False,null,null,,0.0,False
+34053,False,null,null,,0.0,False
+34055,False,null,null,,0.0,False
+34057,False,null,null,,0.0,False
+34059,False,null,null,,0.0,False
+34061,False,null,null,,0.0,False
+34063,False,null,null,,0.0,False
+34065,False,null,null,,0.0,False
+34067,False,null,null,,0.0,False
+34069,True,"[1099, 528, 1183, 650]",null,0.0,0.0,False
+34071,True,"[1094, 496, 1175, 604]",null,0.0,0.0,False
+34073,True,"[1049, 431, 1160, 565]",null,0.0,0.0,False
+34075,True,"[1026, 370, 1161, 518]",null,0.0,0.0,False
+34077,True,"[1012, 337, 1144, 491]",null,0.0,0.0,False
+34079,True,"[1000, 292, 1136, 440]",null,0.0,0.0,False
+34081,True,"[973, 277, 1114, 428]",null,0.0,0.0,False
+34083,True,"[960, 260, 1105, 416]",null,0.0,0.0,False
+34085,True,"[946, 250, 1100, 398]",null,0.0,0.0,False
+34087,True,"[928, 308, 1102, 467]",null,0.0,0.0,False
+34089,True,"[926, 323, 1094, 487]",null,0.0,0.0,False
+34091,True,"[933, 313, 1109, 503]",null,0.0,0.0,False
+34093,True,"[945, 233, 1126, 447]",null,0.0,0.0,False
+34095,True,"[939, 74, 1183, 360]",null,0.0,0.0,False
+34097,True,"[968, 3, 1219, 276]",null,0.0,0.0,False
+34099,True,"[1027, 3, 1248, 182]",null,0.0,0.0,False
+34101,False,null,null,,0.0,False
+34103,False,null,null,,0.0,False
+34105,False,null,null,,0.0,False
+34107,False,null,null,,0.0,False
+34109,False,null,null,,0.0,False
+34111,False,null,null,,0.0,False
+34113,False,null,null,,0.0,False
+34115,False,null,null,,0.0,False
+34117,False,null,null,,0.0,False
+34119,False,null,null,,0.0,False
+34121,False,null,null,,0.0,False
+34123,False,null,null,,0.0,False
+34125,False,null,null,,0.0,False
+34127,False,null,null,,0.0,False
+34129,False,null,null,,0.0,False
+34131,False,null,null,,0.0,False
+34133,False,null,null,,0.0,False
+34135,False,null,null,,0.0,False
+34137,False,null,null,,0.0,False
+34139,False,null,null,,0.0,False
+34141,False,null,null,,0.0,False
+34143,False,null,null,,0.0,False
+34145,False,null,null,,0.0,False
+34147,False,null,null,,0.0,False
+34149,False,null,null,,0.0,False
+34151,False,null,null,,0.0,False
+34153,False,null,null,,0.0,False
+34155,False,null,null,,0.0,False
+34157,False,null,null,,0.0,False
+34159,False,null,null,,0.0,False
+34161,False,null,null,,0.0,False
+34163,False,null,null,,0.0,False
+34165,False,null,null,,0.0,False
+34167,False,null,null,,0.0,False
+34169,False,null,null,,0.0,False
+34171,False,null,null,,0.0,False
+34173,False,null,null,,0.0,False
+34175,False,null,null,,0.0,False
+34177,False,null,null,,0.0,False
+34179,False,null,null,,0.0,False
+34181,False,null,null,,0.0,False
+34183,False,null,null,,0.0,False
+34185,False,null,null,,0.0,False
+34187,False,null,null,,0.0,False
+34189,False,null,null,,0.0,False
+34191,False,null,null,,0.0,False
+34193,False,null,null,,0.0,False
+34195,False,null,null,,0.0,False
+34197,False,null,null,,0.0,False
+34199,False,null,null,,0.0,False
+34201,False,null,null,,0.0,False
+34203,False,null,null,,0.0,False
+34205,False,null,null,,0.0,False
+34207,False,null,null,,0.0,False
+34209,False,null,null,,0.0,False
+34211,False,null,null,,0.0,False
+34213,False,null,null,,0.0,False
+34215,False,null,null,,0.0,False
+34217,False,null,null,,0.0,False
+34219,False,null,null,,0.0,False
+34221,False,null,null,,0.0,False
+34223,False,null,null,,0.0,False
+34225,False,null,null,,0.0,False
+34227,False,null,null,,0.0,False
+34229,False,null,null,,0.0,False
+34231,False,null,null,,0.0,False
+34233,False,null,null,,0.0,False
+34235,False,null,null,,0.0,False
+34237,False,null,null,,0.0,False
+34239,False,null,null,,0.0,False
+34241,False,null,null,,0.0,False
+34243,False,null,null,,0.0,False
+34245,False,null,null,,0.0,False
+34247,False,null,null,,0.0,False
+34249,False,null,null,,0.0,False
+34251,False,null,null,,0.0,False
+34253,False,null,null,,0.0,False
+34255,False,null,null,,0.0,False
+34257,False,null,null,,0.0,False
+34259,False,null,null,,0.0,False
+34261,False,null,null,,0.0,False
+34263,False,null,null,,0.0,False
+34265,False,null,null,,0.0,False
+34267,False,null,null,,0.0,False
+34269,False,null,null,,0.0,False
+34271,False,null,null,,0.0,False
+34273,False,null,null,,0.0,False
+34275,False,null,null,,0.0,False
+34277,False,null,null,,0.0,False
+34279,False,null,null,,0.0,False
+34281,False,null,null,,0.0,False
+34283,False,null,null,,0.0,False
+34285,False,null,null,,0.0,False
+34287,False,null,null,,0.0,False
+34289,False,null,null,,0.0,False
+34291,False,null,null,,0.0,False
+34293,False,null,null,,0.0,False
+34295,False,null,null,,0.0,False
+34297,False,null,null,,0.0,False
+34299,False,null,null,,0.0,False
+34301,False,null,null,,0.0,False
+34303,False,null,null,,0.0,False
+34305,False,null,null,,0.0,False
+34307,False,null,null,,0.0,False
+34309,False,null,null,,0.0,False
+34311,False,null,null,,0.0,False
+34313,False,null,null,,0.0,False
+34315,False,null,null,,0.0,False
+34317,False,null,null,,0.0,False
+34319,False,null,null,,0.0,False
+34321,False,null,null,,0.0,False
+34323,False,null,null,,0.0,False
+34325,False,null,null,,0.0,False
+34327,False,null,null,,0.0,False
+34329,False,null,null,,0.0,False
+34331,False,null,null,,0.0,False
+34333,False,null,null,,0.0,False
+34335,False,null,null,,0.0,False
+34337,False,null,null,,0.0,False
+34339,False,null,null,,0.0,False
+34341,False,null,null,,0.0,False
+34343,False,null,null,,0.0,False
+34345,False,null,null,,0.0,False
+34347,False,null,null,,0.0,False
+34349,False,null,null,,0.0,False
+34351,False,null,null,,0.0,False
+34353,False,null,null,,0.0,False
+34355,False,null,null,,0.0,False
+34357,False,null,null,,0.0,False
+34359,False,null,null,,0.0,False
+34361,False,null,null,,0.0,False
+34363,False,null,null,,0.0,False
+34365,False,null,null,,0.0,False
+34367,False,null,null,,0.0,False
+34369,False,null,null,,0.0,False
+34371,False,null,null,,0.0,False
+34373,False,null,null,,0.0,False
+34375,False,null,null,,0.0,False
+34377,False,null,null,,0.0,False
+34379,False,null,null,,0.0,False
+34381,False,null,null,,0.0,False
+34383,False,null,null,,0.0,False
+34385,False,null,null,,0.0,False
+34387,False,null,null,,0.0,False
+34389,False,null,null,,0.0,False
+34391,False,null,null,,0.0,False
+34393,False,null,null,,0.0,False
+34395,False,null,null,,0.0,False
+34397,False,null,null,,0.0,False
+34399,False,null,null,,0.0,False
+34401,False,null,null,,0.0,False
+34403,False,null,null,,0.0,False
+34405,False,null,null,,0.0,False
+34407,False,null,null,,0.0,False
+34409,False,null,null,,0.0,False
+34411,False,null,null,,0.0,False
+34413,False,null,null,,0.0,False
+34415,False,null,null,,0.0,False
+34417,False,null,null,,0.0,False
+34419,False,null,null,,0.0,False
+34421,False,null,null,,0.0,False
+34423,False,null,null,,0.0,False
+34425,False,null,null,,0.0,False
+34427,False,null,null,,0.0,False
+34429,False,null,null,,0.0,False
+34431,False,null,null,,0.0,False
+34433,False,null,null,,0.0,False
+34435,False,null,null,,0.0,False
+34437,False,null,null,,0.0,False
+34439,False,null,null,,0.0,False
+34441,False,null,null,,0.0,False
+34443,False,null,null,,0.0,False
+34445,False,null,null,,0.0,False
+34447,False,null,null,,0.0,False
+34449,False,null,null,,0.0,False
+34451,False,null,null,,0.0,False
+34453,False,null,null,,0.0,False
+34455,False,null,null,,0.0,False
+34457,False,null,null,,0.0,False
+34459,False,null,null,,0.0,False
+34461,False,null,null,,0.0,False
+34463,False,null,null,,0.0,False
+34465,False,null,null,,0.0,False
+34467,False,null,null,,0.0,False
+34469,False,null,null,,0.0,False
+34471,False,null,null,,0.0,False
+34473,False,null,null,,0.0,False
+34475,False,null,null,,0.0,False
+34477,False,null,null,,0.0,False
+34479,False,null,null,,0.0,False
+34481,False,null,null,,0.0,False
+34483,False,null,null,,0.0,False
+34485,False,null,null,,0.0,False
+34487,False,null,null,,0.0,False
+34489,False,null,null,,0.0,False
+34491,False,null,null,,0.0,False
+34493,False,null,null,,0.0,False
+34495,False,null,null,,0.0,False
+34497,False,null,null,,0.0,False
+34499,False,null,null,,0.0,False
+34501,False,null,null,,0.0,False
+34503,False,null,null,,0.0,False
+34505,False,null,null,,0.0,False
+34507,False,null,null,,0.0,False
+34509,False,null,null,,0.0,False
+34511,False,null,null,,0.0,False
+34513,False,null,null,,0.0,False
+34515,False,null,null,,0.0,False
+34517,False,null,null,,0.0,False
+34519,False,null,null,,0.0,False
+34521,False,null,null,,0.0,False
+34523,False,null,null,,0.0,False
+34525,False,null,null,,0.0,False
+34527,False,null,null,,0.0,False
+34529,False,null,null,,0.0,False
+34531,False,null,null,,0.0,False
+34533,False,null,null,,0.0,False
+34535,False,null,null,,0.0,False
+34537,False,null,null,,0.0,False
+34539,False,null,null,,0.0,False
+34541,False,null,null,,0.0,False
+34543,False,null,null,,0.0,False
+34545,False,null,null,,0.0,False
+34547,False,null,null,,0.0,False
+34549,False,null,null,,0.0,False
+34551,False,null,null,,0.0,False
+34553,False,null,null,,0.0,False
+34555,False,null,null,,0.0,False
+34557,False,null,null,,0.0,False
+34559,False,null,null,,0.0,False
+34561,False,null,null,,0.0,False
+34563,False,null,null,,0.0,False
+34565,False,null,null,,0.0,False
+34567,False,null,null,,0.0,False
+34569,False,null,null,,0.0,False
+34571,False,null,null,,0.0,False
+34573,False,null,null,,0.0,False
+34575,False,null,null,,0.0,False
+34577,False,null,null,,0.0,False
+34579,False,null,null,,0.0,False
+34581,False,null,null,,0.0,False
+34583,False,null,null,,0.0,False
+34585,False,null,null,,0.0,False
+34587,False,null,null,,0.0,False
+34589,False,null,null,,0.0,False
+34591,False,null,null,,0.0,False
+34593,False,null,null,,0.0,False
+34595,False,null,null,,0.0,False
+34597,False,null,null,,0.0,False
+34599,False,null,null,,0.0,False
+34601,False,null,null,,0.0,False
+34603,False,null,null,,0.0,False
+34605,False,null,null,,0.0,False
+34607,False,null,null,,0.0,False
+34609,False,null,null,,0.0,False
+34611,False,null,null,,0.0,False
+34613,False,null,null,,0.0,False
+34615,False,null,null,,0.0,False
+34617,False,null,null,,0.0,False
+34619,False,null,null,,0.0,False
+34621,False,null,null,,0.0,False
+34623,False,null,null,,0.0,False
+34625,False,null,null,,0.0,False
+34627,False,null,null,,0.0,False
+34629,False,null,null,,0.0,False
+34631,False,null,null,,0.0,False
+34633,False,null,null,,0.0,False
+34635,False,null,null,,0.0,False
+34637,False,null,null,,0.0,False
+34639,False,null,null,,0.0,False
+34641,False,null,null,,0.0,False
+34643,False,null,null,,0.0,False
+34645,False,null,null,,0.0,False
+34647,False,null,null,,0.0,False
+34649,False,null,null,,0.0,False
+34651,False,null,null,,0.0,False
+34653,False,null,null,,0.0,False
+34655,False,null,null,,0.0,False
+34657,False,null,null,,0.0,False
+34659,False,null,null,,0.0,False
+34661,False,null,null,,0.0,False
+34663,False,null,null,,0.0,False
+34665,False,null,null,,0.0,False
+34667,False,null,null,,0.0,False
+34669,False,null,null,,0.0,False
+34671,False,null,null,,0.0,False
+34673,False,null,null,,0.0,False
+34675,False,null,null,,0.0,False
+34677,False,null,null,,0.0,False
+34679,False,null,null,,0.0,False
+34681,False,null,null,,0.0,False
+34683,False,null,null,,0.0,False
+34685,False,null,null,,0.0,False
+34687,False,null,null,,0.0,False
+34689,False,null,null,,0.0,False
+34691,False,null,null,,0.0,False
+34693,False,null,null,,0.0,False
+34695,False,null,null,,0.0,False
+34697,False,null,null,,0.0,False
+34699,False,null,null,,0.0,False
+34701,False,null,null,,0.0,False
+34703,False,null,null,,0.0,False
+34705,False,null,null,,0.0,False
+34707,False,null,null,,0.0,False
+34709,False,null,null,,0.0,False
+34711,False,null,null,,0.0,False
+34713,False,null,null,,0.0,False
+34715,False,null,null,,0.0,False
+34717,False,null,null,,0.0,False
+34719,False,null,null,,0.0,False
+34721,False,null,null,,0.0,False
+34723,True,"[406, 494, 542, 576]",null,0.0,0.0,False
+34725,True,"[413, 510, 575, 608]",null,0.0,0.0,False
+34727,True,"[409, 566, 582, 667]",null,0.0,0.0,False
+34729,True,"[396, 619, 618, 744]",null,0.0,0.0,False
+34731,True,"[433, 741, 662, 852]",null,0.0,0.0,False
+34733,True,"[490, 854, 722, 960]",null,0.0,0.0,False
+34735,True,"[577, 855, 797, 953]",null,0.0,0.0,False
+34737,True,"[699, 848, 949, 993]",null,0.0,0.0,False
+34739,True,"[772, 938, 985, 1074]",null,0.0,0.0,False
+34741,True,"[843, 945, 1034, 1076]",null,0.0,0.0,False
+34743,False,null,null,,0.0,False
+34745,False,null,null,,0.0,False
+34747,False,null,null,,0.0,False
+34749,False,null,null,,0.0,False
+34751,True,"[920, 1011, 1031, 1076]",null,0.0,0.0,False
+34753,True,"[925, 982, 1011, 1064]",null,0.0,0.0,False
+34755,True,"[874, 946, 1001, 1057]",null,0.0,0.0,False
+34757,True,"[859, 922, 973, 1011]",null,0.0,0.0,False
+34759,True,"[785, 912, 871, 999]",null,0.0,0.0,False
+34761,True,"[755, 900, 848, 987]",null,0.0,0.0,False
+34763,True,"[755, 895, 848, 975]",null,0.0,0.0,False
+34765,True,"[782, 838, 875, 920]",null,0.0,0.0,False
+34767,True,"[799, 820, 880, 881]",null,0.0,0.0,False
+34769,True,"[790, 804, 872, 867]",null,0.0,0.0,False
+34771,True,"[804, 789, 872, 847]",null,0.0,0.0,False
+34773,True,"[812, 767, 887, 832]",null,0.0,0.0,False
+34775,True,"[812, 757, 885, 820]",null,0.0,0.0,False
+34777,True,"[818, 762, 872, 818]",null,0.0,0.0,False
+34779,True,"[811, 757, 872, 806]",null,0.0,0.0,False
+34781,False,null,null,,0.0,False
+34783,False,null,null,,0.0,False
+34785,False,null,null,,0.0,False
+34787,False,null,null,,0.0,False
+34789,False,null,null,,0.0,False
+34791,False,null,null,,0.0,False
+34793,False,null,null,,0.0,False
+34795,False,null,null,,0.0,False
+34797,False,null,null,,0.0,False
+34799,False,null,null,,0.0,False
+34801,False,null,null,,0.0,False
+34803,False,null,null,,0.0,False
+34805,False,null,null,,0.0,False
+34807,False,null,null,,0.0,False
+34809,False,null,null,,0.0,False
+34811,False,null,null,,0.0,False
+34813,False,null,null,,0.0,False
+34815,False,null,null,,0.0,False
+34817,False,null,null,,0.0,False
+34819,False,null,null,,0.0,False
+34821,False,null,null,,0.0,False
+34823,False,null,null,,0.0,False
+34825,False,null,null,,0.0,False
+34827,False,null,null,,0.0,False
+34829,False,null,null,,0.0,False
+34831,True,"[1072, 571, 1349, 964]",null,0.0,0.0,False
+34833,True,"[994, 749, 1295, 1045]",null,0.0,0.0,False
+34835,True,"[1029, 513, 1293, 864]",null,0.0,0.0,False
+34837,False,null,null,,0.0,False
+34839,False,null,null,,0.0,False
+34841,False,null,null,,0.0,False
+34843,False,null,null,,0.0,False
+34845,True,"[1114, 538, 1351, 841]",null,0.0,0.0,False
+34847,True,"[1107, 608, 1341, 957]",null,0.0,0.0,False
+34849,True,"[1088, 694, 1346, 1006]",null,0.0,0.0,False
+34851,True,"[1070, 648, 1351, 1022]",null,0.0,0.0,False
+34853,True,"[1070, 650, 1351, 1028]",null,0.0,0.0,False
+34855,True,"[1106, 668, 1344, 1004]",null,0.0,0.0,False
+34857,True,"[1135, 639, 1351, 967]",null,0.0,0.0,False
+34859,True,"[1145, 645, 1351, 984]",null,0.0,0.0,False
+34861,True,"[1149, 645, 1344, 979]",null,0.0,0.0,False
+34863,True,"[1144, 643, 1346, 959]",null,0.0,0.0,False
+34865,True,"[1161, 640, 1346, 941]",null,0.0,0.0,False
+34867,True,"[1187, 635, 1347, 940]",null,0.0,0.0,False
+34869,True,"[1182, 621, 1346, 925]",null,0.0,0.0,False
+34871,True,"[1197, 643, 1346, 935]",null,0.0,0.0,False
+34873,True,"[1237, 666, 1349, 926]",null,0.0,0.0,False
+34875,True,"[1282, 674, 1347, 890]",null,0.0,0.0,False
+34877,True,"[1288, 724, 1345, 868]",null,0.0,0.0,False
+34879,True,"[1293, 730, 1347, 858]",null,0.0,0.0,False
+34881,True,"[1305, 736, 1349, 853]",null,0.0,0.0,False
+34883,True,"[1325, 750, 1349, 838]",null,0.0,0.0,False
+34885,False,null,null,,0.0,False
+34887,False,null,null,,0.0,False
+34889,False,null,null,,0.0,False
+34891,False,null,null,,0.0,False
+34893,False,null,null,,0.0,False
+34895,False,null,null,,0.0,False
+34897,False,null,null,,0.0,False
+34899,False,null,null,,0.0,False
+34901,False,null,null,,0.0,False
+34903,True,"[1309, 214, 1349, 306]",null,0.0,0.0,False
+34905,False,null,null,,0.0,False
+34907,False,null,null,,0.0,False
+34909,True,"[1332, 479, 1349, 576]",null,0.0,0.0,False
+34911,True,"[1319, 555, 1349, 703]",null,0.0,0.0,False
+34913,True,"[1265, 640, 1349, 835]",null,0.0,0.0,False
+34915,True,"[1226, 723, 1349, 937]",null,0.0,0.0,False
+34917,True,"[1227, 730, 1349, 949]",null,0.0,0.0,False
+34919,True,"[1236, 721, 1349, 933]",null,0.0,0.0,False
+34921,True,"[1241, 723, 1349, 915]",null,0.0,0.0,False
+34923,True,"[1243, 703, 1349, 913]",null,0.0,0.0,False
+34925,True,"[1212, 613, 1349, 906]",null,0.0,0.0,False
+34927,True,"[1195, 574, 1349, 889]",null,0.0,0.0,False
+34929,True,"[1114, 548, 1347, 884]",null,0.0,0.0,False
+34931,True,"[1019, 518, 1290, 884]",null,0.0,0.0,False
+34933,True,"[909, 442, 1105, 674]",null,0.0,0.0,False
+34935,False,null,null,,0.0,False
+34937,False,null,null,,0.0,False
+34939,False,null,null,,0.0,False
+34941,False,null,null,,0.0,False
+34943,False,null,null,,0.0,False
+34945,True,"[965, 382, 1140, 606]",null,0.0,0.0,False
+34947,True,"[953, 397, 1150, 642]",null,0.0,0.0,False
+34949,True,"[936, 459, 1148, 759]",null,0.0,0.0,False
+34951,True,"[948, 424, 1155, 669]",null,0.0,0.0,False
+34953,False,null,null,,0.0,False
+34955,False,null,null,,0.0,False
+34957,False,null,null,,0.0,False
+34959,False,null,null,,0.0,False
+34961,False,null,null,,0.0,False
+34963,False,null,null,,0.0,False
+34965,False,null,null,,0.0,False
+34967,False,null,null,,0.0,False
+34969,False,null,null,,0.0,False
+34971,False,null,null,,0.0,False
+34973,False,null,null,,0.0,False
+34975,False,null,null,,0.0,False
+34977,False,null,null,,0.0,False
+34979,False,null,null,,0.0,False
+34981,False,null,null,,0.0,False
+34983,False,null,null,,0.0,False
+34985,False,null,null,,0.0,False
+34987,False,null,null,,0.0,False
+34989,False,null,null,,0.0,False
+34991,False,null,null,,0.0,False
+34993,False,null,null,,0.0,False
+34995,False,null,null,,0.0,False
+34997,False,null,null,,0.0,False
+34999,False,null,null,,0.0,False
+35001,False,null,null,,0.0,False
+35003,False,null,null,,0.0,False
+35005,False,null,null,,0.0,False
+35007,False,null,null,,0.0,False
+35009,False,null,null,,0.0,False
+35011,False,null,null,,0.0,False
+35013,False,null,null,,0.0,False
+35015,False,null,null,,0.0,False
+35017,False,null,null,,0.0,False
+35019,False,null,null,,0.0,False
+35021,False,null,null,,0.0,False
+35023,False,null,null,,0.0,False
+35025,False,null,null,,0.0,False
+35027,True,"[1104, 1022, 1192, 1076]",null,0.0,0.0,False
+35029,True,"[1088, 1006, 1192, 1076]",null,0.0,0.0,False
+35031,True,"[1099, 1001, 1210, 1076]",null,0.0,0.0,False
+35033,True,"[1061, 1018, 1161, 1076]",null,0.0,0.0,False
+35035,False,null,null,,0.0,False
+35037,False,null,null,,0.0,False
+35039,False,null,null,,0.0,False
+35041,False,null,null,,0.0,False
+35043,False,null,null,,0.0,False
+35045,False,null,null,,0.0,False
+35047,True,"[1034, 937, 1163, 1059]",null,0.0,0.0,False
+35049,True,"[1036, 906, 1166, 1042]",null,0.0,0.0,False
+35051,True,"[1022, 864, 1168, 986]",null,0.0,0.0,False
+35053,False,null,null,,0.0,False
+35055,False,null,null,,0.0,False
+35057,False,null,null,,0.0,False
+35059,False,null,null,,0.0,False
+35061,False,null,null,,0.0,False
+35063,False,null,null,,0.0,False
+35065,False,null,null,,0.0,False
+35067,False,null,null,,0.0,False
+35069,False,null,null,,0.0,False
+35071,False,null,null,,0.0,False
+35073,False,null,null,,0.0,False
+35075,False,null,null,,0.0,False
+35077,False,null,null,,0.0,False
+35079,False,null,null,,0.0,False
+35081,False,null,null,,0.0,False
+35083,False,null,null,,0.0,False
+35085,False,null,null,,0.0,False
+35087,False,null,null,,0.0,False
+35089,False,null,null,,0.0,False
+35091,False,null,null,,0.0,False
+35093,False,null,null,,0.0,False
+35095,False,null,null,,0.0,False
+35097,False,null,null,,0.0,False
+35099,False,null,null,,0.0,False
+35101,False,null,null,,0.0,False
+35103,False,null,null,,0.0,False
+35105,False,null,null,,0.0,False
+35107,False,null,null,,0.0,False
+35109,False,null,null,,0.0,False
+35111,False,null,null,,0.0,False
+35113,False,null,null,,0.0,False
+35115,False,null,null,,0.0,False
+35117,False,null,null,,0.0,False
+35119,False,null,null,,0.0,False
+35121,False,null,null,,0.0,False
+35123,False,null,null,,0.0,False
+35125,False,null,null,,0.0,False
+35127,False,null,null,,0.0,False
+35129,False,null,null,,0.0,False
+35131,False,null,null,,0.0,False
+35133,False,null,null,,0.0,False
+35135,False,null,null,,0.0,False
+35137,False,null,null,,0.0,False
+35139,False,null,null,,0.0,False
+35141,False,null,null,,0.0,False
+35143,False,null,null,,0.0,False
+35145,False,null,null,,0.0,False
+35147,False,null,null,,0.0,False
+35149,False,null,null,,0.0,False
+35151,False,null,null,,0.0,False
+35153,True,"[1009, 362, 1104, 450]",null,0.0,0.0,False
+35155,True,"[977, 406, 1122, 572]",null,0.0,0.0,False
+35157,True,"[1033, 315, 1156, 440]",null,0.0,0.0,False
+35159,False,null,null,,0.0,False
+35161,False,null,null,,0.0,False
+35163,False,null,null,,0.0,False
+35165,False,null,null,,0.0,False
+35167,False,null,null,,0.0,False
+35169,False,null,null,,0.0,False
+35171,False,null,null,,0.0,False
+35173,False,null,null,,0.0,False
+35175,False,null,null,,0.0,False
+35177,False,null,null,,0.0,False
+35179,False,null,null,,0.0,False
+35181,False,null,null,,0.0,False
+35183,False,null,null,,0.0,False
+35185,False,null,null,,0.0,False
+35187,False,null,null,,0.0,False
+35189,False,null,null,,0.0,False
+35191,False,null,null,,0.0,False
+35193,False,null,null,,0.0,False
+35195,False,null,null,,0.0,False
+35197,False,null,null,,0.0,False
+35199,False,null,null,,0.0,False
+35201,False,null,null,,0.0,False
+35203,False,null,null,,0.0,False
+35205,False,null,null,,0.0,False
+35207,False,null,null,,0.0,False
+35209,False,null,null,,0.0,False
+35211,False,null,null,,0.0,False
+35213,False,null,null,,0.0,False
+35215,False,null,null,,0.0,False
+35217,False,null,null,,0.0,False
+35219,False,null,null,,0.0,False
+35221,False,null,null,,0.0,False
+35223,False,null,null,,0.0,False
+35225,False,null,null,,0.0,False
+35227,False,null,null,,0.0,False
+35229,False,null,null,,0.0,False
+35231,False,null,null,,0.0,False
+35233,False,null,null,,0.0,False
+35235,False,null,null,,0.0,False
+35237,False,null,null,,0.0,False
+35239,False,null,null,,0.0,False
+35241,False,null,null,,0.0,False
+35243,False,null,null,,0.0,False
+35245,False,null,null,,0.0,False
+35247,False,null,null,,0.0,False
+35249,False,null,null,,0.0,False
+35251,False,null,null,,0.0,False
+35253,False,null,null,,0.0,False
+35255,False,null,null,,0.0,False
+35257,False,null,null,,0.0,False
+35259,False,null,null,,0.0,False
+35261,False,null,null,,0.0,False
+35263,False,null,null,,0.0,False
+35265,False,null,null,,0.0,False
+35267,False,null,null,,0.0,False
+35269,False,null,null,,0.0,False
+35271,False,null,null,,0.0,False
+35273,False,null,null,,0.0,False
+35275,False,null,null,,0.0,False
+35277,False,null,null,,0.0,False
+35279,False,null,null,,0.0,False
+35281,False,null,null,,0.0,False
+35283,False,null,null,,0.0,False
+35285,False,null,null,,0.0,False
+35287,False,null,null,,0.0,False
+35289,False,null,null,,0.0,False
+35291,False,null,null,,0.0,False
+35293,False,null,null,,0.0,False
+35295,False,null,null,,0.0,False
+35297,False,null,null,,0.0,False
+35299,False,null,null,,0.0,False
+35301,False,null,null,,0.0,False
+35303,False,null,null,,0.0,False
+35305,False,null,null,,0.0,False
+35307,False,null,null,,0.0,False
+35309,False,null,null,,0.0,False
+35311,False,null,null,,0.0,False
+35313,False,null,null,,0.0,False
+35315,False,null,null,,0.0,False
+35317,False,null,null,,0.0,False
+35319,False,null,null,,0.0,False
+35321,False,null,null,,0.0,False
+35323,False,null,null,,0.0,False
+35325,False,null,null,,0.0,False
+35327,False,null,null,,0.0,False
+35329,False,null,null,,0.0,False
+35331,False,null,null,,0.0,False
+35333,False,null,null,,0.0,False
+35335,False,null,null,,0.0,False
+35337,False,null,null,,0.0,False
+35339,False,null,null,,0.0,False
+35341,False,null,null,,0.0,False
+35343,False,null,null,,0.0,False
+35345,False,null,null,,0.0,False
+35347,False,null,null,,0.0,False
+35349,False,null,"[933, 494, 1134, 666]",,0.7549492120742798,True
+35351,False,null,"[911, 487, 1102, 650]",,0.8874954581260681,False
+35353,False,null,"[261, 466, 1098, 1028]",,0.8718467950820923,False
+35355,False,null,"[92, 441, 1022, 1055]",,0.807583749294281,False
+35357,False,null,"[60, 391, 951, 1017]",,0.7979470491409302,False
+35359,False,null,"[7, 342, 692, 954]",,0.8175018429756165,False
+35361,False,null,"[0, 335, 588, 899]",,0.8593294620513916,False
+35363,False,null,null,,0.0,False
+35365,False,null,"[184, 878, 447, 1080]",,0.8987390995025635,False
+35367,False,null,"[240, 916, 435, 1076]",,0.9602434039115906,False
+35369,False,null,"[241, 900, 444, 1057]",,0.8989467024803162,True
+35371,False,null,"[236, 898, 432, 1051]",,0.9683793187141418,False
+35373,False,null,"[208, 863, 431, 1059]",,0.9413660168647766,False
+35375,False,null,"[231, 831, 433, 1011]",,0.9184519052505493,False
+35377,False,null,"[152, 821, 443, 1080]",,0.8977126479148865,False
+35379,False,null,"[196, 830, 526, 1062]",,0.789791464805603,False
+35381,False,null,"[187, 853, 505, 1080]",,0.887575089931488,False
+35383,False,null,"[198, 891, 484, 1080]",,0.9213240146636963,False
+35385,False,null,"[216, 937, 480, 1080]",,0.9162430763244629,False
+35387,False,null,"[224, 920, 495, 1080]",,0.9265077114105225,False
+35389,False,null,"[239, 904, 528, 1080]",,0.9226099848747253,False
+35391,False,null,"[260, 883, 571, 1080]",,0.9072339534759521,False
+35393,False,null,"[281, 862, 623, 1080]",,0.8602489829063416,False
+35395,False,null,"[328, 685, 923, 1080]",,0.822135329246521,False
+35397,False,null,null,,0.0,False
+35399,False,null,null,,0.0,False
+35401,False,null,null,,0.0,False
+35403,False,null,null,,0.0,False
+35405,False,null,null,,0.0,False
+35407,False,null,null,,0.0,False
+35409,False,null,null,,0.0,False
+35411,False,null,null,,0.0,False
+35413,False,null,null,,0.0,False
+35415,False,null,null,,0.0,False
+35417,True,"[1322, 781, 1349, 850]",null,0.0,0.0,False
+35419,True,"[1320, 772, 1349, 842]",null,0.0,0.0,False
+35421,True,"[1315, 758, 1347, 855]",null,0.0,0.0,False
+35423,True,"[1316, 725, 1347, 863]",null,0.0,0.0,False
+35425,True,"[1303, 683, 1351, 861]",null,0.0,0.0,False
+35427,True,"[1296, 664, 1347, 855]",null,0.0,0.0,False
+35429,True,"[1293, 651, 1345, 822]",null,0.0,0.0,False
+35431,True,"[1296, 628, 1350, 799]",null,0.0,0.0,False
+35433,True,"[1281, 611, 1345, 824]",null,0.0,0.0,False
+35435,True,"[1286, 603, 1350, 807]",null,0.0,0.0,False
+35437,True,"[1272, 586, 1351, 802]",null,0.0,0.0,False
+35439,True,"[1264, 593, 1351, 824]",null,0.0,0.0,False
+35441,True,"[1262, 564, 1347, 787]",null,0.0,0.0,False
+35443,True,"[1237, 557, 1347, 787]",null,0.0,0.0,False
+35445,True,"[1226, 543, 1351, 782]",null,0.0,0.0,False
+35447,True,"[1230, 583, 1342, 776]",null,0.0,0.0,False
+35449,True,"[1226, 583, 1340, 766]",null,0.0,0.0,False
+35451,True,"[1234, 578, 1326, 738]",null,0.0,0.0,False
+35453,True,"[1225, 567, 1332, 776]",null,0.0,0.0,False
+35455,True,"[1233, 573, 1328, 732]",null,0.0,0.0,False
+35457,True,"[1234, 569, 1329, 733]",null,0.0,0.0,False
+35459,True,"[1230, 548, 1327, 709]",null,0.0,0.0,False
+35461,True,"[1233, 546, 1327, 706]",null,0.0,0.0,False
+35463,True,"[1235, 546, 1330, 707]",null,0.0,0.0,False
+35465,True,"[1235, 543, 1330, 709]",null,0.0,0.0,False
+35467,True,"[1245, 548, 1337, 702]",null,0.0,0.0,False
+35469,True,"[1237, 560, 1339, 753]",null,0.0,0.0,False
+35471,True,"[1240, 538, 1331, 745]",null,0.0,0.0,False
+35473,True,"[1216, 542, 1340, 771]",null,0.0,0.0,False
+35475,True,"[1199, 514, 1339, 737]",null,0.0,0.0,False
+35477,True,"[1136, 487, 1287, 691]",null,0.0,0.0,False
+35479,True,"[1081, 468, 1240, 657]",null,0.0,0.0,False
+35481,True,"[1031, 460, 1187, 642]",null,0.0,0.0,False
+35483,True,"[1000, 450, 1132, 603]",null,0.0,0.0,False
+35485,True,"[1000, 450, 1116, 584]","[419, 470, 1108, 977]",0.034922210718894925,0.8385688066482544,False
+35487,True,"[972, 440, 1119, 581]","[564, 486, 1055, 923]",0.03467320994331799,0.9449630975723267,False
+35489,True,"[941, 445, 1072, 569]","[544, 722, 805, 899]",0.0,0.9631117582321167,False
+35491,True,"[912, 440, 1041, 564]","[545, 654, 865, 852]",0.0,0.9286555647850037,False
+35493,True,"[906, 448, 1014, 552]","[539, 643, 846, 832]",0.0,0.8960567116737366,False
+35495,True,"[892, 459, 995, 557]","[520, 639, 836, 843]",0.0,0.9131510257720947,False
+35497,True,"[880, 459, 977, 554]","[525, 631, 826, 818]",0.0,0.9047955274581909,False
+35499,True,"[884, 455, 983, 550]","[516, 707, 706, 830]",0.0,0.955629289150238,False
+35501,True,"[899, 455, 1014, 560]","[552, 706, 748, 831]",0.0,0.971440315246582,False
+35503,True,"[995, 470, 1100, 576]","[548, 714, 891, 906]",0.0,0.9219952821731567,False
+35505,True,"[1000, 463, 1118, 588]","[561, 857, 664, 910]",0.0,0.9674866795539856,False
+35507,True,"[1002, 482, 1102, 601]","[581, 824, 732, 905]",0.0,0.9381957650184631,False
+35509,True,"[1016, 474, 1105, 582]","[563, 693, 929, 910]",0.0,0.8499138355255127,False
+35511,True,"[1016, 475, 1113, 577]","[584, 672, 944, 896]",0.0,0.8622167706489563,False
+35513,True,"[1006, 470, 1106, 583]","[592, 671, 944, 889]",0.0,0.8476092219352722,False
+35515,True,"[1006, 491, 1094, 608]","[584, 693, 927, 898]",0.0,0.8651677966117859,False
+35517,True,"[1012, 492, 1092, 587]","[593, 689, 933, 892]",0.0,0.8336306810379028,False
+35519,True,"[1009, 469, 1102, 557]","[514, 781, 728, 868]",0.0,0.8674821257591248,False
+35521,True,"[992, 423, 1074, 509]","[350, 723, 711, 827]",0.0,0.8466833233833313,False
+35523,True,"[994, 392, 1060, 462]","[576, 675, 710, 741]",0.0,0.9396502375602722,False
+35525,False,null,"[514, 647, 697, 809]",,0.9108516573905945,False
+35527,False,null,"[518, 644, 673, 792]",,0.8652384877204895,False
+35529,False,null,"[324, 632, 672, 775]",,0.8629299998283386,False
+35531,False,null,"[639, 588, 696, 624]",,0.9559084177017212,False
+35533,False,null,"[628, 546, 717, 598]",,0.9467657208442688,False
+35535,False,null,"[642, 554, 667, 573]",,0.9657621383666992,False
+35537,False,null,"[611, 553, 643, 573]",,0.970435619354248,False
+35539,False,null,"[569, 520, 643, 566]",,0.9691413044929504,False
+35541,False,null,"[604, 453, 769, 518]",,0.9831179976463318,False
+35543,False,null,"[880, 337, 943, 388]",,0.9850544929504395,False
+35545,False,null,"[1175, 520, 1226, 582]",,0.9916885495185852,False
+35547,True,"[1311, 317, 1351, 559]","[1237, 839, 1292, 898]",0.0,0.9810605049133301,False
+35549,True,"[1316, 404, 1349, 644]",null,0.0,0.0,False
+35551,True,"[1322, 440, 1347, 696]",null,0.0,0.0,False
+35553,True,"[1311, 404, 1350, 649]",null,0.0,0.0,False
+35555,True,"[1221, 504, 1350, 780]",null,0.0,0.0,False
+35557,True,"[1158, 518, 1333, 827]","[1073, 698, 1266, 1080]",0.12235112278144183,0.9857280254364014,False
+35559,True,"[1120, 549, 1302, 824]","[1142, 934, 1193, 984]",0.0,0.9749574661254883,False
+35561,True,"[1104, 555, 1290, 827]","[1130, 922, 1180, 975]",0.0,0.9768109917640686,False
+35563,True,"[1100, 565, 1283, 826]","[1117, 931, 1167, 981]",0.0,0.9750840067863464,False
+35565,True,"[1098, 584, 1282, 856]","[1119, 935, 1168, 983]",0.0,0.9704509973526001,False
+35567,True,"[1074, 589, 1268, 859]","[1115, 942, 1161, 986]",0.0,0.9775113463401794,False
+35569,True,"[1075, 593, 1269, 866]","[1120, 953, 1169, 998]",0.0,0.9809444546699524,False
+35571,True,"[1074, 592, 1270, 868]","[1122, 956, 1165, 996]",0.0,0.9822133183479309,False
+35573,True,"[1065, 615, 1264, 894]","[1118, 967, 1154, 998]",0.0,0.9833319187164307,False
+35575,True,"[1062, 622, 1258, 893]","[1110, 975, 1141, 1003]",0.0,0.9833834767341614,False
+35577,True,"[1058, 625, 1257, 896]","[1107, 974, 1138, 1003]",0.0,0.9801732897758484,False
+35579,True,"[1057, 630, 1254, 894]","[1100, 983, 1130, 1008]",0.0,0.9830660820007324,False
+35581,True,"[1057, 631, 1255, 897]","[1100, 989, 1129, 1013]",0.0,0.9818411469459534,False
+35583,True,"[1055, 660, 1248, 920]","[1094, 1001, 1121, 1023]",0.0,0.985737681388855,False
+35585,True,"[1054, 653, 1246, 923]","[1094, 995, 1121, 1020]",0.0,0.9854601621627808,False
+35587,True,"[1065, 587, 1261, 862]","[1111, 952, 1144, 982]",0.0,0.9785633683204651,False
+35589,True,"[1002, 556, 1263, 843]","[1110, 912, 1145, 949]",0.0,0.9677796363830566,False
+35591,True,"[1011, 491, 1270, 813]",null,0.0,0.0,False
+35593,True,"[1000, 457, 1261, 777]",null,0.0,0.0,False
+35595,True,"[1002, 484, 1266, 788]",null,0.0,0.0,False
+35597,True,"[990, 474, 1270, 816]",null,0.0,0.0,False
+35599,True,"[999, 431, 1266, 781]",null,0.0,0.0,False
+35601,True,"[1012, 430, 1251, 762]",null,0.0,0.0,False
+35603,True,"[1043, 477, 1288, 794]",null,0.0,0.0,False
+35605,True,"[1075, 481, 1293, 794]",null,0.0,0.0,False
+35607,True,"[1073, 482, 1292, 799]",null,0.0,0.0,False
+35609,True,"[1102, 498, 1298, 799]",null,0.0,0.0,False
+35611,True,"[1114, 556, 1286, 819]",null,0.0,0.0,False
+35613,True,"[1124, 596, 1287, 843]",null,0.0,0.0,False
+35615,True,"[1128, 600, 1295, 854]",null,0.0,0.0,False
+35617,True,"[1157, 606, 1316, 848]",null,0.0,0.0,False
+35619,True,"[1165, 614, 1323, 847]",null,0.0,0.0,False
+35621,True,"[1170, 630, 1328, 881]",null,0.0,0.0,False
+35623,True,"[1175, 629, 1333, 877]",null,0.0,0.0,False
+35625,True,"[1174, 619, 1339, 893]",null,0.0,0.0,False
+35627,True,"[1172, 628, 1332, 878]",null,0.0,0.0,False
+35629,True,"[1153, 629, 1321, 877]",null,0.0,0.0,False
+35631,True,"[1107, 633, 1293, 920]",null,0.0,0.0,False
+35633,True,"[1085, 637, 1288, 930]",null,0.0,0.0,False
+35635,True,"[1082, 635, 1287, 932]",null,0.0,0.0,False
+35637,True,"[1080, 633, 1281, 918]",null,0.0,0.0,False
+35639,True,"[1075, 621, 1281, 903]",null,0.0,0.0,False
+35641,True,"[1012, 593, 1253, 910]",null,0.0,0.0,False
+35643,True,"[987, 571, 1226, 914]",null,0.0,0.0,False
+35645,True,"[949, 569, 1215, 912]",null,0.0,0.0,False
+35647,True,"[968, 572, 1208, 897]",null,0.0,0.0,False
+35649,True,"[934, 586, 1220, 905]",null,0.0,0.0,False
+35651,True,"[951, 574, 1229, 889]",null,0.0,0.0,False
+35653,True,"[967, 586, 1226, 893]",null,0.0,0.0,False
+35655,True,"[956, 589, 1214, 877]",null,0.0,0.0,False
+35657,True,"[975, 584, 1232, 882]",null,0.0,0.0,False
+35659,True,"[946, 591, 1231, 898]",null,0.0,0.0,False
+35661,True,"[936, 608, 1210, 911]",null,0.0,0.0,False
+35663,True,"[938, 591, 1212, 894]",null,0.0,0.0,False
+35665,True,"[936, 618, 1202, 906]",null,0.0,0.0,False
+35667,True,"[933, 610, 1202, 899]",null,0.0,0.0,False
+35669,True,"[931, 608, 1195, 896]",null,0.0,0.0,False
+35671,True,"[930, 607, 1188, 893]",null,0.0,0.0,False
+35673,True,"[927, 605, 1185, 890]",null,0.0,0.0,False
+35675,True,"[923, 603, 1186, 889]",null,0.0,0.0,False
+35677,True,"[919, 601, 1187, 888]",null,0.0,0.0,False
+35679,True,"[921, 599, 1185, 887]",null,0.0,0.0,False
+35681,True,"[923, 597, 1183, 886]",null,0.0,0.0,False
+35683,True,"[929, 596, 1183, 882]",null,0.0,0.0,False
+35685,True,"[938, 596, 1185, 874]",null,0.0,0.0,False
+35687,True,"[948, 596, 1187, 866]",null,0.0,0.0,False
+35689,True,"[958, 588, 1193, 864]",null,0.0,0.0,False
+35691,True,"[967, 581, 1199, 861]",null,0.0,0.0,False
+35693,True,"[964, 574, 1197, 858]",null,0.0,0.0,False
+35695,True,"[949, 568, 1186, 854]",null,0.0,0.0,False
+35697,True,"[933, 562, 1175, 850]",null,0.0,0.0,False
+35699,True,"[941, 555, 1146, 822]",null,0.0,0.0,False
+35701,True,"[966, 555, 1160, 819]",null,0.0,0.0,False
+35703,True,"[970, 553, 1168, 822]",null,0.0,0.0,False
+35705,True,"[961, 559, 1175, 866]",null,0.0,0.0,False
+35707,True,"[963, 564, 1175, 874]",null,0.0,0.0,False
+35709,True,"[946, 564, 1178, 891]",null,0.0,0.0,False
+35711,True,"[894, 564, 1170, 882]",null,0.0,0.0,False
+35713,True,"[811, 577, 1104, 903]",null,0.0,0.0,False
+35715,True,"[746, 576, 1039, 891]",null,0.0,0.0,False
+35717,True,"[667, 572, 1007, 906]",null,0.0,0.0,False
+35719,True,"[662, 587, 956, 884]",null,0.0,0.0,False
+35721,True,"[645, 586, 951, 877]",null,0.0,0.0,False
+35723,True,"[633, 598, 945, 896]",null,0.0,0.0,False
+35725,True,"[625, 603, 934, 881]",null,0.0,0.0,False
+35727,True,"[623, 603, 936, 893]",null,0.0,0.0,False
+35729,True,"[619, 601, 923, 876]",null,0.0,0.0,False
+35731,True,"[596, 618, 912, 906]",null,0.0,0.0,False
+35733,True,"[594, 615, 906, 898]",null,0.0,0.0,False
+35735,True,"[601, 608, 907, 889]",null,0.0,0.0,False
+35737,True,"[599, 608, 907, 881]",null,0.0,0.0,False
+35739,True,"[596, 610, 878, 884]",null,0.0,0.0,False
+35741,True,"[596, 610, 906, 886]",null,0.0,0.0,False
+35743,True,"[599, 616, 872, 898]",null,0.0,0.0,False
+35745,True,"[596, 608, 909, 884]",null,0.0,0.0,False
+35747,True,"[596, 611, 872, 876]",null,0.0,0.0,False
+35749,True,"[591, 611, 872, 889]",null,0.0,0.0,False
+35751,True,"[608, 608, 911, 874]",null,0.0,0.0,False
+35753,True,"[601, 610, 907, 882]",null,0.0,0.0,False
+35755,True,"[601, 610, 907, 882]",null,0.0,0.0,False
+35757,True,"[601, 610, 907, 882]",null,0.0,0.0,False
+35759,True,"[601, 610, 907, 882]",null,0.0,0.0,False
+35761,True,"[601, 610, 907, 882]",null,0.0,0.0,False
+35763,True,"[601, 610, 907, 882]",null,0.0,0.0,False
+35765,True,"[601, 610, 907, 882]",null,0.0,0.0,False
+35767,True,"[601, 610, 907, 882]",null,0.0,0.0,False
+35769,True,"[601, 610, 907, 882]",null,0.0,0.0,False
+35771,True,"[713, 599, 967, 930]",null,0.0,0.0,False
+35773,True,"[743, 621, 973, 944]",null,0.0,0.0,False
+35775,True,"[774, 618, 1012, 957]",null,0.0,0.0,False
+35777,True,"[807, 616, 1055, 955]",null,0.0,0.0,False
+35779,True,"[841, 638, 1087, 988]",null,0.0,0.0,False
+35781,True,"[900, 628, 1136, 972]",null,0.0,0.0,False
+35783,True,"[939, 613, 1181, 994]",null,0.0,0.0,False
+35785,True,"[1002, 661, 1230, 1038]",null,0.0,0.0,False
+35787,True,"[1070, 715, 1289, 1076]",null,0.0,0.0,False
+35789,True,"[1085, 790, 1328, 1076]",null,0.0,0.0,False
+35791,True,"[1214, 869, 1320, 998]",null,0.0,0.0,False
+35793,False,null,null,,0.0,False
+35795,False,null,null,,0.0,False
+35797,False,null,null,,0.0,False
+35799,False,null,null,,0.0,False
+35801,False,null,null,,0.0,False
+35803,False,null,null,,0.0,False
+35805,False,null,null,,0.0,False
+35807,False,null,null,,0.0,False
+35809,False,null,null,,0.0,False
+35811,False,null,null,,0.0,False
+35813,False,null,null,,0.0,False
+35815,False,null,null,,0.0,False
+35817,False,null,null,,0.0,False
+35819,False,null,null,,0.0,False
+35821,False,null,null,,0.0,False
+35823,False,null,null,,0.0,False
+35825,False,null,null,,0.0,False
+35827,False,null,null,,0.0,False
+35829,False,null,null,,0.0,False
+35831,False,null,null,,0.0,False
+35833,False,null,null,,0.0,False
+35835,False,null,null,,0.0,False
+35837,False,null,null,,0.0,False
+35839,False,null,null,,0.0,False
+35841,False,null,null,,0.0,False
+35843,False,null,null,,0.0,False
+35845,False,null,null,,0.0,False
+35847,False,null,null,,0.0,False
+35849,False,null,null,,0.0,False
+35851,True,"[1290, 808, 1349, 896]",null,0.0,0.0,False
+35853,True,"[1160, 827, 1330, 1076]",null,0.0,0.0,False
+35855,True,"[1077, 836, 1311, 1076]",null,0.0,0.0,False
+35857,True,"[1068, 847, 1266, 1076]",null,0.0,0.0,False
+35859,True,"[1017, 838, 1247, 1077]",null,0.0,0.0,False
+35861,True,"[1016, 837, 1237, 1082]",null,0.0,0.0,False
+35863,True,"[1012, 835, 1231, 1082]",null,0.0,0.0,False
+35865,True,"[1009, 832, 1226, 1083]",null,0.0,0.0,False
+35867,True,"[1007, 822, 1233, 1076]",null,0.0,0.0,False
+35869,True,"[978, 827, 1226, 1076]",null,0.0,0.0,False
+35871,True,"[954, 832, 1196, 1083]",null,0.0,0.0,False
+35873,True,"[921, 835, 1198, 1075]",null,0.0,0.0,False
+35875,True,"[917, 830, 1192, 1076]",null,0.0,0.0,False
+35877,True,"[924, 805, 1191, 1068]",null,0.0,0.0,False
+35879,True,"[922, 805, 1189, 1068]",null,0.0,0.0,False
+35881,True,"[921, 801, 1189, 1065]",null,0.0,0.0,False
+35883,True,"[921, 799, 1189, 1065]",null,0.0,0.0,False
+35885,True,"[925, 792, 1189, 1062]",null,0.0,0.0,False
+35887,True,"[904, 793, 1176, 1061]",null,0.0,0.0,False
+35889,True,"[848, 743, 1154, 1067]","[872, 794, 1135, 1080]",0.7000477755135868,0.959812581539154,True
+35891,True,"[865, 762, 1123, 1050]","[851, 786, 1116, 1080]",0.7709598603839442,0.9782666563987732,False
+35893,True,"[854, 757, 1115, 1050]","[836, 782, 1105, 1080]",0.7527163270558483,0.9752897620201111,False
+35895,True,"[848, 757, 1111, 1049]","[832, 784, 1100, 1080]",0.7474480659025788,0.9780533909797668,False
+35897,True,"[844, 759, 1109, 1051]","[834, 783, 1098, 1080]",0.7760499794792284,0.9789332151412964,False
+35899,True,"[840, 765, 1110, 1057]","[840, 794, 1098, 1080]",0.800410503220327,0.9790909290313721,False
+35901,True,"[847, 773, 1118, 1069]","[856, 796, 1111, 1080]",0.8385227833921538,0.9784533977508545,False
+35903,True,"[825, 747, 1151, 1079]","[862, 797, 1127, 1080]",0.6887748048333133,0.9776085615158081,False
+35905,True,"[814, 762, 1159, 1079]","[873, 800, 1145, 1080]",0.6921750868776052,0.981528639793396,False
+35907,True,"[806, 769, 1176, 1077]","[891, 805, 1164, 1080]",0.6469476123681162,0.9841814637184143,False
+35909,True,"[687, 714, 1117, 1073]","[725, 727, 1103, 1080]",0.832959698374688,0.9716479182243347,False
+35911,True,"[593, 626, 1008, 1033]","[543, 657, 987, 1080]",0.710274100674584,0.9678632616996765,False
+35913,True,"[538, 590, 928, 974]","[443, 609, 918, 1080]",0.5907532423280873,0.9561401009559631,False
+35915,True,"[519, 547, 882, 903]","[348, 566, 897, 1080]",0.4231691244383101,0.9601898789405823,False
+35917,True,"[460, 518, 836, 883]","[259, 538, 845, 1080]",0.39897641573268705,0.9681252241134644,False
+35919,True,"[455, 493, 821, 827]","[220, 511, 830, 1080]",0.3270093135563988,0.9733660221099854,False
+35921,True,"[434, 472, 818, 806]","[195, 495, 802, 1080]",0.3102387348435768,0.9625493288040161,False
+35923,True,"[391, 485, 754, 809]","[207, 508, 760, 1071]",0.34178011060784264,0.9631019830703735,False
+35925,True,"[394, 493, 699, 813]","[398, 505, 711, 812]",0.9123553572133802,0.9714978933334351,False
+35927,True,"[420, 474, 696, 750]","[442, 499, 684, 726]",0.7211457676958622,0.9714389443397522,False
+35929,True,"[441, 486, 739, 749]","[460, 509, 707, 741]",0.7311608441575013,0.975471556186676,False
+35931,True,"[464, 491, 764, 759]","[477, 517, 727, 750]",0.724502487562189,0.9800006151199341,False
+35933,True,"[481, 513, 768, 824]","[504, 529, 759, 772]",0.6942312647747516,0.9811750054359436,False
+35935,True,"[501, 508, 776, 793]","[518, 526, 754, 746]",0.6624561403508772,0.9817104339599609,False
+35937,True,"[503, 506, 774, 758]","[523, 524, 749, 734]",0.6949569495694957,0.9801392555236816,False
+35939,True,"[554, 499, 774, 729]","[562, 524, 754, 701]",0.6716205533596838,0.970392644405365,False
+35941,True,"[618, 549, 865, 824]","[613, 565, 860, 809]",0.8539735338780823,0.9812344908714294,False
+35943,True,"[632, 566, 902, 848]","[601, 587, 892, 878]",0.7299835414851389,0.9770337343215942,False
+35945,True,"[673, 566, 876, 822]","[669, 594, 892, 817]",0.8022435670234636,0.979685366153717,False
+35947,True,"[664, 566, 873, 824]","[673, 596, 884, 807]",0.7503155948295788,0.9810936450958252,False
+35949,True,"[662, 566, 871, 819]","[674, 596, 877, 799]",0.7392735003235049,0.9819120168685913,False
+35951,True,"[666, 567, 870, 810]","[673, 596, 874, 796]",0.7821805765107599,0.9804823994636536,False
+35953,True,"[671, 566, 868, 804]","[676, 594, 871, 788]",0.7846970590713744,0.9817425012588501,False
+35955,True,"[673, 564, 871, 800]","[685, 590, 876, 784]",0.75650970690595,0.980533242225647,False
+35957,True,"[674, 559, 871, 792]","[694, 580, 874, 753]",0.6596510124946144,0.9828099608421326,False
+35959,True,"[673, 562, 866, 799]","[688, 592, 866, 767]",0.6810082857829955,0.9807579517364502,False
+35961,True,"[673, 584, 878, 793]","[694, 594, 866, 766]",0.6904889718753647,0.9816272854804993,False
+35963,True,"[686, 584, 878, 792]","[704, 593, 873, 767]",0.736328125,0.977782130241394,False
+35965,True,"[698, 574, 897, 787]","[717, 590, 881, 771]",0.7003090570222003,0.9781180620193481,False
+35967,True,"[734, 566, 889, 743]","[725, 593, 877, 769]",0.6552219201515105,0.975628674030304,False
+35969,True,"[735, 559, 891, 741]","[699, 581, 878, 791]",0.5308338360168902,0.9775519371032715,False
+35971,True,"[717, 496, 867, 679]","[726, 528, 861, 690]",0.7045101088646968,0.9763727188110352,False
+35973,True,"[698, 443, 858, 649]","[718, 468, 849, 613]",0.5763046116504854,0.9798443913459778,False
+35975,True,"[673, 406, 851, 557]","[710, 415, 836, 539]",0.5812932509859364,0.9753952026367188,False
+35977,True,"[681, 327, 814, 448]","[688, 335, 796, 421]",0.5771453426955819,0.9692589640617371,False
+35979,False,null,null,,0.0,False
+35981,False,null,"[492, 59, 1030, 522]",,0.9425714015960693,False
+35983,False,null,"[656, 0, 1129, 372]",,0.9559571743011475,False
+35985,False,null,"[733, 0, 1160, 398]",,0.9647459983825684,False
+35987,False,null,"[551, 100, 1097, 614]",,0.9247940182685852,False
+35989,True,"[618, 421, 824, 674]","[60, 280, 1002, 1045]",0.07232282863605456,0.8215171694755554,False
+35991,True,"[608, 569, 833, 852]","[442, 440, 996, 1076]",0.18071827532184456,0.8900868892669678,False
+35993,True,"[560, 594, 767, 876]","[369, 443, 949, 1080]",0.157998159475992,0.8147960901260376,False
+35995,True,"[481, 574, 736, 850]","[197, 381, 962, 1080]",0.13161659513590845,0.9399722218513489,False
+35997,True,"[432, 586, 674, 825]","[179, 376, 924, 1080]",0.11027684563758389,0.964359700679779,False
+35999,False,null,"[28, 257, 862, 1080]",,0.969606339931488,False
+36001,False,null,"[0, 175, 810, 1077]",,0.9635943174362183,False
+36003,False,null,"[0, 211, 800, 1080]",,0.9684368968009949,False
+36005,True,"[339, 547, 487, 657]","[51, 337, 812, 1080]",0.028792603060009938,0.9547870755195618,False
+36007,True,"[338, 640, 550, 817]","[127, 451, 822, 1080]",0.08583683132984868,0.951304018497467,False
+36009,True,"[325, 660, 547, 851]","[134, 481, 821, 1080]",0.10303927214936101,0.9166308641433716,False
+36011,True,"[328, 683, 550, 873]","[154, 521, 769, 1080]",0.1226929621711244,0.9317671656608582,False
+36013,True,"[328, 688, 555, 881]","[155, 525, 753, 1080]",0.1320045798306668,0.9454408288002014,False
+36015,True,"[334, 693, 561, 880]","[162, 538, 750, 1080]",0.13319589828551348,0.9472537040710449,False
+36017,True,"[343, 681, 571, 869]","[157, 529, 757, 1080]",0.1296551724137931,0.9428304433822632,False
+36019,True,"[557, 725, 818, 994]","[453, 591, 972, 1080]",0.27664101563885246,0.9002760052680969,False
+36021,True,"[692, 738, 951, 1022]","[560, 603, 1067, 1080]",0.3041527627884667,0.9261014461517334,False
+36023,True,"[934, 726, 1136, 1005]","[816, 754, 1125, 1080]",0.43921723117516104,0.9601342678070068,False
+36025,True,"[945, 743, 1156, 1022]","[830, 775, 1129, 1080]",0.4344268563126099,0.9699241518974304,False
+36027,True,"[955, 752, 1161, 1013]","[835, 775, 1137, 1080]",0.4223478939157566,0.9729934334754944,False
+36029,True,"[965, 759, 1171, 1005]","[842, 777, 1142, 1080]",0.39869590989922943,0.9732131958007812,False
+36031,True,"[983, 755, 1178, 998]","[851, 774, 1151, 1080]",0.3705651236300257,0.9704585671424866,False
+36033,True,"[982, 760, 1175, 1001]","[845, 770, 1151, 1080]",0.3814861140969766,0.971366286277771,False
+36035,True,"[990, 749, 1168, 991]","[842, 773, 1154, 1080]",0.3467432207006246,0.9723211526870728,False
+36037,True,"[994, 728, 1168, 962]","[841, 758, 1154, 1080]",0.2998291414818761,0.9642093181610107,False
+36039,True,"[992, 701, 1167, 940]","[847, 720, 1155, 1076]",0.31017273144023594,0.9438116550445557,False
+36041,True,"[993, 650, 1174, 876]","[825, 679, 1166, 1037]",0.2643926052923516,0.9540730118751526,False
+36043,True,"[991, 624, 1176, 881]","[773, 650, 1171, 1018]",0.2727827381928636,0.9476358890533447,False
+36045,True,"[1105, 540, 1271, 769]","[988, 571, 1252, 885]",0.31704500893207266,0.9298773407936096,False
+36047,True,"[1232, 443, 1349, 676]","[1230, 479, 1349, 808]",0.5315361022069506,0.9644744396209717,False
+36049,False,null,null,,0.0,False
+36051,False,null,null,,0.0,False
+36053,False,null,null,,0.0,False
+36055,False,null,null,,0.0,False
+36057,False,null,null,,0.0,False
+36059,False,null,null,,0.0,False
+36061,False,null,null,,0.0,False
+36063,False,null,null,,0.0,False
+36065,False,null,null,,0.0,False
+36067,False,null,null,,0.0,False
+36069,False,null,null,,0.0,False
+36071,False,null,null,,0.0,False
+36073,False,null,null,,0.0,False
+36075,False,null,null,,0.0,False
+36077,False,null,null,,0.0,False
+36079,False,null,null,,0.0,False
+36081,False,null,null,,0.0,False
+36083,False,null,null,,0.0,False
+36085,False,null,null,,0.0,False
+36087,False,null,null,,0.0,False
+36089,False,null,null,,0.0,False
+36091,False,null,null,,0.0,False
+36093,False,null,null,,0.0,False
+36095,True,"[1104, 693, 1308, 999]",null,0.0,0.0,False
+36097,True,"[1125, 678, 1300, 964]",null,0.0,0.0,False
+36099,True,"[1229, 615, 1349, 859]",null,0.0,0.0,False
+36101,True,"[1315, 598, 1349, 723]",null,0.0,0.0,False
+36103,False,null,null,,0.0,False
+36105,False,null,null,,0.0,False
+36107,False,null,null,,0.0,False
+36109,False,null,null,,0.0,False
+36111,False,null,null,,0.0,False
+36113,True,"[1285, 557, 1349, 682]",null,0.0,0.0,False
+36115,True,"[1163, 652, 1347, 981]",null,0.0,0.0,False
+36117,True,"[1109, 816, 1312, 1076]",null,0.0,0.0,False
+36119,True,"[1087, 842, 1300, 1076]",null,0.0,0.0,False
+36121,False,null,null,,0.0,False
+36123,False,null,null,,0.0,False
+36125,False,null,null,,0.0,False
+36127,False,null,null,,0.0,False
+36129,False,null,null,,0.0,False
+36131,False,null,null,,0.0,False
+36133,False,null,null,,0.0,False
+36135,False,null,null,,0.0,False
+36137,False,null,null,,0.0,False
+36139,False,null,null,,0.0,False
+36141,False,null,null,,0.0,False
+36143,False,null,null,,0.0,False
+36145,False,null,null,,0.0,False
+36147,False,null,null,,0.0,False
+36149,False,null,null,,0.0,False
+36151,False,null,null,,0.0,False
+36153,False,null,null,,0.0,False
+36155,False,null,null,,0.0,False
+36157,False,null,null,,0.0,False
+36159,False,null,null,,0.0,False
+36161,False,null,null,,0.0,False
+36163,False,null,null,,0.0,False
+36165,False,null,null,,0.0,False
+36167,False,null,null,,0.0,False
+36169,False,null,null,,0.0,False
+36171,False,null,null,,0.0,False
+36173,False,null,null,,0.0,False
+36175,False,null,null,,0.0,False
+36177,False,null,null,,0.0,False
+36179,False,null,null,,0.0,False
+36181,False,null,null,,0.0,False
+36183,False,null,null,,0.0,False
+36185,False,null,null,,0.0,False
+36187,False,null,null,,0.0,False
+36189,False,null,null,,0.0,False
+36191,False,null,null,,0.0,False
+36193,False,null,null,,0.0,False
+36195,False,null,null,,0.0,False
+36197,False,null,null,,0.0,False
+36199,False,null,null,,0.0,False
+36201,False,null,null,,0.0,False
+36203,False,null,null,,0.0,False
+36205,False,null,null,,0.0,False
+36207,False,null,null,,0.0,False
+36209,False,null,null,,0.0,False
+36211,False,null,null,,0.0,False
+36213,False,null,null,,0.0,False
+36215,False,null,null,,0.0,False
+36217,False,null,null,,0.0,False
+36219,False,null,null,,0.0,False
+36221,False,null,null,,0.0,False
+36223,False,null,null,,0.0,False
+36225,False,null,null,,0.0,False
+36227,False,null,null,,0.0,False
+36229,False,null,null,,0.0,False
+36231,False,null,null,,0.0,False
+36233,False,null,null,,0.0,False
+36235,False,null,null,,0.0,False
+36237,False,null,null,,0.0,False
+36239,False,null,null,,0.0,False
+36241,False,null,null,,0.0,False
+36243,False,null,null,,0.0,False
+36245,False,null,null,,0.0,False
+36247,False,null,null,,0.0,False
+36249,False,null,null,,0.0,False
+36251,False,null,null,,0.0,False
+36253,False,null,null,,0.0,False
+36255,False,null,null,,0.0,False
+36257,False,null,null,,0.0,False
+36259,False,null,null,,0.0,False
+36261,False,null,null,,0.0,False
+36263,False,null,null,,0.0,False
+36265,False,null,null,,0.0,False
+36267,False,null,null,,0.0,False
+36269,False,null,null,,0.0,False
+36271,False,null,null,,0.0,False
+36273,False,null,null,,0.0,False
+36275,False,null,null,,0.0,False
+36277,False,null,null,,0.0,False
+36279,False,null,null,,0.0,False
+36281,False,null,null,,0.0,False
+36283,False,null,null,,0.0,False
+36285,False,null,null,,0.0,False
+36287,False,null,null,,0.0,False
+36289,False,null,null,,0.0,False
+36291,False,null,null,,0.0,False
+36293,False,null,null,,0.0,False
+36295,False,null,null,,0.0,False
+36297,False,null,null,,0.0,False
+36299,False,null,null,,0.0,False
+36301,False,null,null,,0.0,False
+36303,False,null,null,,0.0,False
+36305,False,null,null,,0.0,False
+36307,False,null,null,,0.0,False
+36309,False,null,null,,0.0,False
+36311,False,null,null,,0.0,False
+36313,False,null,null,,0.0,False
+36315,False,null,null,,0.0,False
+36317,False,null,null,,0.0,False
+36319,False,null,null,,0.0,False
+36321,False,null,null,,0.0,False
+36323,False,null,null,,0.0,False
+36325,False,null,null,,0.0,False
+36327,False,null,null,,0.0,False
+36329,False,null,null,,0.0,False
+36331,False,null,null,,0.0,False
+36333,False,null,null,,0.0,False
+36335,True,"[1131, 1037, 1180, 1076]",null,0.0,0.0,False
+36337,True,"[1126, 1042, 1192, 1076]",null,0.0,0.0,False
+36339,True,"[1087, 987, 1218, 1076]",null,0.0,0.0,False
+36341,True,"[1084, 986, 1211, 1076]",null,0.0,0.0,False
+36343,True,"[966, 938, 1252, 1076]",null,0.0,0.0,False
+36345,True,"[892, 930, 1215, 1076]","[924, 915, 1276, 1080]",0.6770461499235084,0.9642309546470642,False
+36347,True,"[750, 925, 1153, 1076]","[769, 802, 1347, 1080]",0.3545272786191632,0.9681193232536316,False
+36349,True,"[677, 906, 1129, 1076]","[693, 767, 1348, 1080]",0.35680073170144655,0.9509755969047546,False
+36351,True,"[648, 896, 1110, 1076]","[652, 736, 1348, 1080]",0.3432940235858485,0.916137158870697,False
+36353,True,"[623, 901, 1122, 1070]","[675, 750, 1348, 1080]",0.32719878030821475,0.9237892627716064,False
+36355,True,"[876, 881, 1252, 1070]","[878, 840, 1334, 1080]",0.6436649729552533,0.9357410073280334,False
+36357,True,"[1002, 863, 1289, 1051]","[1026, 827, 1345, 1029]",0.5841629201455791,0.9413284659385681,False
+36359,True,"[1024, 860, 1297, 1049]","[936, 841, 1334, 1080]",0.5424297218309119,0.9486319422721863,False
+36361,True,"[1055, 862, 1309, 1044]","[945, 878, 1305, 1080]",0.5358434046069621,0.9711501598358154,False
+36363,True,"[1058, 877, 1300, 1052]","[973, 900, 1282, 1080]",0.5326491661712712,0.9678617119789124,False
+36365,True,"[1043, 877, 1298, 1050]","[954, 901, 1285, 1080]",0.5357323269842214,0.9695552587509155,False
+36367,True,"[1048, 869, 1292, 1052]","[946, 841, 1335, 1080]",0.4802787966139979,0.921196460723877,False
+36369,True,"[1038, 857, 1285, 1033]","[1067, 817, 1346, 1013]",0.5301490303672757,0.9463015198707581,False
+36371,True,"[1012, 864, 1286, 1051]","[935, 822, 1345, 1080]",0.4843826810361127,0.9568564891815186,False
+36373,True,"[979, 871, 1292, 1073]","[999, 843, 1335, 1080]",0.707357299933072,0.9721989035606384,False
+36375,True,"[953, 888, 1288, 1076]","[988, 908, 1281, 1080]",0.767302656191545,0.9833893775939941,False
+36377,True,"[875, 892, 1240, 1075]","[934, 863, 1318, 1080]",0.5949322709163347,0.9780147671699524,False
+36379,True,"[635, 902, 1138, 1078]","[703, 805, 1348, 1080]",0.40434555277987566,0.9847456812858582,False
+36381,True,"[586, 918, 1109, 1076]","[622, 788, 1347, 1080]",0.3539569801460982,0.9733301997184753,False
+36383,True,"[557, 918, 1073, 1076]","[579, 781, 1348, 1080]",0.3344029956256668,0.9777582287788391,False
+36385,True,"[547, 928, 1043, 1076]","[561, 759, 1348, 1080]",0.28007962339859993,0.9784470796585083,False
+36387,True,"[533, 933, 1026, 1076]","[537, 769, 1348, 1080]",0.276617627861531,0.980464518070221,False
+36389,True,"[494, 940, 1004, 1076]","[532, 756, 1349, 1080]",0.237857386355215,0.981051504611969,False
+36391,True,"[481, 940, 1005, 1076]","[534, 749, 1349, 1080]",0.2312716401959758,0.9865569472312927,False
+36393,True,"[499, 959, 989, 1076]","[525, 738, 1349, 1080]",0.19058451816745656,0.9874312281608582,False
+36395,True,"[491, 962, 978, 1076]","[517, 716, 1349, 1080]",0.1718506795024394,0.9843424558639526,False
+36397,True,"[460, 944, 973, 1076]","[500, 690, 1349, 1080]",0.18560599304378847,0.9790080189704895,False
+36399,True,"[435, 916, 953, 1076]","[181, 658, 1349, 1080]",0.16814906187106407,0.9570774435997009,False
+36401,True,"[445, 845, 923, 1006]","[488, 591, 1348, 989]",0.175659986875978,0.9254929423332214,False
+36403,True,"[498, 816, 906, 969]","[114, 560, 1349, 1080]",0.09720336343818126,0.8792585134506226,False
+36405,True,"[498, 816, 923, 959]","[517, 542, 1348, 945]",0.15256310917173035,0.9265827536582947,False
+36407,True,"[522, 794, 925, 931]","[528, 517, 1348, 928]",0.15691097916721972,0.9325698614120483,False
+36409,True,"[524, 794, 924, 932]","[534, 518, 1347, 929]",0.15637390738744197,0.9229092597961426,False
+36411,True,"[525, 797, 928, 933]","[537, 533, 1347, 932]",0.16230900978743162,0.9325965046882629,False
+36413,True,"[522, 796, 927, 932]","[538, 532, 1347, 930]",0.16041928256641308,0.9286567568778992,False
+36415,True,"[534, 793, 923, 926]","[552, 519, 1347, 922]",0.14759315740617956,0.9258988499641418,False
+36417,True,"[551, 781, 924, 913]","[571, 506, 1347, 905]",0.13891992078403492,0.9321146607398987,False
+36419,True,"[592, 764, 984, 894]","[601, 501, 1347, 889]",0.16365674983677056,0.9311003684997559,False
+36421,True,"[652, 771, 1021, 920]","[671, 556, 1347, 911]",0.19921857530258863,0.9559110999107361,False
+36423,True,"[669, 759, 1031, 908]","[695, 566, 1347, 902]",0.21358273841804393,0.9525060057640076,False
+36425,True,"[697, 747, 1049, 889]","[721, 541, 1347, 881]",0.2008114331664169,0.9602861404418945,False
+36427,True,"[718, 747, 1063, 893]","[727, 544, 1347, 885]",0.21524264002748095,0.9609453082084656,False
+36429,True,"[752, 733, 1090, 886]","[765, 554, 1347, 876]",0.24124935762005367,0.9624987840652466,False
+36431,True,"[765, 749, 1097, 905]","[776, 574, 1347, 897]",0.25174202642051324,0.9671767354011536,False
+36433,True,"[696, 847, 1105, 1037]","[728, 633, 1346, 1018]",0.2566637337611925,0.7949466109275818,False
+36435,False,null,"[968, 777, 1352, 1080]",,0.8677012920379639,False
+36437,False,null,"[1033, 766, 1349, 1080]",,0.9436206817626953,False
+36439,False,null,"[1040, 775, 1349, 1080]",,0.9580368995666504,False
+36441,False,null,"[1043, 776, 1349, 1080]",,0.9549451470375061,False
+36443,False,null,"[1052, 776, 1349, 1080]",,0.9627691507339478,False
+36445,False,null,"[1062, 784, 1349, 1080]",,0.9589504599571228,False
+36447,False,null,"[1085, 795, 1349, 1080]",,0.9537873268127441,False
+36449,False,null,"[1094, 810, 1349, 1080]",,0.9372915625572205,False
+36451,False,null,"[1107, 845, 1334, 1080]",,0.958384096622467,False
+36453,False,null,"[1109, 845, 1334, 1080]",,0.9530091285705566,False
+36455,False,null,"[1117, 1014, 1197, 1080]",,0.9687248468399048,False
+36457,False,null,null,,0.0,False
+36459,False,null,null,,0.0,False
+36461,False,null,null,,0.0,False
+36463,False,null,null,,0.0,False
+36465,False,null,null,,0.0,False
+36467,False,null,null,,0.0,False
+36469,False,null,null,,0.0,False
+36471,False,null,null,,0.0,False
+36473,False,null,null,,0.0,False
+36475,False,null,null,,0.0,False
+36477,False,null,null,,0.0,False
+36479,False,null,null,,0.0,False
+36481,False,null,null,,0.0,False
+36483,False,null,null,,0.0,False
+36485,False,null,null,,0.0,False
+36487,False,null,null,,0.0,False
+36489,False,null,null,,0.0,False
+36491,False,null,null,,0.0,False
+36493,False,null,null,,0.0,False
+36495,False,null,null,,0.0,False
+36497,False,null,null,,0.0,False
+36499,False,null,null,,0.0,False
+36501,False,null,null,,0.0,False
+36503,False,null,null,,0.0,False
+36505,False,null,null,,0.0,False
+36507,False,null,null,,0.0,False
+36509,False,null,null,,0.0,False
+36511,False,null,null,,0.0,False
+36513,False,null,null,,0.0,False
+36515,False,null,null,,0.0,False
+36517,False,null,null,,0.0,False
+36519,False,null,null,,0.0,False
+36521,False,null,null,,0.0,False
+36523,False,null,null,,0.0,False
+36525,False,null,null,,0.0,False
+36527,False,null,null,,0.0,False
+36529,False,null,null,,0.0,False
+36531,False,null,null,,0.0,False
+36533,False,null,null,,0.0,False
+36535,False,null,null,,0.0,False
+36537,False,null,null,,0.0,False
+36539,False,null,null,,0.0,False
+36541,False,null,null,,0.0,False
+36543,False,null,null,,0.0,False
+36545,False,null,null,,0.0,False
+36547,False,null,null,,0.0,False
+36549,False,null,null,,0.0,False
+36551,False,null,null,,0.0,False
+36553,False,null,null,,0.0,False
+36555,False,null,null,,0.0,False
+36557,False,null,null,,0.0,False
+36559,False,null,null,,0.0,False
+36561,False,null,null,,0.0,False
+36563,False,null,null,,0.0,False
+36565,False,null,null,,0.0,False
+36567,False,null,null,,0.0,False
+36569,False,null,null,,0.0,False
+36571,False,null,null,,0.0,False
+36573,False,null,null,,0.0,False
+36575,False,null,null,,0.0,False
+36577,False,null,null,,0.0,False
+36579,False,null,null,,0.0,False
+36581,False,null,null,,0.0,False
+36583,False,null,null,,0.0,False
+36585,False,null,null,,0.0,False
+36587,False,null,null,,0.0,False
+36589,False,null,null,,0.0,False
+36591,False,null,null,,0.0,False
+36593,False,null,null,,0.0,False
+36595,False,null,null,,0.0,False
+36597,False,null,null,,0.0,False
+36599,False,null,null,,0.0,False
+36601,False,null,null,,0.0,False
+36603,False,null,null,,0.0,False
+36605,False,null,null,,0.0,False
+36607,False,null,null,,0.0,False
+36609,False,null,null,,0.0,False
+36611,False,null,null,,0.0,False
+36613,False,null,null,,0.0,False
+36615,False,null,null,,0.0,False
+36617,False,null,null,,0.0,False
+36619,False,null,null,,0.0,False
+36621,False,null,null,,0.0,False
+36623,False,null,null,,0.0,False
+36625,False,null,null,,0.0,False
+36627,False,null,null,,0.0,False
+36629,False,null,null,,0.0,False
+36631,False,null,null,,0.0,False
+36633,False,null,null,,0.0,False
+36635,False,null,null,,0.0,False
+36637,False,null,null,,0.0,False
+36639,False,null,null,,0.0,False
+36641,False,null,null,,0.0,False
+36643,False,null,null,,0.0,False
+36645,False,null,null,,0.0,False
+36647,False,null,null,,0.0,False
+36649,False,null,null,,0.0,False
+36651,False,null,null,,0.0,False
+36653,False,null,null,,0.0,False
+36655,False,null,null,,0.0,False
+36657,False,null,null,,0.0,False
+36659,False,null,null,,0.0,False
+36661,False,null,null,,0.0,False
+36663,False,null,null,,0.0,False
+36665,False,null,null,,0.0,False
+36667,True,"[888, 941, 1204, 1076]",null,0.0,0.0,False
+36669,True,"[968, 865, 1249, 1062]","[861, 990, 1129, 1080]",0.17075937246814465,0.9414296746253967,False
+36671,True,"[1007, 831, 1260, 1004]","[825, 922, 1181, 1080]",0.166392610992548,0.9402347207069397,False
+36673,True,"[1009, 823, 1265, 990]","[806, 887, 1223, 1080]",0.21782569596110327,0.9518165588378906,False
+36675,True,"[1028, 804, 1270, 971]","[748, 858, 1239, 1080]",0.18987361932899588,0.9555221796035767,False
+36677,True,"[1067, 804, 1254, 950]","[718, 874, 1198, 1080]",0.08566069554144512,0.9413449764251709,False
+36679,True,"[1079, 799, 1257, 921]","[706, 856, 1203, 1080]",0.06448825449657557,0.9417169094085693,False
+36681,True,"[1084, 805, 1257, 909]","[690, 870, 1192, 1080]",0.035335570469798655,0.9443952441215515,False
+36683,False,null,"[480, 836, 1213, 1080]",,0.9435531497001648,False
+36685,False,null,"[624, 819, 1240, 1080]",,0.9446415305137634,False
+36687,False,null,"[735, 802, 1288, 1080]",,0.9213458299636841,False
+36689,False,null,"[873, 744, 1346, 1080]",,0.9209274053573608,False
+36691,False,null,"[932, 760, 1346, 1080]",,0.9070729613304138,False
+36693,False,null,"[1026, 792, 1348, 1076]",,0.9600738286972046,False
+36695,False,null,"[1093, 777, 1348, 1032]",,0.9759243130683899,False
+36697,False,null,"[1111, 763, 1349, 1002]",,0.9726073741912842,False
+36699,False,null,"[1253, 761, 1352, 898]",,0.9472580552101135,False
+36701,False,null,"[1279, 777, 1352, 862]",,0.9365134239196777,False
+36703,False,null,"[1264, 790, 1352, 872]",,0.95290607213974,False
+36705,False,null,"[1268, 804, 1352, 879]",,0.9470028877258301,False
+36707,False,null,"[1222, 811, 1352, 910]",,0.9492969512939453,False
+36709,True,"[1204, 800, 1345, 912]","[805, 812, 1348, 1080]",0.09577763286599282,0.9426851868629456,False
+36711,True,"[1050, 834, 1254, 969]","[747, 784, 1348, 1080]",0.15480955164815396,0.9391046166419983,False
+36713,True,"[1006, 829, 1254, 983]","[666, 787, 1348, 1080]",0.19112627986348124,0.9739552736282349,False
+36715,True,"[1010, 825, 1258, 981]","[667, 788, 1348, 1080]",0.19455675577816667,0.9714227914810181,False
+36717,True,"[1000, 833, 1246, 991]","[686, 785, 1348, 1080]",0.19902708792052845,0.9819880127906799,False
+36719,True,"[994, 841, 1244, 996]","[709, 783, 1348, 1080]",0.2041805641179663,0.984040379524231,False
+36721,True,"[994, 840, 1244, 993]","[691, 777, 1348, 1080]",0.192142501921425,0.9809078574180603,False
+36723,True,"[989, 845, 1237, 999]","[694, 771, 1348, 1080]",0.18898884633274943,0.9846630692481995,False
+36725,True,"[988, 845, 1239, 1001]","[697, 773, 1348, 1080]",0.19592008285924437,0.9841600060462952,False
+36727,True,"[991, 840, 1243, 1000]","[726, 772, 1348, 1080]",0.21046477638117508,0.9847632050514221,False
+36729,True,"[1002, 822, 1250, 980]","[656, 762, 1349, 1080]",0.17780681931625328,0.9845766425132751,False
+36731,True,"[1006, 812, 1245, 968]","[609, 751, 1349, 1080]",0.1531421999507106,0.9831476211547852,False
+36733,True,"[1011, 834, 1221, 943]","[581, 747, 1349, 1080]",0.08950356606606606,0.9805827140808105,False
+36735,True,"[999, 816, 1238, 975]","[596, 749, 1349, 1080]",0.15246566603675932,0.9779098629951477,False
+36737,True,"[945, 821, 1243, 1008]","[625, 748, 1349, 1080]",0.23183618451707383,0.9754112958908081,False
+36739,True,"[994, 818, 1230, 972]","[595, 743, 1349, 1080]",0.14303142881880218,0.9777536988258362,False
+36741,True,"[967, 823, 1231, 981]","[600, 740, 1349, 1080]",0.16379486373988847,0.977685809135437,False
+36743,True,"[978, 821, 1234, 976]","[189, 746, 1349, 1080]",0.10241585793929382,0.9766361713409424,False
+36745,True,"[977, 820, 1244, 981]","[624, 747, 1349, 1080]",0.17805529667598632,0.9812805652618408,False
+36747,True,"[991, 823, 1234, 976]","[622, 746, 1349, 1080]",0.1531146784834732,0.9810417890548706,False
+36749,True,"[1006, 835, 1214, 947]","[202, 735, 1349, 1080]",0.05887065185802914,0.9808316826820374,False
+36751,True,"[1026, 808, 1220, 909]","[183, 722, 1349, 1080]",0.04693983153981046,0.9741329550743103,False
+36753,True,"[1007, 813, 1226, 944]","[176, 728, 1349, 1080]",0.0694823878167868,0.9762738347053528,False
+36755,True,"[1023, 811, 1214, 910]","[181, 721, 1349, 1080]",0.04509529896592514,0.9708371758460999,False
+36757,True,"[1024, 809, 1212, 908]","[174, 718, 1349, 1080]",0.043756906077348064,0.978351891040802,False
+36759,False,null,"[187, 710, 1349, 1080]",,0.9556291103363037,False
+36761,True,"[999, 804, 1225, 923]","[161, 712, 1349, 1080]",0.061516432440345485,0.9776015877723694,False
+36763,True,"[1018, 807, 1222, 915]","[166, 720, 1349, 1080]",0.05173288250211327,0.9740865230560303,False
+36765,True,"[1023, 804, 1214, 904]","[178, 711, 1349, 1080]",0.04420283314703344,0.9760054349899292,False
+36767,True,"[1027, 781, 1222, 913]","[137, 703, 1349, 1080]",0.05633321952884943,0.914147138595581,False
+36769,True,"[1009, 802, 1191, 904]","[137, 694, 1349, 1080]",0.039680911096290974,0.9779042601585388,False
+36771,True,"[1036, 812, 1187, 890]","[147, 688, 1349, 1080]",0.02499660429895752,0.9796037673950195,False
+36773,False,null,"[165, 687, 1349, 1080]",,0.9777270555496216,False
+36775,False,null,"[195, 669, 1349, 1080]",,0.9766820669174194,False
+36777,False,null,"[250, 654, 1349, 1080]",,0.9728181958198547,False
+36779,False,null,"[312, 664, 1349, 1080]",,0.9698101878166199,False
+36781,False,null,"[361, 682, 1349, 1080]",,0.9688780903816223,False
+36783,False,null,"[372, 664, 1348, 1080]",,0.9661386013031006,False
+36785,False,null,"[358, 665, 1349, 1080]",,0.9634562730789185,False
+36787,False,null,"[388, 665, 1349, 1080]",,0.9230071902275085,False
+36789,False,null,"[484, 679, 1349, 1080]",,0.9470268487930298,False
+36791,False,null,"[664, 672, 1349, 1080]",,0.9382460117340088,False
+36793,False,null,"[793, 760, 1348, 1064]",,0.8715062141418457,False
+36795,True,"[1099, 887, 1218, 962]","[835, 842, 1335, 1080]",0.075,0.9440523982048035,False
+36797,True,"[1089, 895, 1198, 958]","[759, 823, 1345, 1080]",0.045597004023850946,0.950309693813324,False
+36799,True,"[1058, 911, 1206, 982]","[669, 820, 1346, 1080]",0.05969776161799795,0.9496029615402222,False
+36801,True,"[1062, 907, 1243, 1006]","[587, 843, 1334, 1080]",0.10121498652839205,0.92082279920578,False
+36803,True,"[1000, 884, 1247, 1056]","[908, 838, 1336, 1080]",0.4101722406735151,0.9740766286849976,False
+36805,True,"[994, 896, 1205, 1025]","[844, 801, 1345, 1080]",0.19472882192604038,0.9771930575370789,False
+36807,True,"[970, 899, 1216, 1042]","[843, 803, 1346, 1080]",0.25247791230953626,0.9830387830734253,False
+36809,True,"[969, 911, 1224, 1044]","[867, 814, 1345, 1080]",0.26673640167364016,0.9746677875518799,False
+36811,True,"[926, 898, 1215, 1063]","[895, 802, 1346, 1080]",0.380329882435515,0.9796826839447021,False
+36813,True,"[920, 903, 1217, 1069]","[911, 804, 1346, 1080]",0.4106446776611694,0.9800584316253662,False
+36815,True,"[999, 914, 1189, 1032]","[744, 807, 1345, 1080]",0.13664649271970403,0.9668039083480835,False
+36817,True,"[948, 928, 1208, 1072]","[934, 807, 1347, 1080]",0.33206502940159116,0.9776360988616943,False
+36819,True,"[924, 933, 1203, 1076]","[938, 809, 1347, 1080]",0.33582651695748883,0.9779104590415955,False
+36821,True,"[939, 914, 1194, 1076]","[908, 801, 1347, 1080]",0.3372768021162466,0.9805133938789368,False
+36823,True,"[938, 914, 1191, 1060]","[876, 808, 1346, 1080]",0.28893929912390487,0.9782137274742126,False
+36825,True,"[953, 924, 1184, 1047]","[859, 734, 1348, 1080]",0.16793148693216073,0.9790035486221313,False
+36827,True,"[930, 918, 1177, 1062]","[879, 739, 1349, 1080]",0.22192550071753916,0.9792420864105225,False
+36829,True,"[937, 923, 1165, 1055]","[810, 757, 1347, 1080]",0.1735129806112389,0.9221224784851074,False
+36831,True,"[903, 909, 1186, 1062]","[829, 723, 1348, 1080]",0.2336911643270025,0.9796881079673767,False
+36833,True,"[895, 925, 1172, 1075]","[852, 726, 1348, 1080]",0.2366388737014762,0.9781959056854248,False
+36835,True,"[904, 928, 1168, 1071]","[863, 730, 1348, 1080]",0.22239764359351988,0.9782463908195496,False
+36837,True,"[915, 922, 1173, 1063]","[884, 728, 1349, 1080]",0.22225073313782992,0.9825191497802734,False
+36839,True,"[948, 918, 1141, 1044]","[814, 701, 1349, 1080]",0.1199319409168249,0.9787771105766296,False
+36841,True,"[951, 923, 1139, 1033]","[825, 700, 1349, 1080]",0.10385697067095219,0.9790940880775452,False
+36843,True,"[952, 918, 1160, 1030]","[804, 685, 1349, 1080]",0.10821507374288701,0.9796280860900879,False
+36845,True,"[941, 916, 1151, 1027]","[790, 678, 1349, 1080]",0.10373000827704056,0.9766294360160828,False
+36847,True,"[953, 927, 1138, 1013]","[757, 635, 1349, 1080]",0.060393258426966294,0.978395938873291,False
+36849,True,"[961, 930, 1119, 1015]","[759, 638, 1352, 1080]",0.051238811778440786,0.9925664067268372,False
+36851,False,null,"[894, 631, 1352, 1080]",,0.962253212928772,False
+36853,False,null,"[646, 628, 1352, 1080]",,0.9768193960189819,False
+36855,False,null,"[561, 609, 1349, 1080]",,0.9545495510101318,False
+36857,False,null,"[677, 639, 1349, 1080]",,0.9430425763130188,False
+36859,False,null,"[789, 773, 1349, 1058]",,0.9074737429618835,False
+36861,False,null,"[1023, 845, 1334, 1074]",,0.9604303240776062,False
+36863,False,null,"[1048, 845, 1334, 1010]",,0.9682456851005554,False
+36865,False,null,null,,0.0,False
+36867,False,null,"[1142, 896, 1292, 1032]",,0.9286789298057556,False
+36869,False,null,"[1036, 868, 1314, 1002]",,0.9501623511314392,False
+36871,True,"[1179, 867, 1316, 946]","[1064, 896, 1292, 997]",0.20034750540760965,0.9664819836616516,False
+36873,True,"[1123, 889, 1313, 998]","[876, 937, 1260, 1080]",0.12423994648033895,0.9698995351791382,False
+36875,True,"[1148, 856, 1298, 943]","[925, 883, 1302, 1055]",0.13063546898133363,0.9732851982116699,False
+36877,True,"[1140, 843, 1288, 946]","[898, 862, 1318, 1041]",0.15940096420145655,0.9666998982429504,False
+36879,True,"[1131, 921, 1262, 1026]","[734, 970, 1230, 1080]",0.0883210399706871,0.9525509476661682,False
+36881,False,null,"[1042, 987, 1219, 1080]",,0.9566744565963745,False
+36883,False,null,"[1102, 1031, 1186, 1080]",,0.977601170539856,False
+36885,False,null,"[686, 967, 1230, 1080]",,0.9242324829101562,False
+36887,False,null,null,,0.0,False
+36889,False,null,null,,0.0,False
+36891,False,null,null,,0.0,False
+36893,False,null,"[957, 946, 1251, 1080]",,0.961507260799408,False
+36895,False,null,null,,0.0,False
+36897,True,"[965, 971, 1158, 1076]","[972, 761, 1349, 1080]",0.16140762657234003,0.9626573324203491,False
+36899,True,"[980, 976, 1185, 1076]","[1033, 824, 1345, 1080]",0.1784624054853708,0.9882986545562744,False
+36901,True,"[1021, 1011, 1187, 1076]","[1083, 1019, 1192, 1080]",0.5149856658848059,0.9890615344047546,False
+36903,True,"[1077, 1032, 1173, 1076]","[1122, 1052, 1166, 1080]",0.24,0.9719627499580383,False
+36905,False,null,null,,0.0,False
+36907,False,null,"[1118, 1056, 1165, 1080]",,0.9761317372322083,False
+36909,False,null,"[1078, 896, 1292, 1080]",,0.9768621921539307,False
+36911,False,null,"[1055, 1007, 1202, 1080]",,0.9632350206375122,False
+36913,False,null,"[1026, 993, 1209, 1080]",,0.9770233035087585,False
+36915,False,null,"[1016, 993, 1203, 1080]",,0.950629472732544,False
+36917,False,null,"[1016, 963, 1239, 1080]",,0.9702813029289246,False
+36919,False,null,"[1018, 996, 1198, 1080]",,0.972965657711029,False
+36921,False,null,"[1032, 1013, 1197, 1080]",,0.9708406329154968,False
+36923,False,null,"[1059, 1026, 1187, 1080]",,0.9745582938194275,False
+36925,False,null,null,,0.0,False
+36927,False,null,null,,0.0,False
+36929,False,null,null,,0.0,False
+36931,False,null,null,,0.0,False
+36933,False,null,null,,0.0,False
+36935,False,null,null,,0.0,False
+36937,False,null,null,,0.0,False
+36939,False,null,null,,0.0,False
+36941,False,null,null,,0.0,False
+36943,False,null,null,,0.0,False
+36945,False,null,null,,0.0,False
+36947,False,null,null,,0.0,False
+36949,False,null,null,,0.0,False
+36951,False,null,null,,0.0,False
+36953,False,null,null,,0.0,False
+36955,False,null,null,,0.0,False
+36957,False,null,null,,0.0,False
+36959,False,null,null,,0.0,False
+36961,False,null,null,,0.0,False
+36963,False,null,"[871, 896, 1292, 1080]",,0.9757784605026245,False
+36965,False,null,"[708, 650, 1349, 1080]",,0.9790834188461304,False
+36967,False,null,"[916, 710, 1352, 1072]",,0.863261878490448,False
+36969,False,null,"[840, 647, 1352, 1080]",,0.9046679139137268,False
+36971,False,null,"[1128, 652, 1352, 1074]",,0.9161359667778015,False
+36973,False,null,"[1152, 609, 1352, 1054]",,0.9437195658683777,False
+36975,False,null,"[1133, 547, 1352, 1051]",,0.9550018310546875,False
+36977,False,null,"[1163, 560, 1352, 948]",,0.9704256057739258,False
+36979,False,null,"[1211, 555, 1352, 847]",,0.9660986065864563,False
+36981,False,null,"[1185, 548, 1352, 1032]",,0.9436013102531433,False
+36983,False,null,null,,0.0,False
+36985,False,null,"[1281, 565, 1352, 678]",,0.9360095858573914,False
+36987,False,null,"[1149, 589, 1352, 815]",,0.9689812660217285,False
+36989,False,null,"[1180, 596, 1352, 758]",,0.9708524942398071,False
+36991,False,null,"[1149, 590, 1352, 793]",,0.9501889944076538,False
+36993,False,null,"[1065, 639, 1352, 973]",,0.9503621459007263,False
+36995,False,null,"[915, 653, 1352, 1045]",,0.9575600624084473,False
+36997,False,null,"[667, 642, 1349, 1080]",,0.950061023235321,False
+36999,False,null,"[558, 677, 1348, 1080]",,0.9496930241584778,False
+37001,False,null,"[394, 708, 1349, 1080]",,0.9687169790267944,False
+37003,False,null,"[226, 702, 1348, 1080]",,0.952185869216919,False
+37005,False,null,"[166, 727, 1334, 1080]",,0.9441580176353455,False
+37007,False,null,"[129, 744, 1345, 1080]",,0.9464557766914368,False
+37009,False,null,"[153, 752, 1337, 1080]",,0.9511306881904602,False
+37011,False,null,"[111, 829, 1313, 1080]",,0.9528475999832153,False
+37013,False,null,"[161, 949, 1238, 1080]",,0.9546903967857361,False
+37015,False,null,"[986, 1034, 1160, 1080]",,0.9680030345916748,False
+37017,False,null,null,,0.0,False
+37019,False,null,null,,0.0,False
+37021,False,null,null,,0.0,False
+37023,False,null,null,,0.0,False
+37025,False,null,null,,0.0,False
+37027,False,null,null,,0.0,False
+37029,False,null,null,,0.0,False
+37031,False,null,null,,0.0,False
+37033,False,null,null,,0.0,False
+37035,False,null,null,,0.0,False
+37037,False,null,null,,0.0,False
+37039,False,null,null,,0.0,False
+37041,False,null,null,,0.0,False
+37043,False,null,null,,0.0,False
+37045,False,null,null,,0.0,False
+37047,False,null,null,,0.0,False
+37049,False,null,null,,0.0,False
+37051,False,null,null,,0.0,False
+37053,False,null,null,,0.0,False
+37055,False,null,null,,0.0,False
+37057,False,null,null,,0.0,False
+37059,False,null,null,,0.0,False
+37061,False,null,null,,0.0,False
+37063,False,null,null,,0.0,False
+37065,False,null,null,,0.0,False
+37067,False,null,null,,0.0,False
+37069,False,null,null,,0.0,False
+37071,False,null,null,,0.0,False
+37073,False,null,null,,0.0,False
+37075,False,null,null,,0.0,False
+37077,False,null,null,,0.0,False
+37079,False,null,null,,0.0,False
+37081,False,null,null,,0.0,False
+37083,False,null,null,,0.0,False
+37085,False,null,null,,0.0,False
+37087,False,null,null,,0.0,False
+37089,False,null,null,,0.0,False
+37091,False,null,null,,0.0,False
+37093,False,null,null,,0.0,False
+37095,False,null,null,,0.0,False
+37097,False,null,null,,0.0,False
+37099,False,null,null,,0.0,False
+37101,False,null,null,,0.0,False
+37103,False,null,null,,0.0,False
+37105,False,null,null,,0.0,False
+37107,False,null,null,,0.0,False
+37109,False,null,null,,0.0,False
+37111,False,null,null,,0.0,False
+37113,False,null,null,,0.0,False
+37115,False,null,null,,0.0,False
+37117,False,null,null,,0.0,False
+37119,False,null,null,,0.0,False
+37121,False,null,null,,0.0,False
+37123,False,null,null,,0.0,False
+37125,False,null,null,,0.0,False
+37127,False,null,null,,0.0,False
+37129,False,null,null,,0.0,False
+37131,False,null,null,,0.0,False
+37133,False,null,null,,0.0,False
+37135,False,null,null,,0.0,False
+37137,False,null,null,,0.0,False
+37139,False,null,null,,0.0,False
+37141,False,null,null,,0.0,False
+37143,False,null,null,,0.0,False
+37145,False,null,null,,0.0,False
+37147,False,null,null,,0.0,False
+37149,False,null,null,,0.0,False
+37151,False,null,null,,0.0,False
+37153,False,null,null,,0.0,False
+37155,False,null,null,,0.0,False
+37157,False,null,null,,0.0,False
+37159,False,null,null,,0.0,False
+37161,False,null,null,,0.0,False
+37163,False,null,null,,0.0,False
+37165,False,null,null,,0.0,False
+37167,False,null,null,,0.0,False
+37169,False,null,null,,0.0,False
+37171,False,null,null,,0.0,False
+37173,False,null,null,,0.0,False
+37175,False,null,null,,0.0,False
+37177,False,null,null,,0.0,False
+37179,False,null,null,,0.0,False
+37181,False,null,null,,0.0,False
+37183,False,null,null,,0.0,False
+37185,False,null,null,,0.0,False
+37187,False,null,null,,0.0,False
+37189,False,null,null,,0.0,False
+37191,False,null,null,,0.0,False
+37193,False,null,null,,0.0,False
+37195,False,null,null,,0.0,False
+37197,False,null,null,,0.0,False
+37199,False,null,null,,0.0,False
+37201,False,null,null,,0.0,False
+37203,False,null,null,,0.0,False
+37205,False,null,null,,0.0,False
+37207,False,null,null,,0.0,False
+37209,False,null,null,,0.0,False
+37211,False,null,null,,0.0,False
+37213,False,null,null,,0.0,False
+37215,False,null,null,,0.0,False
+37217,False,null,null,,0.0,False
+37219,False,null,null,,0.0,False
+37221,False,null,null,,0.0,False
+37223,False,null,null,,0.0,False
+37225,False,null,null,,0.0,False
+37227,False,null,null,,0.0,False
+37229,False,null,null,,0.0,False
+37231,False,null,null,,0.0,False
+37233,False,null,null,,0.0,False
+37235,False,null,null,,0.0,False
+37237,False,null,null,,0.0,False
+37239,False,null,null,,0.0,False
+37241,False,null,null,,0.0,False
+37243,False,null,null,,0.0,False
+37245,False,null,null,,0.0,False
+37247,False,null,null,,0.0,False
+37249,False,null,null,,0.0,False
+37251,False,null,null,,0.0,False
+37253,False,null,null,,0.0,False
+37255,False,null,null,,0.0,False
+37257,False,null,null,,0.0,False
+37259,False,null,null,,0.0,False
+37261,False,null,null,,0.0,False
+37263,False,null,null,,0.0,False
+37265,False,null,null,,0.0,False
+37267,False,null,null,,0.0,False
+37269,False,null,null,,0.0,False
+37271,False,null,null,,0.0,False
+37273,False,null,null,,0.0,False
+37275,False,null,null,,0.0,False
+37277,False,null,null,,0.0,False
+37279,False,null,null,,0.0,False
+37281,False,null,null,,0.0,False
+37283,False,null,null,,0.0,False
+37285,False,null,null,,0.0,False
+37287,False,null,null,,0.0,False
+37289,False,null,null,,0.0,False
+37291,False,null,null,,0.0,False
+37293,False,null,null,,0.0,False
+37295,False,null,null,,0.0,False
+37297,False,null,null,,0.0,False
+37299,False,null,null,,0.0,False
+37301,False,null,null,,0.0,False
+37303,False,null,null,,0.0,False
+37305,False,null,null,,0.0,False
+37307,False,null,null,,0.0,False
+37309,False,null,null,,0.0,False
+37311,False,null,null,,0.0,False
+37313,False,null,null,,0.0,False
+37315,False,null,null,,0.0,False
+37317,False,null,null,,0.0,False
+37319,False,null,null,,0.0,False
+37321,False,null,null,,0.0,False
+37323,False,null,null,,0.0,False
+37325,False,null,null,,0.0,False
+37327,False,null,null,,0.0,False
+37329,False,null,null,,0.0,False
+37331,False,null,null,,0.0,False
+37333,False,null,null,,0.0,False
+37335,False,null,null,,0.0,False
+37337,False,null,null,,0.0,False
+37339,False,null,null,,0.0,False
+37341,False,null,null,,0.0,False
+37343,False,null,null,,0.0,False
+37345,False,null,null,,0.0,False
+37347,False,null,null,,0.0,False
+37349,False,null,null,,0.0,False
+37351,False,null,null,,0.0,False
+37353,False,null,null,,0.0,False
+37355,False,null,null,,0.0,False
+37357,False,null,null,,0.0,False
+37359,False,null,null,,0.0,False
+37361,False,null,null,,0.0,False
+37363,False,null,null,,0.0,False
+37365,False,null,null,,0.0,False
+37367,False,null,null,,0.0,False
+37369,False,null,null,,0.0,False
+37371,False,null,null,,0.0,False
+37373,False,null,null,,0.0,False
+37375,False,null,null,,0.0,False
+37377,False,null,null,,0.0,False
+37379,False,null,null,,0.0,False
+37381,False,null,null,,0.0,False
+37383,False,null,null,,0.0,False
+37385,False,null,null,,0.0,False
+37387,False,null,null,,0.0,False
+37389,False,null,null,,0.0,False
+37391,False,null,null,,0.0,False
+37393,False,null,null,,0.0,False
+37395,False,null,null,,0.0,False
+37397,False,null,null,,0.0,False
+37399,False,null,null,,0.0,False
+37401,False,null,null,,0.0,False
+37403,False,null,null,,0.0,False
+37405,False,null,null,,0.0,False
+37407,False,null,null,,0.0,False
+37409,False,null,null,,0.0,False
+37411,False,null,null,,0.0,False
+37413,False,null,null,,0.0,False
+37415,False,null,null,,0.0,False
+37417,False,null,null,,0.0,False
+37419,False,null,"[794, 505, 1349, 1080]",,0.8602778315544128,False
+37421,False,null,"[604, 441, 1349, 1075]",,0.8668708801269531,False
+37423,False,null,null,,0.0,False
+37425,False,null,null,,0.0,False
+37427,False,null,null,,0.0,False
+37429,False,null,null,,0.0,False
+37431,False,null,null,,0.0,False
+37433,False,null,null,,0.0,False
+37435,False,null,null,,0.0,False
+37437,False,null,null,,0.0,False
+37439,False,null,null,,0.0,False
+37441,False,null,null,,0.0,False
+37443,False,null,null,,0.0,False
+37445,False,null,null,,0.0,False
+37447,False,null,null,,0.0,False
+37449,False,null,null,,0.0,False
+37451,False,null,null,,0.0,False
+37453,False,null,null,,0.0,False
+37455,False,null,null,,0.0,False
+37457,False,null,null,,0.0,False
+37459,False,null,null,,0.0,False
+37461,False,null,null,,0.0,False
+37463,False,null,null,,0.0,False
+37465,False,null,null,,0.0,False
+37467,False,null,null,,0.0,False
+37469,False,null,null,,0.0,False
+37471,False,null,null,,0.0,False
+37473,False,null,null,,0.0,False
+37475,False,null,null,,0.0,False
+37477,False,null,null,,0.0,False
+37479,False,null,null,,0.0,False
+37481,False,null,null,,0.0,False
+37483,False,null,null,,0.0,False
+37485,False,null,null,,0.0,False
+37487,False,null,null,,0.0,False
+37489,False,null,null,,0.0,False
+37491,False,null,null,,0.0,False
+37493,False,null,null,,0.0,False
+37495,False,null,null,,0.0,False
+37497,False,null,null,,0.0,False
+37499,False,null,null,,0.0,False
+37501,False,null,null,,0.0,False
+37503,False,null,null,,0.0,False
+37505,False,null,null,,0.0,False
+37507,False,null,null,,0.0,False
+37509,False,null,null,,0.0,False
+37511,False,null,null,,0.0,False
+37513,False,null,null,,0.0,False
+37515,False,null,null,,0.0,False
+37517,False,null,null,,0.0,False
+37519,False,null,null,,0.0,False
+37521,False,null,null,,0.0,False
+37523,True,"[1182, 379, 1276, 657]","[961, 459, 1346, 1080]",0.07547292228462521,0.7603843212127686,False
+37525,True,"[1183, 377, 1335, 688]","[911, 435, 1352, 1080]",0.1311323360419558,0.8244529366493225,False
+37527,True,"[1035, 349, 1299, 618]","[757, 384, 1349, 1080]",0.14664159972654248,0.8627365231513977,False
+37529,True,"[673, 168, 936, 469]","[193, 43, 1064, 1080]",0.08764463418387626,0.8975158929824829,False
+37531,True,"[567, 156, 811, 389]","[132, 0, 992, 1080]",0.06121016365202412,0.8891453146934509,False
+37533,True,"[589, 138, 802, 367]","[129, 0, 992, 1080]",0.05233359083301146,0.925677478313446,False
+37535,True,"[599, 216, 831, 488]","[139, 0, 984, 1080]",0.06914749068595222,0.9325193166732788,False
+37537,True,"[654, 249, 871, 531]","[195, 73, 1015, 1080]",0.07410807275897982,0.9226505160331726,False
+37539,True,"[695, 295, 930, 596]","[166, 68, 1058, 1080]",0.07835901912476294,0.9225057363510132,False
+37541,True,"[765, 408, 1007, 732]","[392, 111, 1112, 1080]",0.11238390092879257,0.8857899308204651,False
+37543,True,"[891, 507, 1081, 823]","[617, 237, 1169, 1080]",0.12902504856705693,0.8869423270225525,False
+37545,True,"[978, 594, 1125, 831]","[741, 388, 1199, 1080]",0.10992440114092435,0.9344755411148071,False
+37547,True,"[999, 627, 1138, 819]","[770, 406, 1211, 1080]",0.08978784392095117,0.9405607581138611,False
+37549,True,"[1017, 637, 1154, 825]","[816, 443, 1226, 1080]",0.09861775854807214,0.938671350479126,False
+37551,True,"[1062, 709, 1162, 862]","[877, 522, 1244, 1080]",0.07471213852509449,0.9442121386528015,False
+37553,True,"[1099, 703, 1210, 872]","[932, 566, 1270, 1080]",0.10797665369649806,0.9361052513122559,False
+37555,True,"[1092, 732, 1214, 923]","[942, 636, 1251, 1080]",0.16984460188343684,0.9424901008605957,False
+37557,True,"[1070, 735, 1195, 923]","[930, 645, 1243, 1080]",0.17259740736660423,0.9165617823600769,False
+37559,True,"[1006, 654, 1144, 871]","[771, 538, 1198, 1080]",0.12939326114572622,0.9384141564369202,False
+37561,True,"[948, 608, 1056, 764]","[709, 549, 1087, 1043]",0.09022556390977443,0.8160660266876221,False
+37563,True,"[884, 608, 982, 748]","[705, 533, 1040, 979]",0.09182785623452246,0.8406357169151306,False
+37565,True,"[843, 707, 876, 773]","[651, 750, 1019, 1011]",0.007787251069592785,0.8503344655036926,False
+37567,False,null,null,,0.0,False
+37569,False,null,null,,0.0,False
+37571,False,null,null,,0.0,False
+37573,False,null,null,,0.0,False
+37575,False,null,null,,0.0,False
+37577,False,null,null,,0.0,False
+37579,False,null,null,,0.0,False
+37581,False,null,null,,0.0,False
+37583,False,null,null,,0.0,False
+37585,False,null,null,,0.0,False
+37587,False,null,null,,0.0,False
+37589,False,null,null,,0.0,False
+37591,False,null,null,,0.0,False
+37593,False,null,null,,0.0,False
+37595,False,null,null,,0.0,False
+37597,False,null,null,,0.0,False
+37599,False,null,null,,0.0,False
+37601,False,null,null,,0.0,False
+37603,False,null,null,,0.0,False
+37605,False,null,null,,0.0,False
+37607,False,null,null,,0.0,False
+37609,False,null,null,,0.0,False
+37611,False,null,null,,0.0,False
+37613,False,null,null,,0.0,False
+37615,False,null,null,,0.0,False
+37617,False,null,null,,0.0,False
+37619,False,null,null,,0.0,False
+37621,False,null,null,,0.0,False
+37623,False,null,null,,0.0,False
+37625,False,null,null,,0.0,False
+37627,False,null,null,,0.0,False
+37629,False,null,null,,0.0,False
+37631,False,null,null,,0.0,False
+37633,False,null,null,,0.0,False
+37635,False,null,null,,0.0,False
+37637,False,null,null,,0.0,False
+37639,False,null,null,,0.0,False
+37641,False,null,null,,0.0,False
+37643,False,null,null,,0.0,False
+37645,False,null,null,,0.0,False
+37647,False,null,null,,0.0,False
+37649,False,null,null,,0.0,False
+37651,False,null,null,,0.0,False
+37653,False,null,null,,0.0,False
+37655,False,null,null,,0.0,False
+37657,False,null,null,,0.0,False
+37659,False,null,null,,0.0,False
+37661,False,null,null,,0.0,False
+37663,False,null,null,,0.0,False
+37665,False,null,null,,0.0,False
+37667,False,null,null,,0.0,False
+37669,False,null,null,,0.0,False
+37671,False,null,null,,0.0,False
+37673,False,null,null,,0.0,False
+37675,False,null,null,,0.0,False
+37677,False,null,null,,0.0,False
+37679,False,null,null,,0.0,False
+37681,False,null,null,,0.0,False
+37683,False,null,null,,0.0,False
+37685,False,null,null,,0.0,False
+37687,False,null,null,,0.0,False
+37689,False,null,null,,0.0,False
+37691,False,null,null,,0.0,False
+37693,False,null,null,,0.0,False
+37695,False,null,null,,0.0,False
+37697,False,null,"[1084, 786, 1352, 1080]",,0.9427988529205322,False
+37699,False,null,null,,0.0,False
+37701,False,null,null,,0.0,False
+37703,False,null,null,,0.0,False
+37705,False,null,null,,0.0,False
+37707,False,null,null,,0.0,False
+37709,False,null,null,,0.0,False
+37711,False,null,null,,0.0,False
+37713,False,null,null,,0.0,False
+37715,False,null,null,,0.0,False
+37717,False,null,null,,0.0,False
+37719,False,null,null,,0.0,False
+37721,False,null,null,,0.0,False
+37723,False,null,null,,0.0,False
+37725,False,null,null,,0.0,False
+37727,False,null,null,,0.0,False
+37729,False,null,null,,0.0,False
+37731,False,null,null,,0.0,False
+37733,False,null,null,,0.0,False
+37735,False,null,null,,0.0,False
+37737,False,null,null,,0.0,False
+37739,False,null,null,,0.0,False
+37741,False,null,null,,0.0,False
+37743,False,null,null,,0.0,False
+37745,False,null,null,,0.0,False
+37747,False,null,null,,0.0,False
+37749,False,null,null,,0.0,False
+37751,False,null,null,,0.0,False
+37753,False,null,null,,0.0,False
+37755,False,null,null,,0.0,False
+37757,False,null,null,,0.0,False
+37759,False,null,null,,0.0,False
+37761,False,null,null,,0.0,False
+37763,False,null,null,,0.0,False
+37765,False,null,null,,0.0,False
+37767,False,null,null,,0.0,False
+37769,False,null,null,,0.0,False
+37771,False,null,null,,0.0,False
+37773,False,null,null,,0.0,False
+37775,False,null,null,,0.0,False
+37777,False,null,null,,0.0,False
+37779,False,null,null,,0.0,False
+37781,False,null,null,,0.0,False
+37783,False,null,null,,0.0,False
+37785,False,null,null,,0.0,False
+37787,False,null,null,,0.0,False
+37789,False,null,"[0, 105, 783, 1080]",,0.9507783651351929,False
+37791,False,null,"[0, 157, 419, 1080]",,0.9671354293823242,False
+37793,False,null,"[0, 148, 267, 1080]",,0.9739114046096802,False
+37795,False,null,"[0, 0, 230, 1080]",,0.960708498954773,False
+37797,False,null,"[0, 0, 494, 1045]",,0.9331127405166626,False
+37799,False,null,"[0, 0, 248, 951]",,0.9373254179954529,False
+37801,False,null,"[0, 0, 295, 900]",,0.9571940302848816,False
+37803,False,null,"[0, 0, 437, 889]",,0.9847981929779053,False
+37805,False,null,"[0, 0, 565, 901]",,0.9850776791572571,False
+37807,False,null,"[0, 0, 1191, 906]",,0.888338565826416,False
+37809,False,null,"[0, 0, 1292, 899]",,0.9233518242835999,False
+37811,False,null,"[0, 0, 1334, 925]",,0.9859048128128052,False
+37813,False,null,"[0, 0, 1349, 1022]",,0.9883236289024353,False
+37815,False,null,"[0, 0, 1349, 1080]",,0.9806163907051086,False
+37817,True,"[1308, 521, 1351, 720]","[0, 0, 1208, 709]",0.0,0.924873948097229,False
+37819,True,"[1242, 314, 1347, 581]",null,0.0,0.0,False
+37821,True,"[1046, 50, 1206, 234]","[191, 80, 1196, 1080]",0.022840983249945615,0.7135547399520874,False
+37823,True,"[1051, 3, 1184, 118]","[28, 166, 1230, 1063]",0.0,0.6400801539421082,False
+37825,True,"[1065, 16, 1203, 149]","[32, 209, 1239, 1058]",0.0,0.673157811164856,False
+37827,True,"[1096, 43, 1199, 171]","[11, 238, 1261, 1076]",0.0,0.858802318572998,False
+37829,True,"[1087, 47, 1228, 215]","[30, 132, 1271, 1080]",0.009847255213289881,0.8581876754760742,False
+37831,True,"[1092, 55, 1221, 220]","[28, 114, 1278, 1080]",0.011253292909042877,0.8651028275489807,False
+37833,True,"[1097, 55, 1216, 202]","[50, 89, 1282, 1080]",0.010977519229230716,0.878972053527832,False
+37835,True,"[1060, 60, 1181, 220]","[113, 82, 1260, 1080]",0.014553308092957098,0.8995460271835327,False
+37837,True,"[990, 78, 1147, 273]","[194, 98, 1214, 1080]",0.027344294273373277,0.9032535552978516,False
+37839,True,"[937, 95, 1100, 286]","[182, 115, 1168, 1080]",0.02919402985074627,0.9267725944519043,False
+37841,True,"[895, 98, 1066, 287]","[155, 119, 1137, 1080]",0.030326414319539995,0.8928409218788147,False
+37843,True,"[876, 84, 1043, 280]","[190, 106, 1117, 1080]",0.03205261137559951,0.8901663422584534,False
+37845,True,"[871, 100, 1041, 287]","[179, 118, 1112, 1077]",0.032000196033223176,0.8838925957679749,False
+37847,True,"[859, 109, 1031, 316]","[139, 128, 1109, 1080]",0.034893407632177555,0.8749362230300903,False
+37849,True,"[867, 107, 1038, 314]","[179, 126, 1118, 1080]",0.035757545422693826,0.9404534101486206,False
+37851,True,"[856, 115, 1033, 325]","[175, 132, 1110, 1080]",0.03840951484670937,0.9459845423698425,False
+37853,True,"[849, 121, 1025, 321]","[179, 138, 1100, 1080]",0.036996280614858705,0.9368284940719604,False
+37855,True,"[851, 126, 1023, 321]","[171, 143, 1097, 1080]",0.0351671173209769,0.9406485557556152,False
+37857,True,"[849, 127, 1023, 322]","[155, 145, 1094, 1080]",0.03495415374243698,0.9406252503395081,False
+37859,True,"[849, 130, 1020, 322]","[158, 148, 1089, 1080]",0.034169757800567316,0.9442064762115479,False
+37861,True,"[849, 130, 1021, 322]","[138, 147, 1089, 1080]",0.033812360495929596,0.9489864110946655,False
+37863,True,"[850, 145, 1022, 356]","[158, 160, 1092, 1080]",0.039115401573341375,0.9545001983642578,False
+37865,True,"[850, 182, 1028, 400]","[339, 203, 1028, 1080]",0.05767519584993857,0.9374310970306396,False
+37867,True,"[861, 192, 1031, 430]","[369, 209, 1034, 1080]",0.06454162049802012,0.946718692779541,False
+37869,True,"[848, 244, 1027, 476]","[420, 266, 1044, 1080]",0.0734360409006904,0.9468996524810791,False
+37871,True,"[855, 260, 1026, 504]","[455, 280, 1025, 1080]",0.08284672485662817,0.9599094390869141,False
+37873,True,"[855, 266, 1028, 507]","[456, 286, 1026, 1080]",0.0827874921683659,0.9659281373023987,False
+37875,True,"[867, 264, 1032, 498]","[448, 283, 1032, 1080]",0.07570697187051173,0.9638159871101379,False
+37877,True,"[878, 265, 1037, 497]","[433, 285, 1037, 1080]",0.06973684210526315,0.9636247754096985,False
+37879,True,"[882, 227, 1041, 469]","[201, 249, 1040, 1080]",0.04959146958242442,0.9256868958473206,False
+37881,True,"[909, 184, 1062, 377]","[216, 203, 1054, 1080]",0.03413033920660151,0.9390228986740112,False
+37883,True,"[942, 169, 1097, 355]","[240, 189, 1079, 1080]",0.030176331576077076,0.9404686093330383,False
+37885,True,"[955, 164, 1101, 344]","[219, 183, 1089, 1080]",0.027479442004544666,0.9354592561721802,False
+37887,True,"[972, 158, 1113, 344]","[239, 181, 1103, 1080]",0.027319286241586267,0.9335230588912964,False
+37889,True,"[993, 158, 1131, 335]","[225, 178, 1115, 1080]",0.023703920044749596,0.9306067228317261,False
+37891,True,"[1014, 140, 1150, 314]","[182, 166, 1133, 1080]",0.020121882947583936,0.9203991889953613,False
+37893,True,"[1041, 133, 1174, 305]","[208, 159, 1150, 1077]",0.018255903858816726,0.9145627021789551,False
+37895,True,"[1076, 130, 1179, 288]","[186, 148, 1172, 1051]",0.015047156714345852,0.9264334440231323,False
+37897,True,"[1097, 119, 1203, 267]","[269, 149, 1189, 1034]",0.013254671368151671,0.9164193868637085,False
+37899,True,"[1109, 114, 1210, 269]","[308, 148, 1198, 1007]",0.013996693510234002,0.8984752893447876,False
+37901,True,"[1111, 116, 1213, 264]","[285, 145, 1201, 1022]",0.013259578219130935,0.9126536250114441,False
+37903,True,"[1118, 145, 1219, 302]","[295, 169, 1210, 1058]",0.014975717698664473,0.9194830060005188,False
+37905,True,"[1040, 84, 1186, 220]","[182, 102, 1152, 1009]",0.0149092426925984,0.8944994211196899,False
+37907,True,"[912, 3, 1079, 127]","[45, 18, 1062, 915]",0.0178375246970621,0.8913478851318359,False
+37909,True,"[870, 3, 1011, 67]","[23, 0, 1006, 859]",0.010304042655705994,0.8609085083007812,False
+37911,False,null,"[4, 0, 1000, 845]",,0.8401389122009277,False
+37913,False,null,"[34, 13, 988, 799]",,0.9066578149795532,False
+37915,False,null,"[21, 10, 1001, 797]",,0.900126039981842,False
+37917,False,null,"[4, 13, 1075, 842]",,0.9066099524497986,False
+37919,False,null,"[0, 13, 1087, 864]",,0.912200391292572,False
+37921,True,"[906, 3, 1026, 58]","[8, 36, 1117, 911]",0.002709540353163953,0.9168269038200378,False
+37923,False,null,"[7, 5, 1083, 933]",,0.9266130328178406,False
+37925,False,null,"[0, 0, 1067, 1076]",,0.9171361327171326,False
+37927,False,null,"[0, 2, 1135, 1077]",,0.9523332118988037,False
+37929,False,null,"[0, 2, 1347, 1080]",,0.9408522844314575,False
+37931,False,null,"[0, 2, 1349, 1080]",,0.9623727798461914,False
+37933,False,null,"[0, 3, 1349, 1080]",,0.9863536357879639,False
+37935,False,null,"[0, 0, 1349, 1080]",,0.9936841726303101,False
+37937,False,null,"[0, 2, 1349, 1080]",,0.9942383766174316,False
+37939,False,null,"[0, 2, 1349, 1080]",,0.9944737553596497,False
+37941,False,null,"[0, 2, 1349, 1080]",,0.9945442080497742,False
+37943,False,null,"[0, 0, 1349, 1080]",,0.9922261834144592,False
+37945,False,null,"[58, 0, 1349, 1080]",,0.980597734451294,False
+37947,False,null,"[133, 6, 1349, 1080]",,0.8703200221061707,False
+37949,False,null,"[55, 30, 1348, 1080]",,0.9012748599052429,False
+37951,False,null,"[10, 35, 1347, 1080]",,0.6972618699073792,False
+37953,False,null,"[0, 44, 1347, 1080]",,0.6979302167892456,False
+37955,False,null,"[0, 60, 1345, 1080]",,0.5991435050964355,False
+37957,False,null,"[1050, 635, 1352, 1080]",,0.9139799475669861,False
+37959,False,null,"[0, 4, 1347, 1077]",,0.7045428156852722,False
+37961,False,null,null,,0.0,False
+37963,False,null,null,,0.0,False
+37965,False,null,null,,0.0,False
+37967,False,null,null,,0.0,False
+37969,False,null,null,,0.0,False
+37971,False,null,null,,0.0,False
+37973,False,null,null,,0.0,False
+37975,False,null,null,,0.0,False
+37977,False,null,null,,0.0,False
+37979,False,null,null,,0.0,False
+37981,False,null,null,,0.0,False
+37983,False,null,null,,0.0,False
+37985,False,null,null,,0.0,False
+37987,False,null,null,,0.0,False
+37989,False,null,null,,0.0,False
+37991,False,null,null,,0.0,False
+37993,False,null,null,,0.0,False
+37995,False,null,null,,0.0,False
+37997,False,null,null,,0.0,False
+37999,False,null,null,,0.0,False
+38001,False,null,null,,0.0,False
+38003,False,null,null,,0.0,False
+38005,False,null,null,,0.0,False
+38007,False,null,null,,0.0,False
+38009,False,null,null,,0.0,False
+38011,False,null,null,,0.0,False
+38013,False,null,null,,0.0,False
+38015,False,null,null,,0.0,False
+38017,False,null,null,,0.0,False
+38019,True,"[1316, 535, 1347, 722]",null,0.0,0.0,False
+38021,True,"[1282, 402, 1344, 625]",null,0.0,0.0,False
+38023,True,"[1227, 355, 1337, 563]","[1021, 387, 1352, 1080]",0.08312473433145988,0.8613336682319641,False
+38025,True,"[1175, 327, 1295, 528]","[1195, 358, 1277, 578]",0.4939759036144578,0.9372105002403259,False
+38027,True,"[1144, 332, 1267, 520]","[1163, 352, 1254, 563]",0.5654473499278766,0.958805501461029,False
+38029,True,"[1139, 381, 1260, 585]","[1137, 393, 1251, 606]",0.7830456630980992,0.9392961859703064,True
+38031,True,"[1141, 402, 1264, 593]","[1148, 422, 1251, 610]",0.6977103470131516,0.9753686189651489,False
+38033,True,"[1141, 384, 1260, 580]","[672, 402, 1251, 1080]",0.04940626687458681,0.9705997109413147,False
+38035,True,"[1092, 335, 1227, 518]","[1097, 356, 1215, 540]",0.7001941320830739,0.967621386051178,False
+38037,True,"[1042, 321, 1197, 519]","[1056, 340, 1187, 538]",0.7067422164622201,0.9642593860626221,False
+38039,True,"[957, 273, 1136, 491]","[968, 295, 1137, 505]",0.7918430165448249,0.9676564335823059,False
+38041,True,"[880, 224, 1080, 467]","[875, 245, 1076, 467]",0.8753168376584188,0.9415360689163208,False
+38043,True,"[761, 208, 978, 446]","[762, 232, 984, 462]",0.8183846181084239,0.9572836756706238,False
+38045,True,"[663, 203, 908, 438]","[671, 221, 901, 456]",0.808717491695698,0.958428680896759,False
+38047,True,"[606, 214, 854, 486]","[599, 230, 859, 572]",0.6834897941607097,0.9299885034561157,False
+38049,True,"[554, 337, 809, 630]","[606, 231, 859, 522]",0.33899605535145283,0.9937899708747864,False
+38051,True,"[506, 365, 763, 655]","[557, 242, 811, 544]",0.3224266377531391,0.9258052706718445,False
+38053,True,"[486, 428, 747, 723]","[541, 306, 788, 602]",0.31369734734778537,0.842712938785553,False
+38055,True,"[474, 473, 729, 773]","[553, 339, 781, 606]",0.2053909869437035,0.8213955760002136,False
+38057,True,"[468, 556, 690, 831]","[488, 439, 753, 817]",0.4859260078526793,0.8595602512359619,False
+38059,True,"[466, 557, 676, 823]","[471, 444, 733, 826]",0.5376969649160865,0.8586512804031372,False
+38061,True,"[465, 552, 670, 816]","[351, 428, 727, 1011]",0.24688879967884383,0.9103721976280212,False
+38063,True,"[461, 530, 661, 793]","[360, 439, 714, 990]",0.26966891219867317,0.9339156746864319,False
+38065,True,"[460, 491, 656, 758]","[351, 388, 702, 961]",0.2601989827120717,0.929959774017334,False
+38067,True,"[476, 463, 672, 723]","[371, 375, 709, 940]",0.2668481960517359,0.9542929530143738,False
+38069,True,"[508, 436, 696, 686]","[398, 355, 723, 902]",0.2643791309239207,0.9410468339920044,False
+38071,True,"[513, 390, 697, 637]","[404, 303, 724, 861]",0.2545250896057348,0.9499736428260803,False
+38073,True,"[525, 406, 703, 644]","[424, 327, 727, 865]",0.25987951955046806,0.9552027583122253,False
+38075,True,"[471, 368, 657, 611]","[423, 335, 672, 767]",0.42018072289156627,0.9093515872955322,False
+38077,True,"[437, 366, 609, 596]","[371, 306, 634, 769]",0.32487743185868323,0.9461684226989746,False
+38079,True,"[382, 327, 559, 567]","[309, 287, 575, 733]",0.35807006305000166,0.9612097144126892,False
+38081,True,"[301, 270, 475, 504]","[237, 238, 501, 662]",0.3637435677530017,0.9704030156135559,False
+38083,True,"[256, 212, 433, 439]","[188, 192, 454, 592]",0.37762218045112783,0.9752858281135559,False
+38085,True,"[192, 147, 370, 369]","[133, 133, 412, 513]",0.37272212790039616,0.9833806753158569,False
+38087,True,"[156, 126, 359, 355]","[97, 82, 397, 457]",0.4132177777777778,0.982216477394104,False
+38089,True,"[135, 91, 364, 335]","[92, 62, 402, 429]",0.4911312296739035,0.9833270907402039,False
+38091,True,"[130, 33, 354, 269]","[106, 19, 380, 295]",0.6990373426425474,0.9767744541168213,False
+38093,True,"[130, 3, 268, 98]","[0, 0, 334, 366]",0.10724452733876509,0.8824122548103333,False
+38095,False,null,"[0, 0, 302, 285]",,0.9309211373329163,False
+38097,False,null,"[6, 0, 336, 269]",,0.9503535628318787,False
+38099,False,null,"[0, 0, 303, 285]",,0.9575106501579285,False
+38101,False,null,"[0, 0, 322, 294]",,0.9350733160972595,False
+38103,False,null,"[0, 0, 395, 436]",,0.9234013557434082,False
+38105,False,null,"[0, 0, 382, 472]",,0.9047060012817383,False
+38107,False,null,"[0, 0, 311, 437]",,0.9361444115638733,False
+38109,False,null,"[0, 0, 447, 577]",,0.9057961702346802,False
+38111,True,"[1, 72, 555, 755]",null,0.0,0.0,False
+38113,True,"[29, 218, 591, 1028]",null,0.0,0.0,False
+38115,True,"[56, 252, 667, 1076]",null,0.0,0.0,False
+38117,True,"[154, 420, 794, 1076]",null,0.0,0.0,False
+38119,True,"[245, 560, 829, 1076]",null,0.0,0.0,False
+38121,True,"[1040, 700, 1351, 1076]",null,0.0,0.0,False
+38123,True,"[1277, 717, 1351, 901]",null,0.0,0.0,False
+38125,True,"[1271, 719, 1351, 889]",null,0.0,0.0,False
+38127,True,"[1285, 696, 1347, 889]",null,0.0,0.0,False
+38129,True,"[1276, 673, 1349, 870]",null,0.0,0.0,False
+38131,True,"[1301, 673, 1351, 819]",null,0.0,0.0,False
+38133,True,"[1294, 659, 1350, 816]",null,0.0,0.0,False
+38135,True,"[1269, 596, 1345, 839]",null,0.0,0.0,False
+38137,True,"[1291, 545, 1350, 821]",null,0.0,0.0,False
+38139,True,"[1286, 559, 1350, 812]",null,0.0,0.0,False
+38141,True,"[1282, 550, 1349, 809]",null,0.0,0.0,False
+38143,True,"[1305, 491, 1350, 809]",null,0.0,0.0,False
+38145,True,"[1313, 428, 1347, 696]",null,0.0,0.0,False
+38147,True,"[1294, 310, 1350, 571]",null,0.0,0.0,False
+38149,True,"[1255, 222, 1347, 453]",null,0.0,0.0,False
+38151,True,"[1216, 166, 1343, 400]",null,0.0,0.0,False
+38153,True,"[1193, 155, 1322, 355]",null,0.0,0.0,False
+38155,True,"[1214, 171, 1340, 396]",null,0.0,0.0,False
+38157,True,"[1222, 196, 1341, 433]",null,0.0,0.0,False
+38159,True,"[1229, 206, 1346, 430]",null,0.0,0.0,False
+38161,True,"[1246, 186, 1349, 452]",null,0.0,0.0,False
+38163,True,"[1291, 214, 1351, 356]",null,0.0,0.0,False
+38165,False,null,"[759, 959, 1018, 1080]",,0.995647668838501,False
+38167,False,null,"[773, 860, 1052, 1080]",,0.9960429072380066,False
+38169,False,null,"[771, 860, 1052, 1080]",,0.9963618516921997,False
+38171,False,null,"[770, 859, 1052, 1080]",,0.9959273338317871,False
+38173,False,null,"[767, 858, 1049, 1080]",,0.996501624584198,False
+38175,False,null,"[767, 858, 1049, 1080]",,0.9962645769119263,False
+38177,False,null,"[767, 857, 1049, 1080]",,0.9962649941444397,False
+38179,False,null,"[765, 857, 1046, 1080]",,0.9961791634559631,False
+38181,False,null,"[765, 858, 1045, 1080]",,0.9972401857376099,False
+38183,False,null,"[765, 858, 1043, 1080]",,0.9971546530723572,False
+38185,False,null,"[764, 857, 1043, 1080]",,0.9957484602928162,False
+38187,False,null,"[764, 858, 1039, 1080]",,0.9964075684547424,False
+38189,False,null,"[763, 858, 1036, 1080]",,0.9960901737213135,False
+38191,False,null,"[765, 857, 1039, 1080]",,0.9963343739509583,False
+38193,False,null,"[765, 856, 1038, 1080]",,0.9940066337585449,True
+38195,False,null,"[763, 854, 1033, 1080]",,0.9964448809623718,False
+38197,False,null,"[762, 853, 1034, 1080]",,0.9964978694915771,False
+38199,False,null,"[759, 852, 1031, 1080]",,0.9967512488365173,False
+38201,False,null,"[760, 851, 1031, 1080]",,0.9886565804481506,False
+38203,False,null,"[760, 850, 1030, 1080]",,0.996233344078064,False
+38205,False,null,"[760, 851, 1029, 1080]",,0.9962114095687866,False
+38207,False,null,"[760, 851, 1030, 1080]",,0.9962701797485352,False
+38209,False,null,"[760, 851, 1030, 1080]",,0.9962803721427917,False
+38211,False,null,"[757, 851, 1025, 1080]",,0.996068000793457,False
+38213,False,null,"[754, 849, 1021, 1080]",,0.9967619776725769,False
+38215,False,null,"[750, 847, 1019, 1080]",,0.9965185523033142,False
+38217,False,null,"[749, 847, 1020, 1080]",,0.9966199994087219,False
+38219,False,null,"[748, 846, 1017, 1080]",,0.9966928362846375,False
+38221,False,null,"[745, 844, 1013, 1080]",,0.9965994358062744,False
+38223,False,null,"[743, 842, 1012, 1080]",,0.9962437748908997,False
+38225,False,null,"[741, 842, 1009, 1080]",,0.9964374899864197,False
+38227,False,null,"[737, 844, 1003, 1080]",,0.9965786933898926,False
+38229,False,null,"[736, 844, 1003, 1080]",,0.9965510368347168,False
+38231,False,null,"[736, 844, 1002, 1080]",,0.9965426325798035,False
+38233,False,null,"[734, 844, 1000, 1080]",,0.9965313673019409,False
+38235,False,null,"[728, 842, 994, 1080]",,0.9970782995223999,False
+38237,False,null,"[720, 837, 987, 1080]",,0.995028018951416,False
+38239,False,null,"[719, 836, 985, 1080]",,0.9963260293006897,False
+38241,False,null,"[714, 832, 981, 1080]",,0.996356189250946,False
+38243,False,null,"[714, 832, 981, 1080]",,0.9966320395469666,False
+38245,False,null,"[714, 832, 981, 1080]",,0.9965758323669434,False
+38247,False,null,"[712, 832, 981, 1080]",,0.9967140555381775,False
+38249,False,null,"[707, 827, 974, 1080]",,0.9963677525520325,False
+38251,False,null,"[703, 825, 975, 1080]",,0.9969109296798706,False
+38253,False,null,"[698, 820, 970, 1080]",,0.992118775844574,False
+38255,False,null,"[694, 817, 968, 1080]",,0.9959449768066406,False
+38257,False,null,"[694, 817, 968, 1080]",,0.9959033727645874,False
+38259,False,null,"[692, 815, 967, 1080]",,0.995820164680481,False
+38261,False,null,"[692, 816, 967, 1080]",,0.996203601360321,False
+38263,False,null,"[696, 819, 969, 1080]",,0.9964345097541809,False
+38265,False,null,"[702, 821, 971, 1080]",,0.9932169318199158,True
+38267,False,null,"[706, 821, 975, 1080]",,0.9969955682754517,False
+38269,False,null,"[707, 819, 977, 1080]",,0.9907246232032776,False
+38271,False,null,"[706, 818, 977, 1080]",,0.9961100220680237,False
+38273,False,null,"[706, 815, 977, 1080]",,0.9964293837547302,False
+38275,False,null,"[705, 812, 977, 1080]",,0.996404230594635,False
+38277,False,null,"[706, 812, 977, 1080]",,0.9961667656898499,False
+38279,False,null,"[710, 812, 980, 1080]",,0.9962103962898254,False
+38281,True,"[983, 989, 1139, 1076]","[717, 813, 986, 1080]",0.003065755162449785,0.9962990880012512,False
+38283,True,"[1012, 875, 1198, 1076]","[720, 813, 986, 1080]",0.0,0.9964504837989807,False
+38285,True,"[1032, 855, 1190, 1056]","[720, 813, 986, 1080]",0.0,0.9965630173683167,False
+38287,True,"[1005, 853, 1167, 1057]","[720, 813, 986, 1080]",0.0,0.9963321685791016,False
+38289,True,"[1006, 839, 1162, 1031]","[720, 813, 982, 1080]",0.0,0.9963220953941345,False
+38291,True,"[956, 851, 1132, 1055]","[718, 811, 984, 1080]",0.05613979910758163,0.996254563331604,False
+38293,True,"[940, 820, 1114, 1031]","[718, 808, 984, 1080]",0.09304283337676134,0.9964135885238647,False
+38295,True,"[936, 686, 1124, 911]","[717, 796, 984, 1080]",0.049019607843137254,0.9960394501686096,False
+38297,True,"[923, 652, 1125, 880]","[714, 792, 981, 1080]",0.04331002647478108,0.9958122372627258,False
+38299,True,"[904, 571, 1102, 826]","[704, 775, 976, 1080]",0.02829447209850668,0.9936577677726746,False
+38301,True,"[883, 525, 1074, 787]","[696, 763, 975, 1080]",0.016202293857364044,0.9901093244552612,False
+38303,True,"[843, 517, 1033, 787]","[692, 757, 973, 1080]",0.028227528354190342,0.9961715340614319,False
+38305,True,"[801, 509, 990, 802]","[685, 747, 973, 1080]",0.06670380268084417,0.9885326027870178,False
+38307,True,"[772, 503, 955, 800]","[682, 740, 974, 1080]",0.07697106925293198,0.9959537386894226,False
+38309,True,"[760, 499, 945, 800]","[679, 734, 977, 1080]",0.08329751744745298,0.9958663582801819,False
+38311,True,"[740, 478, 918, 768]","[678, 732, 977, 1080]",0.042930646371529636,0.9740927219390869,False
+38313,True,"[736, 481, 907, 760]","[677, 731, 978, 1080]",0.03355232444062545,0.9952148795127869,False
+38315,True,"[725, 475, 899, 759]","[676, 727, 982, 1080]",0.03666390107068073,0.9935925602912903,False
+38317,True,"[736, 481, 899, 755]","[677, 726, 981, 1080]",0.0320363806412698,0.9948722720146179,False
+38319,True,"[736, 534, 881, 769]","[676, 737, 970, 1080]",0.035616417326158875,0.9963219165802002,False
+38321,True,"[643, 577, 823, 769]","[676, 743, 969, 1080]",0.029518300264907822,0.9952902793884277,False
+38323,True,"[603, 654, 745, 786]","[675, 742, 968, 1080]",0.026853127343109733,0.9958943128585815,False
+38325,True,"[584, 696, 687, 810]","[673, 768, 965, 1080]",0.005750161356568679,0.994462788105011,False
+38327,True,"[575, 689, 685, 782]","[677, 769, 973, 1080]",0.001017791783288642,0.8889411091804504,False
+38329,True,"[557, 638, 685, 759]","[678, 748, 977, 1080]",0.00067143940913332,0.9927610754966736,False
+38331,True,"[543, 567, 692, 735]","[677, 731, 980, 1080]",0.00045899983935005623,0.993526041507721,False
+38333,True,"[511, 506, 691, 728]","[675, 720, 986, 1080]",0.000843259196795615,0.9922847151756287,False
+38335,True,"[472, 464, 674, 701]","[674, 716, 988, 1080]",0.0,0.9944584965705872,False
+38337,True,"[443, 414, 608, 627]","[673, 704, 997, 1080]",0.0,0.9936559200286865,False
+38339,True,"[409, 385, 567, 586]","[671, 702, 999, 1080]",0.0,0.9930418729782104,False
+38341,True,"[371, 361, 536, 557]","[670, 700, 998, 1080]",0.0,0.9931498169898987,False
+38343,True,"[373, 353, 528, 547]","[669, 700, 998, 1080]",0.0,0.992863118648529,False
+38345,True,"[366, 326, 536, 525]","[670, 698, 1000, 1080]",0.0,0.9928990602493286,False
+38347,True,"[390, 326, 554, 514]","[672, 696, 1005, 1080]",0.0,0.9925206899642944,False
+38349,True,"[394, 299, 584, 501]","[675, 693, 1012, 1080]",0.0,0.99233078956604,False
+38351,True,"[411, 274, 596, 482]","[681, 690, 1031, 1080]",0.0,0.9940062165260315,False
+38353,True,"[448, 263, 668, 467]","[687, 692, 1044, 1080]",0.0,0.9932339787483215,False
+38355,True,"[484, 217, 658, 428]","[691, 693, 1055, 1080]",0.0,0.992796778678894,False
+38357,True,"[487, 195, 657, 390]","[692, 693, 1057, 1080]",0.0,0.9923235177993774,False
+38359,True,"[491, 194, 647, 382]","[692, 693, 1056, 1080]",0.0,0.9928768873214722,False
+38361,True,"[488, 193, 642, 381]","[692, 694, 1056, 1080]",0.0,0.9926727414131165,False
+38363,True,"[481, 192, 640, 386]","[692, 694, 1055, 1080]",0.0,0.9927582740783691,False
+38365,True,"[472, 191, 644, 397]","[691, 694, 1055, 1080]",0.0,0.99247145652771,False
+38367,True,"[464, 191, 648, 408]","[692, 695, 1054, 1080]",0.0,0.9925761818885803,False
+38369,True,"[467, 191, 650, 407]","[692, 695, 1051, 1080]",0.0,0.9930334687232971,False
+38371,True,"[470, 192, 651, 406]","[690, 698, 1048, 1080]",0.0,0.9932080507278442,False
+38373,True,"[476, 196, 653, 404]","[685, 688, 1033, 1080]",0.0,0.8840418457984924,False
+38375,True,"[484, 205, 654, 400]","[687, 655, 1036, 1080]",0.0,0.9930703639984131,False
+38377,True,"[492, 214, 655, 396]","[693, 629, 1052, 1080]",0.0,0.8523705005645752,False
+38379,True,"[502, 214, 648, 392]","[699, 615, 1067, 1080]",0.0,0.9928693771362305,False
+38381,True,"[511, 215, 657, 393]","[707, 601, 1082, 1080]",0.0,0.802663266658783,False
+38383,True,"[520, 216, 667, 394]","[725, 588, 1140, 1061]",0.0,0.9556943774223328,False
+38385,True,"[604, 138, 746, 279]","[830, 453, 1240, 876]",0.0,0.967418372631073,False
+38387,True,"[677, 84, 797, 209]","[916, 402, 1264, 751]",0.0,0.8559757471084595,False
+38389,True,"[697, 87, 809, 201]","[900, 367, 1284, 734]",0.0,0.8774357438087463,False
+38391,True,"[672, 109, 801, 240]","[883, 394, 1281, 759]",0.0,0.9569380283355713,False
+38393,True,"[726, 72, 855, 189]",null,0.0,0.0,False
+38395,True,"[779, 14, 909, 128]",null,0.0,0.0,False
+38397,False,null,null,,0.0,False
+38399,False,null,null,,0.0,False
+38401,False,null,null,,0.0,False
+38403,False,null,null,,0.0,False
+38405,False,null,null,,0.0,False
+38407,False,null,null,,0.0,False
+38409,False,null,null,,0.0,False
+38411,True,"[790, 3, 904, 79]",null,0.0,0.0,False
+38413,True,"[752, 3, 887, 113]",null,0.0,0.0,False
+38415,True,"[729, 14, 854, 137]",null,0.0,0.0,False
+38417,True,"[681, 42, 817, 171]",null,0.0,0.0,False
+38419,True,"[650, 99, 790, 224]","[857, 408, 1331, 793]",0.0,0.93673175573349,False
+38421,True,"[615, 128, 763, 268]","[824, 444, 1230, 858]",0.0,0.9683703780174255,False
+38423,True,"[596, 168, 751, 305]","[793, 478, 1225, 967]",0.0,0.9670466184616089,False
+38425,True,"[577, 191, 713, 322]","[762, 507, 1169, 1039]",0.0,0.9774867296218872,False
+38427,True,"[553, 204, 709, 350]","[735, 537, 1098, 1080]",0.0,0.9898151755332947,False
+38429,True,"[557, 209, 704, 337]","[727, 535, 1092, 1080]",0.0,0.9908143281936646,False
+38431,True,"[545, 215, 691, 344]","[728, 535, 1090, 1080]",0.0,0.9908519387245178,False
+38433,True,"[555, 216, 692, 369]","[725, 534, 1083, 1080]",0.0,0.9902468323707581,False
+38435,True,"[601, 303, 731, 447]","[736, 527, 1071, 1080]",0.0,0.9911037087440491,False
+38437,True,"[596, 320, 713, 418]","[737, 495, 1170, 1045]",0.0,0.9714803099632263,False
+38439,True,"[660, 260, 738, 343]","[804, 487, 1179, 935]",0.0,0.9453938007354736,False
+38441,True,"[699, 214, 790, 303]",null,0.0,0.0,False
+38443,False,null,null,,0.0,False
+38445,False,null,null,,0.0,False
+38447,False,null,null,,0.0,False
+38449,False,null,null,,0.0,False
+38451,False,null,null,,0.0,False
+38453,False,null,null,,0.0,False
+38455,False,null,null,,0.0,False
+38457,False,null,null,,0.0,False
+38459,False,null,null,,0.0,False
+38461,False,null,null,,0.0,False
+38463,False,null,null,,0.0,False
+38465,False,null,null,,0.0,False
+38467,False,null,null,,0.0,False
+38469,False,null,null,,0.0,False
+38471,False,null,null,,0.0,False
+38473,False,null,null,,0.0,False
+38475,False,null,null,,0.0,False
+38477,False,null,null,,0.0,False
+38479,False,null,null,,0.0,False
+38481,False,null,null,,0.0,False
+38483,False,null,null,,0.0,False
+38485,False,null,null,,0.0,False
+38487,False,null,null,,0.0,False
+38489,False,null,null,,0.0,False
+38491,False,null,null,,0.0,False
+38493,False,null,"[779, 714, 919, 1080]",,0.9835070967674255,False
+38495,False,null,"[769, 717, 906, 1080]",,0.9736543893814087,False
+38497,False,null,"[767, 726, 902, 1080]",,0.977869987487793,False
+38499,False,null,"[804, 748, 958, 1080]",,0.9857252836227417,False
+38501,False,null,"[803, 749, 965, 1080]",,0.8796564936637878,False
+38503,False,null,"[803, 750, 976, 1080]",,0.9826266169548035,False
+38505,False,null,"[814, 764, 989, 1080]",,0.9843485951423645,False
+38507,False,null,"[815, 751, 995, 1080]",,0.9865514039993286,False
+38509,False,null,"[811, 743, 997, 1080]",,0.982948362827301,False
+38511,False,null,"[819, 738, 1009, 1080]",,0.9858636856079102,False
+38513,False,null,"[814, 752, 1007, 1080]",,0.9812060594558716,False
+38515,False,null,"[812, 752, 1012, 1080]",,0.9809659123420715,False
+38517,False,null,"[803, 754, 1014, 1080]",,0.8416944742202759,False
+38519,False,null,"[809, 757, 1023, 1080]",,0.9898033738136292,False
+38521,False,null,"[810, 739, 1032, 1080]",,0.9854733347892761,False
+38523,False,null,"[811, 736, 1042, 1080]",,0.9914798736572266,False
+38525,False,null,"[809, 746, 1034, 1080]",,0.9857785701751709,False
+38527,False,null,"[815, 726, 1058, 1080]",,0.9871388673782349,False
+38529,False,null,"[811, 753, 1059, 1080]",,0.9818432331085205,False
+38531,False,null,"[806, 750, 1057, 1080]",,0.9876545071601868,False
+38533,False,null,"[804, 744, 1065, 1080]",,0.9892858862876892,False
+38535,False,null,"[793, 761, 1067, 1080]",,0.9862332940101624,False
+38537,False,null,"[791, 759, 1067, 1080]",,0.9838579297065735,False
+38539,False,null,"[798, 774, 1063, 1080]",,0.9908884763717651,False
+38541,False,null,"[800, 767, 1074, 1080]",,0.9895663857460022,False
+38543,False,null,"[811, 768, 1078, 1080]",,0.9868888258934021,False
+38545,False,null,"[815, 769, 1079, 1080]",,0.9880428314208984,False
+38547,False,null,"[815, 769, 1085, 1080]",,0.9899864196777344,False
+38549,False,null,"[829, 785, 1085, 1080]",,0.9839087128639221,False
+38551,False,null,"[831, 800, 1087, 1080]",,0.988246738910675,False
+38553,False,null,"[824, 821, 1103, 1080]",,0.9868025183677673,False
+38555,False,null,"[836, 853, 1152, 1080]",,0.6869041323661804,False
+38557,False,null,"[840, 858, 1107, 1080]",,0.8174130320549011,False
+38559,False,null,"[874, 893, 1100, 1080]",,0.9823546409606934,False
+38561,False,null,"[921, 916, 1108, 1080]",,0.9876133799552917,False
+38563,False,null,"[930, 911, 1119, 1080]",,0.9911836385726929,False
+38565,False,null,"[938, 924, 1122, 1080]",,0.9905800819396973,False
+38567,False,null,"[945, 918, 1127, 1080]",,0.9882352948188782,True
+38569,False,null,"[946, 920, 1127, 1080]",,0.9899584650993347,False
+38571,False,null,"[918, 918, 1102, 1080]",,0.99126797914505,False
+38573,False,null,"[878, 919, 1088, 1080]",,0.9902335405349731,False
+38575,False,null,"[856, 919, 1078, 1080]",,0.9859281778335571,False
+38577,False,null,"[826, 894, 1064, 1080]",,0.9885046482086182,False
+38579,False,null,"[823, 885, 1074, 1080]",,0.9920286536216736,False
+38581,False,null,"[816, 865, 1076, 1080]",,0.9914489984512329,False
+38583,False,null,"[819, 858, 1081, 1080]",,0.9870997071266174,False
+38585,False,null,"[853, 826, 1102, 1080]",,0.9748727083206177,False
+38587,False,null,"[837, 834, 1105, 1080]",,0.9897269010543823,False
+38589,False,null,"[850, 815, 1121, 1080]",,0.9835227131843567,False
+38591,False,null,"[859, 804, 1147, 1080]",,0.9912636280059814,False
+38593,False,null,"[869, 805, 1148, 1080]",,0.9851974844932556,False
+38595,False,null,"[867, 795, 1152, 1080]",,0.9876869916915894,False
+38597,False,null,"[873, 801, 1150, 1080]",,0.9851081967353821,False
+38599,False,null,"[866, 781, 1154, 1080]",,0.9886065125465393,False
+38601,False,null,"[870, 765, 1157, 1080]",,0.9940441846847534,False
+38603,False,null,"[868, 760, 1161, 1080]",,0.9903368949890137,False
+38605,False,null,"[868, 734, 1174, 1080]",,0.9889405369758606,False
+38607,False,null,"[862, 767, 1168, 1080]",,0.9898325204849243,False
+38609,False,null,"[867, 733, 1167, 1080]",,0.9909990429878235,False
+38611,False,null,"[878, 751, 1171, 1080]",,0.9799007177352905,False
+38613,False,null,"[870, 762, 1169, 1080]",,0.9904875159263611,False
+38615,False,null,"[879, 765, 1172, 1080]",,0.6714666485786438,False
+38617,False,null,"[870, 753, 1182, 1080]",,0.9898088574409485,False
+38619,False,null,"[869, 740, 1171, 1080]",,0.686863899230957,False
+38621,False,null,"[868, 759, 1176, 1080]",,0.9869526028633118,False
+38623,False,null,"[874, 770, 1174, 1080]",,0.9912000298500061,False
+38625,False,null,"[876, 763, 1175, 1080]",,0.9893872737884521,False
+38627,False,null,"[873, 766, 1175, 1080]",,0.9823789000511169,False
+38629,False,null,"[890, 768, 1187, 1080]",,0.9855212569236755,False
+38631,False,null,"[881, 767, 1176, 1080]",,0.9880074858665466,False
+38633,False,null,"[876, 762, 1176, 1080]",,0.991117000579834,False
+38635,False,null,"[883, 769, 1177, 1080]",,0.987398624420166,False
+38637,False,null,"[887, 765, 1189, 1080]",,0.9903001189231873,False
+38639,False,null,"[894, 779, 1194, 1080]",,0.9749549031257629,False
+38641,False,null,"[900, 796, 1170, 1080]",,0.9626943469047546,False
+38643,False,null,"[916, 801, 1209, 1080]",,0.9649328589439392,False
+38645,False,null,null,,0.0,False
+38647,False,null,null,,0.0,False
+38649,False,null,null,,0.0,False
+38651,False,null,null,,0.0,False
+38653,False,null,null,,0.0,False
+38655,False,null,null,,0.0,False
+38657,False,null,null,,0.0,False
+38659,False,null,null,,0.0,False
+38661,False,null,null,,0.0,False
+38663,False,null,"[957, 840, 1179, 1080]",,0.975799024105072,False
+38665,False,null,"[951, 847, 1178, 1080]",,0.9715497493743896,False
+38667,False,null,"[927, 827, 1186, 1080]",,0.9901525974273682,False
+38669,False,null,"[935, 843, 1154, 1080]",,0.9642679691314697,False
+38671,False,null,"[931, 835, 1153, 1080]",,0.9668043851852417,False
+38673,False,null,"[915, 820, 1191, 1080]",,0.977483868598938,False
+38675,False,null,"[928, 842, 1192, 1080]",,0.9842332005500793,False
+38677,False,null,"[926, 828, 1192, 1080]",,0.986977756023407,False
+38679,False,null,"[924, 828, 1181, 1080]",,0.9856119155883789,False
+38681,False,null,"[922, 828, 1185, 1080]",,0.9849991798400879,False
+38683,False,null,"[879, 836, 1170, 1080]",,0.9193199872970581,False
+38685,False,null,"[908, 819, 1183, 1080]",,0.9931759238243103,False
+38687,False,null,"[907, 820, 1185, 1080]",,0.9875949621200562,False
+38689,False,null,"[912, 821, 1187, 1080]",,0.9875839948654175,False
+38691,False,null,"[906, 816, 1187, 1080]",,0.9919362664222717,False
+38693,False,null,"[908, 822, 1180, 1080]",,0.9897988438606262,False
+38695,False,null,"[906, 806, 1187, 1080]",,0.9907441735267639,False
+38697,False,null,"[907, 813, 1186, 1080]",,0.9901959896087646,False
+38699,False,null,"[918, 866, 1177, 1080]",,0.9725643992424011,False
+38701,False,null,null,,0.0,False
+38703,False,null,null,,0.0,False
+38705,False,null,null,,0.0,False
+38707,False,null,null,,0.0,False
+38709,False,null,null,,0.0,False
+38711,False,null,"[991, 898, 1196, 1080]",,0.978260338306427,False
+38713,False,null,"[911, 833, 1193, 1080]",,0.9850996732711792,False
+38715,False,null,"[939, 815, 1220, 1080]",,0.9259860515594482,False
+38717,False,null,"[906, 814, 1194, 1080]",,0.9467254877090454,False
+38719,False,null,"[931, 817, 1177, 1080]",,0.976136326789856,False
+38721,False,null,null,,0.0,False
+38723,False,null,null,,0.0,False
+38725,False,null,"[856, 833, 1191, 1080]",,0.9384849667549133,False
+38727,False,null,"[921, 858, 1167, 1080]",,0.9391055107116699,False
+38729,False,null,"[880, 822, 1191, 1080]",,0.9548326134681702,False
+38731,False,null,"[928, 843, 1183, 1080]",,0.9752190709114075,False
+38733,False,null,null,,0.0,False
+38735,False,null,"[923, 815, 1175, 1080]",,0.9554718732833862,False
+38737,False,null,"[918, 798, 1193, 1080]",,0.6212354898452759,False
+38739,False,null,"[897, 811, 1180, 1080]",,0.9452252984046936,False
+38741,False,null,"[907, 842, 1184, 1080]",,0.9595370292663574,False
+38743,False,null,"[917, 859, 1178, 1080]",,0.9347826838493347,False
+38745,False,null,"[907, 861, 1185, 1080]",,0.9468250870704651,False
+38747,False,null,"[917, 866, 1178, 1080]",,0.9620415568351746,False
+38749,False,null,"[916, 879, 1186, 1080]",,0.9293050169944763,False
+38751,False,null,"[857, 875, 1191, 1080]",,0.8882114291191101,False
+38753,False,null,"[905, 855, 1182, 1080]",,0.9657248258590698,False
+38755,False,null,"[915, 801, 1194, 1080]",,0.9574379324913025,False
+38757,False,null,"[911, 771, 1199, 1080]",,0.9746728539466858,False
+38759,False,null,"[912, 799, 1195, 1080]",,0.9783960580825806,False
+38761,False,null,"[920, 776, 1206, 1080]",,0.9871392846107483,False
+38763,False,null,"[905, 786, 1207, 1080]",,0.9843704700469971,False
+38765,False,null,"[901, 789, 1195, 1080]",,0.9662151336669922,False
+38767,False,null,"[921, 796, 1196, 1080]",,0.9577591419219971,False
+38769,False,null,"[933, 788, 1196, 1080]",,0.9686130881309509,False
+38771,False,null,"[921, 841, 1212, 1080]",,0.9552594423294067,False
+38773,False,null,"[943, 844, 1191, 1080]",,0.9498422145843506,False
+38775,False,null,"[943, 768, 1197, 1080]",,0.9067468047142029,False
+38777,False,null,"[945, 756, 1197, 1080]",,0.9390779137611389,False
+38779,False,null,"[988, 777, 1230, 1080]",,0.9245980978012085,False
+38781,False,null,null,,0.0,False
+38783,False,null,null,,0.0,False
+38785,False,null,null,,0.0,False
+38787,False,null,null,,0.0,False
+38789,False,null,"[958, 779, 1191, 1080]",,0.9510851502418518,False
+38791,False,null,"[931, 794, 1208, 1080]",,0.9396894574165344,False
+38793,False,null,"[941, 791, 1197, 1080]",,0.9590976238250732,False
+38795,False,null,"[949, 768, 1201, 1080]",,0.9658526182174683,False
+38797,False,null,"[950, 738, 1209, 1080]",,0.9722493886947632,False
+38799,False,null,"[939, 741, 1196, 1080]",,0.9583879113197327,False
+38801,False,null,"[940, 728, 1209, 1080]",,0.9328244924545288,False
+38803,False,null,"[924, 832, 1195, 1080]",,0.951392650604248,False
+38805,False,null,"[926, 763, 1212, 1080]",,0.968745231628418,False
+38807,False,null,"[932, 729, 1213, 1080]",,0.9537465572357178,False
+38809,False,null,"[921, 632, 1213, 1080]",,0.9535486102104187,False
+38811,False,null,"[879, 634, 1220, 1080]",,0.9592137932777405,False
+38813,False,null,"[888, 637, 1218, 1080]",,0.9628041386604309,False
+38815,False,null,"[894, 633, 1192, 1075]",,0.6481961607933044,False
+38817,False,null,null,,0.0,False
+38819,False,null,null,,0.0,False
+38821,False,null,null,,0.0,False
+38823,False,null,null,,0.0,False
+38825,False,null,null,,0.0,False
+38827,False,null,null,,0.0,False
+38829,False,null,null,,0.0,False
+38831,False,null,"[1048, 875, 1182, 1080]",,0.9461341500282288,False
+38833,False,null,null,,0.0,False
+38835,False,null,null,,0.0,False
+38837,False,null,null,,0.0,False
+38839,False,null,null,,0.0,False
+38841,False,null,null,,0.0,False
+38843,False,null,null,,0.0,False
+38845,False,null,null,,0.0,False
+38847,False,null,null,,0.0,False
+38849,False,null,null,,0.0,False
+38851,False,null,null,,0.0,False
+38853,False,null,null,,0.0,False
+38855,False,null,null,,0.0,False
+38857,False,null,null,,0.0,False
+38859,False,null,null,,0.0,False
+38861,False,null,null,,0.0,False
+38863,False,null,null,,0.0,False
+38865,False,null,null,,0.0,False
+38867,False,null,"[1015, 947, 1166, 1080]",,0.9880468249320984,False
+38869,False,null,"[1035, 951, 1166, 1080]",,0.9880792498588562,False
+38871,False,null,"[1043, 973, 1170, 1080]",,0.9857736229896545,False
+38873,False,null,"[1060, 986, 1168, 1080]",,0.9850471019744873,False
+38875,False,null,"[1064, 985, 1169, 1080]",,0.6536023020744324,False
+38877,False,null,"[1066, 981, 1168, 1080]",,0.984121561050415,False
+38879,False,null,"[1086, 998, 1168, 1080]",,0.9823159575462341,False
+38881,False,null,"[1087, 1021, 1177, 1080]",,0.9688992500305176,False
+38883,False,null,"[1093, 1012, 1166, 1080]",,0.981726884841919,False
+38885,False,null,"[1094, 1018, 1164, 1080]",,0.9812847971916199,False
+38887,False,null,"[1095, 1025, 1166, 1080]",,0.9755966067314148,False
+38889,False,null,"[1084, 1007, 1164, 1080]",,0.9862366318702698,False
+38891,False,null,"[1084, 1019, 1163, 1080]",,0.5816009640693665,False
+38893,False,null,"[1081, 1000, 1166, 1080]",,0.9785129427909851,False
+38895,False,null,"[1072, 1001, 1166, 1080]",,0.9809859991073608,False
+38897,False,null,"[1074, 1002, 1161, 1080]",,0.9811950922012329,False
+38899,False,null,"[1076, 1003, 1179, 1080]",,0.9735680222511292,False
+38901,False,null,"[1076, 1005, 1160, 1080]",,0.981394350528717,False
+38903,False,null,null,,0.0,False
+38905,False,null,null,,0.0,False
+38907,False,null,null,,0.0,False
+38909,False,null,null,,0.0,False
+38911,False,null,null,,0.0,False
+38913,False,null,null,,0.0,False
+38915,False,null,null,,0.0,False
+38917,False,null,null,,0.0,False
+38919,False,null,null,,0.0,False
+38921,False,null,null,,0.0,False
+38923,False,null,null,,0.0,False
+38925,False,null,null,,0.0,False
+38927,False,null,null,,0.0,False
+38929,False,null,"[910, 941, 1164, 1080]",,0.9773827195167542,False
+38931,False,null,"[879, 916, 1171, 1080]",,0.9820112586021423,False
+38933,False,null,"[864, 904, 1165, 1080]",,0.7056625485420227,False
+38935,False,null,"[879, 895, 1163, 1080]",,0.9790951013565063,False
+38937,False,null,"[893, 888, 1164, 1080]",,0.9836370944976807,False
+38939,False,null,"[892, 871, 1159, 1080]",,0.9786654710769653,False
+38941,False,null,"[887, 875, 1160, 1080]",,0.9740725755691528,False
+38943,False,null,"[883, 842, 1161, 1080]",,0.9839412569999695,False
+38945,False,null,"[898, 868, 1155, 1080]",,0.9801830649375916,False
+38947,False,null,"[883, 854, 1171, 1080]",,0.9773074388504028,False
+38949,False,null,"[898, 855, 1170, 1080]",,0.9779057502746582,False
+38951,False,null,"[888, 847, 1166, 1080]",,0.9748641848564148,False
+38953,False,null,"[890, 865, 1162, 1080]",,0.9756226539611816,False
+38955,False,null,"[884, 841, 1159, 1080]",,0.973491907119751,False
+38957,False,null,"[888, 863, 1159, 1080]",,0.9787328839302063,False
+38959,False,null,"[886, 852, 1163, 1080]",,0.9824854135513306,False
+38961,False,null,"[894, 870, 1159, 1080]",,0.9779067635536194,False
+38963,False,null,"[881, 837, 1164, 1080]",,0.9808267951011658,False
+38965,False,null,"[879, 864, 1158, 1080]",,0.9748902320861816,False
+38967,False,null,"[885, 844, 1160, 1080]",,0.9798157215118408,False
+38969,False,null,"[884, 848, 1163, 1080]",,0.983227014541626,False
+38971,False,null,"[885, 849, 1164, 1080]",,0.9866171479225159,False
+38973,False,null,"[880, 872, 1168, 1080]",,0.9775170683860779,False
+38975,False,null,"[895, 864, 1164, 1080]",,0.9847893714904785,False
+38977,False,null,"[894, 835, 1167, 1080]",,0.9818332195281982,False
+38979,False,null,"[908, 862, 1168, 1080]",,0.986472487449646,False
+38981,False,null,"[893, 835, 1167, 1080]",,0.9871340990066528,False
+38983,False,null,"[897, 831, 1171, 1080]",,0.9798998832702637,False
+38985,False,null,"[899, 837, 1169, 1080]",,0.9835841059684753,False
+38987,False,null,"[899, 827, 1167, 1080]",,0.9906871318817139,False
+38989,False,null,"[902, 827, 1170, 1080]",,0.9868070483207703,False
+38991,False,null,"[901, 816, 1172, 1080]",,0.9893776774406433,False
+38993,False,null,"[893, 806, 1165, 1080]",,0.9871004223823547,False
+38995,False,null,"[890, 792, 1167, 1080]",,0.991041898727417,False
+38997,False,null,"[883, 773, 1173, 1080]",,0.9927226305007935,False
+38999,False,null,"[886, 735, 1172, 1080]",,0.993559718132019,False
+39001,False,null,"[888, 727, 1179, 1080]",,0.9845355153083801,False
+39003,False,null,"[901, 734, 1185, 1080]",,0.9904612898826599,False
+39005,False,null,"[908, 740, 1187, 1080]",,0.9874342679977417,False
+39007,False,null,"[905, 738, 1208, 1080]",,0.9806305170059204,False
+39009,False,null,"[884, 750, 1199, 1080]",,0.9723691940307617,False
+39011,False,null,"[891, 735, 1166, 1080]",,0.9880867004394531,False
+39013,True,"[943, 582, 1090, 743]","[894, 700, 1178, 1080]",0.05046061980106334,0.9899337887763977,False
+39015,True,"[906, 620, 1027, 715]","[901, 705, 1173, 1080]",0.01077614997550875,0.9844388365745544,False
+39017,True,"[897, 586, 1075, 711]","[906, 676, 1173, 1080]",0.04762364838208417,0.985243558883667,False
+39019,True,"[892, 557, 1060, 694]","[897, 666, 1201, 1080]",0.03162679823710397,0.9862321615219116,False
+39021,True,"[904, 535, 1061, 689]","[907, 678, 1189, 1080]",0.012469819209704964,0.9821643233299255,False
+39023,True,"[914, 528, 1070, 693]","[915, 676, 1201, 1080]",0.019004825133971396,0.985469400882721,False
+39025,True,"[904, 521, 1072, 673]","[921, 662, 1196, 1080]",0.011964703763731316,0.9842583537101746,False
+39027,True,"[904, 513, 1067, 649]","[921, 661, 1196, 1080]",0.0,0.9871129989624023,False
+39029,True,"[895, 497, 1077, 671]","[925, 652, 1201, 1080]",0.01965856182100362,0.981122612953186,False
+39031,True,"[898, 508, 1079, 679]","[926, 662, 1200, 1080]",0.018203832533139234,0.9885944128036499,False
+39033,True,"[902, 496, 1082, 671]","[920, 652, 1223, 1080]",0.019467951880384048,0.9825804233551025,False
+39035,True,"[904, 503, 1085, 674]","[925, 661, 1217, 1080]",0.013754885298805045,0.9795666337013245,False
+39037,True,"[892, 509, 1079, 690]","[927, 667, 1201, 1080]",0.024360162493990093,0.9861205220222473,False
+39039,True,"[917, 526, 1077, 698]","[918, 661, 1215, 1080]",0.040272453450164294,0.9837192296981812,False
+39041,True,"[887, 531, 1072, 695]","[922, 663, 1228, 1080]",0.03134345901189745,0.9730921983718872,False
+39043,True,"[897, 535, 1094, 724]","[918, 677, 1196, 1080]",0.058668747118692154,0.9878235459327698,False
+39045,True,"[912, 559, 1096, 736]","[924, 700, 1192, 1080]",0.048293504710800524,0.9843037128448486,False
+39047,True,"[893, 514, 1065, 688]","[914, 671, 1191, 1080]",0.01825045857209891,0.9726518392562866,False
+39049,True,"[888, 550, 1079, 708]","[913, 639, 1096, 1080]",0.11520009655325013,0.9823828935623169,False
+39051,True,"[881, 494, 1045, 678]","[903, 605, 1173, 1080]",0.07001215723355396,0.9903464317321777,False
+39053,True,"[876, 499, 1044, 677]","[893, 525, 1177, 1080]",0.13946479352502247,0.9890891313552856,False
+39055,True,"[877, 520, 1044, 655]","[894, 535, 1175, 1080]",0.11414801192212569,0.7174614071846008,False
+39057,True,"[880, 527, 1044, 662]","[898, 655, 1174, 1080]",0.007383432790533023,0.9918440580368042,False
+39059,True,"[896, 530, 1063, 662]","[905, 660, 1178, 1080]",0.0023169193770712967,0.9916831254959106,False
+39061,True,"[880, 531, 1045, 664]","[900, 552, 1179, 1080]",0.10613199840540594,0.9802854657173157,False
+39063,True,"[880, 531, 1044, 664]","[899, 552, 1179, 1080]",0.105858733345501,0.9890186786651611,False
+39065,True,"[881, 531, 1044, 665]","[898, 552, 1180, 1080]",0.10696317427385892,0.9897661805152893,False
+39067,True,"[881, 531, 1045, 665]","[900, 552, 1186, 1080]",0.10463029776690784,0.9889305830001831,False
+39069,True,"[896, 531, 1060, 663]","[904, 657, 1186, 1080]",0.006685809797282818,0.9922777414321899,False
+39071,True,"[897, 530, 1064, 664]","[907, 550, 1186, 1080]",0.11747948802100426,0.9890375137329102,False
+39073,True,"[899, 530, 1065, 662]","[908, 549, 1186, 1080]",0.11687935225872757,0.9893738031387329,False
+39075,True,"[897, 526, 1067, 659]","[909, 658, 1192, 1080]",0.0011136328394818083,0.9906187057495117,False
+39077,True,"[897, 525, 1081, 724]","[898, 551, 1195, 1080]",0.19534151909668662,0.988680362701416,False
+39079,True,"[878, 537, 1120, 776]","[892, 560, 1200, 1080]",0.29184,0.9866354465484619,False
+39081,True,"[835, 534, 1164, 879]","[893, 573, 1201, 1080]",0.44408386215760304,0.9831193089485168,False
+39083,True,"[836, 539, 1167, 887]","[895, 575, 1201, 1080]",0.4590866305300399,0.9795140624046326,False
+39085,True,"[861, 547, 1188, 893]","[895, 580, 1201, 1080]",0.5257548743643691,0.9771125316619873,False
+39087,True,"[859, 551, 1189, 894]","[895, 582, 1201, 1080]",0.5276272648835203,0.9795832633972168,False
+39089,True,"[834, 547, 1170, 898]","[892, 586, 1195, 1080]",0.4795170332039672,0.9797253608703613,False
+39091,True,"[841, 577, 1187, 887]","[857, 601, 1176, 1080]",0.5403993437068715,0.9372475743293762,False
+39093,True,"[796, 551, 1177, 885]","[894, 827, 1200, 1080]",0.08718885784402257,0.9753655791282654,False
+39095,True,"[829, 542, 1171, 897]","[908, 826, 1201, 1080]",0.10540249154714126,0.9723929166793823,False
+39097,True,"[856, 540, 1197, 904]","[897, 579, 1211, 1080]",0.5300699148626168,0.975079357624054,False
+39099,True,"[863, 538, 1200, 896]","[900, 575, 1215, 1080]",0.5250216714552859,0.9785348773002625,False
+39101,True,"[861, 538, 1201, 894]","[900, 575, 1215, 1080]",0.5215702676864244,0.9744493961334229,False
+39103,True,"[873, 555, 1194, 829]","[863, 668, 1120, 1080]",0.25810827475644343,0.9103171229362488,False
+39105,True,"[839, 562, 1177, 843]","[888, 812, 1204, 1080]",0.05248173771432923,0.97248375415802,False
+39107,True,"[810, 525, 1185, 902]","[888, 824, 1204, 1080]",0.1163506692448708,0.9754717350006104,False
+39109,True,"[788, 518, 1190, 903]","[894, 828, 1201, 1080]",0.10574752064934693,0.9613130688667297,False
+39111,True,"[816, 532, 1174, 898]","[890, 815, 1203, 1080]",0.12380187078849376,0.9752485752105713,False
+39113,True,"[873, 571, 1201, 858]","[889, 833, 1197, 1080]",0.04738111647139903,0.9697348475456238,False
+39115,True,"[834, 574, 1189, 858]","[889, 829, 1201, 1080]",0.05104675178370259,0.9469221830368042,False
+39117,True,"[868, 591, 1170, 844]","[886, 826, 1204, 1080]",0.033616982099877686,0.9726527333259583,False
+39119,True,"[875, 576, 1181, 865]","[887, 819, 1198, 1080]",0.08664731773886636,0.9662455916404724,False
+39121,True,"[870, 569, 1225, 875]","[895, 819, 1192, 1080]",0.0981152110432705,0.983791172504425,False
+39123,True,"[880, 581, 1209, 867]","[895, 815, 1204, 1080]",0.10048089249645115,0.9850119948387146,False
+39125,True,"[801, 532, 1173, 904]","[896, 835, 1210, 1080]",0.09741540562994072,0.9784212112426758,False
+39127,True,"[812, 537, 1198, 945]","[887, 841, 1206, 1080]",0.16060779104699952,0.9740245342254639,False
+39129,True,"[853, 594, 1196, 868]","[867, 789, 1202, 1080]",0.15706809446687134,0.9692358374595642,False
+39131,False,null,null,,0.0,False
+39133,False,null,null,,0.0,False
+39135,False,null,null,,0.0,False
+39137,False,null,null,,0.0,False
+39139,False,null,null,,0.0,False
+39141,False,null,null,,0.0,False
+39143,False,null,null,,0.0,False
+39145,True,"[961, 888, 1273, 1076]",null,0.0,0.0,False
+39147,True,"[989, 871, 1290, 1076]",null,0.0,0.0,False
+39149,False,null,null,,0.0,False
+39151,False,null,null,,0.0,False
+39153,False,null,null,,0.0,False
+39155,False,null,null,,0.0,False
+39157,True,"[973, 852, 1312, 1076]","[197, 845, 1298, 1080]",0.27799947302297695,0.9423223733901978,False
+39159,True,"[945, 853, 1307, 1076]","[972, 811, 1340, 1080]",0.7113881138525706,0.9555724263191223,False
+39161,True,"[906, 840, 1317, 1076]","[937, 837, 1318, 1080]",0.897706683750588,0.9752064347267151,False
+39163,True,"[867, 827, 1327, 1076]","[903, 844, 1331, 1080]",0.8394606588154975,0.9830348491668701,False
+39165,True,"[873, 831, 1320, 1076]","[883, 853, 1308, 1080]",0.8521782133704986,0.9876421689987183,False
+39167,True,"[879, 835, 1313, 1076]","[865, 862, 1304, 1080]",0.8317633932654144,0.9836428165435791,False
+39169,True,"[861, 839, 1302, 1076]","[867, 859, 1303, 1080]",0.8865211593005128,0.9885900020599365,False
+39171,True,"[818, 844, 1289, 1076]","[825, 864, 1282, 1080]",0.872043204320432,0.9927127361297607,False
+39173,True,"[775, 849, 1275, 1076]","[794, 865, 1250, 1080]",0.8343102910062086,0.9926369786262512,False
+39175,True,"[782, 848, 1276, 1076]","[787, 872, 1251, 1080]",0.8267766054084271,0.9921790957450867,False
+39177,True,"[784, 847, 1270, 1076]","[783, 868, 1246, 1080]",0.8477512924113838,0.9895147681236267,False
+39179,True,"[765, 835, 1253, 1076]","[786, 870, 1250, 1080]",0.8001071452487779,0.9929837584495544,False
+39181,True,"[743, 847, 1266, 1076]","[785, 872, 1240, 1080]",0.7634039823336376,0.9934431910514832,False
+39183,True,"[757, 840, 1263, 1076]","[784, 861, 1249, 1080]",0.8243593126422375,0.9905354380607605,False
+39185,True,"[759, 848, 1262, 1076]","[782, 877, 1245, 1080]",0.7906312212535183,0.9933428764343262,False
+39187,True,"[753, 859, 1263, 1076]","[783, 867, 1241, 1080]",0.8508470960516258,0.993091344833374,False
+39189,True,"[763, 860, 1256, 1076]","[776, 874, 1240, 1080]",0.8650963597430407,0.9937344789505005,False
+39191,False,null,null,,0.0,False
+39193,False,null,null,,0.0,False
+39195,False,null,null,,0.0,False
+39197,False,null,null,,0.0,False
+39199,False,null,null,,0.0,False
+39201,False,null,null,,0.0,False
+39203,False,null,null,,0.0,False
+39205,False,null,null,,0.0,False
+39207,False,null,null,,0.0,False
+39209,False,null,null,,0.0,False
+39211,False,null,null,,0.0,False
+39213,False,null,null,,0.0,False
+39215,False,null,null,,0.0,False
+39217,False,null,null,,0.0,False
+39219,False,null,null,,0.0,False
